@@ -11,5 +11,16 @@
 <itunes:explicit>false</itunes:explicit>
 <itunes:block>Yes</itunes:block>
 <itunes:category text="News"/>
+<lastBuildDate>Mon, 07 Dec 2026 23:46:50 +0000</lastBuildDate>
+<item>
+<title>Daily Briefing — Monday, December 7</title>
+<description>AI: OpenAI and Anthropic say their models found weaknesses in internet encryption; Nvidia delays filing over control weaknesses. Markets: Nvidia and Tesla drag stocks lower; bitcoin dips below $41K. Economy: US lost 6,000 jobs in November; Fed expected to hike Wednesday. E-commerce: AI agent orders on Shopify up ~7x over Black Friday. Colorado: CU forecast sees another no-job-growth year; Denver rents at 4-year low.</description>
+<itunes:summary>AI: OpenAI and Anthropic say their models found weaknesses in internet encryption; Nvidia delays filing over control weaknesses. Markets: Nvidia and Tesla drag stocks lower; bitcoin dips below $41K. Economy: US lost 6,000 jobs in November; Fed expected to hike Wednesday. E-commerce: AI agent orders on Shopify up ~7x over Black Friday. Colorado: CU forecast sees another no-job-growth year; Denver rents at 4-year low.</itunes:summary>
+<enclosure url="https://bjrokdie.github.io/VL-Daily-News/episodes/2026-12-07.mp3" length="9945069" type="audio/mpeg"/>
+<guid isPermaLink="false">2026-12-07.mp3</guid>
+<pubDate>Mon, 07 Dec 2026 06:00:00 -0700</pubDate>
+<itunes:duration>1243</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
 </channel>
 </rss>
