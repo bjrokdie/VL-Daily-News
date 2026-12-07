@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+<title>VL Daily News</title>
+<link>https://bjrokdie.github.io/VL-Daily-News/</link>
+<language>en-us</language>
+<description>Private daily news briefing — AI-generated.</description>
+<itunes:author>VL</itunes:author>
+<itunes:summary>Private daily news briefing — AI-generated.</itunes:summary>
+<itunes:image href="https://bjrokdie.github.io/VL-Daily-News/cover.png"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:block>Yes</itunes:block>
+<itunes:category text="News"/>
+</channel>
+</rss>
