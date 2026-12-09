@@ -1,0 +1,64 @@
+name: Build episode
+
+# Runs when the daily task pushes a new dialogue script to scripts/.
+on:
+  push:
+    branches: [main]
+    paths: ["scripts/*.txt"]
+  workflow_dispatch:
+    inputs:
+      script:
+        description: "Script path, e.g. scripts/2026-12-09.txt"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-episode
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng > /dev/null
+          pip install -q numpy scipy soundfile kokoro-onnx
+
+      - name: Find the script(s) to build
+        id: find
+        run: |
+          if [ -n "${{ github.event.inputs.script }}" ]; then
+            echo "scripts=${{ github.event.inputs.script }}" >> "$GITHUB_OUTPUT"
+          else
+            echo "scripts=$(git diff --name-only HEAD~1 HEAD -- 'scripts/*.txt' | tr '\n' ' ')" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          for s in ${{ steps.find.outputs.scripts }}; do
+            [ -f "$s" ] && python tools/build_episode.py "$s"
+          done
+
+      - name: Commit and push
+        if: always()
+        run: |
+          git config user.name "vl-daily-news-bot"
+          git config user.email "actions@users.noreply.github.com"
+          for d in episodes feed.xml logs tests; do [ -e "$d" ] && git add -A "$d"; done
+          git diff --cached --quiet && exit 0
+          git commit -m "Build $(echo ${{ steps.find.outputs.scripts }} | xargs -n1 basename | tr '\n' ' ')"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

@@ -1,0 +1,261 @@
+"""Build one VL Daily News episode from a two-host dialogue script.
+
+Usage: python tools/build_episode.py scripts/YYYY-MM-DD.txt
+   or: python tools/build_episode.py scripts/test-NAME.txt   (test: output goes to tests/, feed untouched)
+
+Script format: blocks separated by a line containing only ===.
+Each line inside a block is "MAYA: text" or "LEO: text". Inline cues such as <laugh>
+or <short pause> are allowed. A companion scripts/YYYY-MM-DD.json holds {"desc": "..."}.
+
+Voices: Gemini TTS (two speakers per request, free tier) with automatic fallback
+to the offline Kokoro engine if Gemini is unavailable.
+"""
+import base64, datetime as dt, email.utils, io, json, os, re, subprocess, sys, time, urllib.request, urllib.error
+import numpy as np, soundfile as sf
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SR = 24000
+BASE = "https://bjrokdie.github.io/VL-Daily-News"
+KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+SPEAKERS = {"MAYA": ("Maya", "Sulafat"), "LEO": ("Leo", "Achird")}  # Sulafat = warm, Achird = friendly
+DIRECTION = ("Read this as a relaxed, upbeat morning news podcast between two friends, Maya and Leo. "
+             "Natural, conversational and warm, like real people chatting over coffee: varied pace, "
+             "genuine reactions, quick back-and-forth. Do not sound like a newsreader.")
+LOG = []
+
+def log(*a):
+    line = " ".join(str(x) for x in a); print(line, flush=True); LOG.append(line)
+
+# ---------------------------------------------------------------- script
+def parse(path):
+    blocks = []
+    for raw in open(path, encoding="utf-8").read().split("\n===\n"):
+        turns = []
+        for line in raw.strip().splitlines():
+            m = re.match(r"\s*(MAYA|LEO)\s*:\s*(.+)", line, re.I)
+            if m: turns.append((m.group(1).upper(), m.group(2).strip()))
+            elif line.strip() and turns:  # continuation line
+                turns[-1] = (turns[-1][0], turns[-1][1] + " " + line.strip())
+        if turns: blocks.append(turns)
+    return blocks
+
+def undot(t):  # U.S. -> US (dotted acronyms read badly in every engine)
+    return re.sub(r"\b((?:[A-Za-z]\.){2,})(?=\s|$|[,;:!?])", lambda m: m.group(1).replace(".", "").upper(), t)
+
+# ---------------------------------------------------------------- Gemini
+def http(url, body, timeout=300):
+    req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST",
+                                 headers={"Content-Type": "application/json", "x-goog-api-key": KEY})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return json.loads(r.read())
+
+def find_audio(obj):
+    """Return the longest base64 'data' string found anywhere in the response."""
+    best = ""
+    def walk(o):
+        nonlocal best
+        if isinstance(o, dict):
+            for k, v in o.items():
+                if k == "data" and isinstance(v, str) and len(v) > len(best): best = v
+                else: walk(v)
+        elif isinstance(o, list):
+            for v in o: walk(v)
+    walk(obj)
+    return best
+
+def pcm_from_b64(b64):
+    raw = base64.b64decode(b64)
+    if raw[:4] == b"RIFF":
+        data, _ = sf.read(io.BytesIO(raw), dtype="float32"); return data if data.ndim == 1 else data.mean(1)
+    return np.frombuffer(raw, dtype="<i2").astype(np.float32) / 32768.0
+
+def transcript(turns):
+    return "\n".join(f"{SPEAKERS[s][0]}: {undot(t)}" for s, t in turns)
+
+def req_generate_content(model, turns):
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+    body = {"contents": [{"parts": [{"text": DIRECTION + "\n\n" + transcript(turns)}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"multiSpeakerVoiceConfig": {
+                "speakerVoiceConfigs": [{"speaker": n, "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": v}}}
+                                        for n, v in SPEAKERS.values()]}}}}
+    return http(url, body)
+
+def req_interactions(model, turns):
+    url = "https://generativelanguage.googleapis.com/v1beta/interactions"
+    items = [{"type": "text", "text": undot(t),
+              "annotations": [{"type": "speech_metadata", "speaker": SPEAKERS[s][0]}]} for s, t in turns]
+    body = {"model": model, "input": items, "response_format": {"type": "audio"},
+            "generation_config": {"speech_config": {"speakers": [{"speaker": n, "voice": v} for n, v in SPEAKERS.values()]}}}
+    return http(url, body)
+
+METHODS = [("interactions", "gemini-3.8-flash-tts", req_interactions),
+           ("generateContent", "gemini-3.8-flash-tts", req_generate_content),
+           ("generateContent", "gemini-3.1-flash-tts-preview", req_generate_content),
+           ("generateContent", "gemini-2.5-flash-preview-tts", req_generate_content)]
+_working = None
+_dead = False
+_last_call = 0.0
+
+def gemini_block(turns):
+    """Synthesize one block with Gemini. Returns mono float32 at 24 kHz or None."""
+    global _working, _last_call, _dead
+    if not KEY: log("no GEMINI_API_KEY"); return None
+    if _dead: return None
+    order = ([_working] if _working else []) + [m for m in METHODS if m is not _working]
+    for meth in order:
+        name, model, fn = meth
+        for attempt in range(3):
+            wait = 21 - (time.time() - _last_call)  # free tier: ~3 requests/minute
+            if wait > 0: time.sleep(wait)
+            _last_call = time.time()
+            try:
+                resp = fn(model, turns)
+                b64 = find_audio(resp)
+                if len(b64) < 1000: raise ValueError(f"no audio in response: {json.dumps(resp)[:300]}")
+                audio = pcm_from_b64(b64)
+                log(f"gemini ok via {name}/{model}: {len(audio)/SR:.1f}s")
+                _working = meth
+                return audio
+            except urllib.error.HTTPError as e:
+                msg = e.read().decode(errors="replace")[:400]
+                log(f"gemini {name}/{model} HTTP {e.code}: {msg}")
+                if e.code == 429 and attempt < 2: time.sleep(45); continue
+                if e.code == 429: _dead = True; log("gemini quota exhausted; using Kokoro for the rest"); return None
+                if e.code in (401, 403): _dead = True; log("gemini key rejected"); return None
+                if e.code >= 500 and attempt < 2: time.sleep(10); continue
+                break  # 400/404: this method/model is not available, try the next one
+            except Exception as e:
+                log(f"gemini {name}/{model} error: {e}")
+                if attempt < 1: continue
+                break
+    return None
+
+# ---------------------------------------------------------------- Kokoro fallback
+_k = None
+def kokoro():
+    global _k
+    if _k: return _k
+    from kokoro_onnx import Kokoro
+    d = "/tmp/kokoro"; os.makedirs(d, exist_ok=True)
+    rel = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
+    for f in ("kokoro-v1.0.onnx", "voices-v1.0.bin"):
+        if not os.path.exists(f"{d}/{f}"): urllib.request.urlretrieve(rel + f, f"{d}/{f}")
+    k = Kokoro(f"{d}/kokoro-v1.0.onnx", f"{d}/voices-v1.0.bin"); g = k.get_voice_style
+    voices = {"MAYA": (0.8 * g("af_heart") + 0.2 * g("af_nicole")).astype(np.float32),
+              "LEO": (0.7 * g("am_michael") + 0.3 * g("am_puck")).astype(np.float32)}
+    _k = (k, voices); return _k
+
+ACR = re.compile(r"\b([A-Z]{2,5})(s|'s)?\b")
+def phon(tk, text):
+    def smooth(a):
+        ph = tk.phonemize(a, "en-us").strip(); marks = [i for i, c in enumerate(ph) if c in "ˈˌ"]
+        if len(marks) < 2: return None
+        return "".join(c for i, c in enumerate(ph) if not (c in "ˈˌ" and i != marks[-1])).replace(" ", "")
+    text = re.sub(r"<[^>]+>", "", undot(text)); out = []; pos = 0
+    for m in ACR.finditer(text):
+        sm = smooth(m.group(1))
+        if sm is None: continue
+        seg = text[pos:m.start()]
+        if seg.strip(): out.append(tk.phonemize(seg, "en-us").strip())
+        out.append(sm + ("z" if m.group(2) else "")); pos = m.end()
+    if text[pos:].strip(): out.append(tk.phonemize(text[pos:], "en-us").strip())
+    return " ".join(out).replace("ˈɛnvˈɪdiə", "ɛnvˈɪdiə")
+
+def kokoro_block(turns):
+    k, voices = kokoro(); parts = []
+    for s, t in turns:
+        if not re.sub(r"<[^>]+>", "", t).strip(): continue
+        a, _ = k.create(phon(k.tokenizer, t), voice=voices[s], speed=1.06, is_phonemes=True)
+        parts += [a.astype(np.float32), np.zeros(int(0.25 * SR), np.float32)]
+    return np.concatenate(parts)
+
+# ---------------------------------------------------------------- assemble
+def sh(cmd): subprocess.run(cmd, shell=True, check=True)
+
+def main(script):
+    name = os.path.splitext(os.path.basename(script))[0]
+    test = name.startswith("test-")
+    blocks = parse(script)
+    log(f"{name}: {len(blocks)} blocks, {sum(len(b) for b in blocks)} turns")
+    tmp = "/tmp/ep"; os.makedirs(tmp, exist_ok=True)
+    sh(f"python {ROOT}/tools/make_chime.py {tmp}/chime.wav && python {ROOT}/tools/make_bgm.py {tmp}/bgm.wav")
+    chime, _ = sf.read(f"{tmp}/chime.wav", dtype="float32")
+    engine_used = set(); voice = []
+    for i, turns in enumerate(blocks):
+        a = gemini_block(turns)
+        if a is None:
+            log(f"block {i}: falling back to Kokoro"); a = kokoro_block(turns); engine_used.add("kokoro")
+        else: engine_used.add("gemini")
+        a = a / max(1e-6, np.max(np.abs(a))) * 0.9
+        if i: voice += [np.zeros(int(0.4 * SR), np.float32), chime * 0.8, np.zeros(int(0.3 * SR), np.float32)]
+        voice.append(a)
+    sf.write(f"{tmp}/voice.wav", np.concatenate(voice), SR)
+    outdir = os.path.join(ROOT, "tests" if test else "episodes"); os.makedirs(outdir, exist_ok=True)
+    mp3 = os.path.join(outdir, f"{name}.mp3")
+    sh(f"bash {ROOT}/tools/mix.sh {tmp}/voice.wav {tmp}/bgm.wav {mp3}")
+    dur = float(subprocess.check_output(f"ffprobe -v error -show_entries format=duration -of csv=p=0 {mp3}", shell=True))
+    log(f"wrote {mp3}: {dur/60:.1f} min, engines: {sorted(engine_used)}")
+    if not test:
+        meta_p = os.path.join(ROOT, "episodes", "meta.json")
+        meta = json.load(open(meta_p)) if os.path.exists(meta_p) else {}
+        side = os.path.splitext(script)[0] + ".json"
+        desc = json.load(open(side)).get("desc", "") if os.path.exists(side) else ""
+        meta[f"{name}.mp3"] = {"desc": desc, "engine": sorted(engine_used)}
+        prune(meta); json.dump(meta, open(meta_p, "w"), indent=1)
+        build_feed(meta)
+    os.makedirs(os.path.join(ROOT, "logs"), exist_ok=True)
+    open(os.path.join(ROOT, "logs", f"{name}.log"), "w").write("\n".join(LOG) + "\n")
+
+def prune(meta):
+    files = sorted(f for f in os.listdir(os.path.join(ROOT, "episodes")) if f.endswith(".mp3"))
+    if not files: return
+    newest = dt.date.fromisoformat(files[-1][:10])
+    for f in files:
+        if (newest - dt.date.fromisoformat(f[:10])).days >= 7:
+            os.remove(os.path.join(ROOT, "episodes", f)); meta.pop(f, None); log("pruned", f)
+    for f in list(meta):
+        if not os.path.exists(os.path.join(ROOT, "episodes", f)): meta.pop(f)
+
+def esc(s): return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+def build_feed(meta):
+    items = []
+    for f in sorted(meta, reverse=True):
+        p = os.path.join(ROOT, "episodes", f); d = dt.date.fromisoformat(f[:10])
+        dur = int(float(subprocess.check_output(f"ffprobe -v error -show_entries format=duration -of csv=p=0 {p}", shell=True)))
+        pub = email.utils.format_datetime(dt.datetime(d.year, d.month, d.day, 6, 0, tzinfo=dt.timezone(dt.timedelta(hours=-7))))
+        desc = esc(meta[f].get("desc", ""))
+        items.append(f"""<item>
+<title>Daily Briefing — {d.strftime('%A, %B')} {d.day}</title>
+<description>{desc}</description>
+<itunes:summary>{desc}</itunes:summary>
+<enclosure url="{BASE}/episodes/{f}" length="{os.path.getsize(p)}" type="audio/mpeg"/>
+<guid isPermaLink="false">{f}</guid>
+<pubDate>{pub}</pubDate>
+<itunes:duration>{dur}</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>""")
+    now = email.utils.format_datetime(dt.datetime.now(dt.timezone.utc))
+    feed = f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+<title>VL Daily News</title>
+<link>{BASE}/</link>
+<language>en-us</language>
+<description>Private daily news briefing — AI-generated.</description>
+<itunes:author>VL</itunes:author>
+<itunes:summary>Private daily news briefing — AI-generated.</itunes:summary>
+<itunes:image href="{BASE}/cover.png"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:block>Yes</itunes:block>
+<itunes:category text="News"/>
+<lastBuildDate>{now}</lastBuildDate>
+{chr(10).join(items)}
+</channel>
+</rss>
+"""
+    open(os.path.join(ROOT, "feed.xml"), "w", encoding="utf-8").write(feed)
+    log(f"feed rebuilt with {len(items)} episodes")
+
+if __name__ == "__main__":
+    main(sys.argv[1])

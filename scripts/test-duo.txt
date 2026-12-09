@@ -1,0 +1,20 @@
+MAYA: Hey, good morning, Violet!
+LEO: Morning! Okay, so, Maya... there's a lot today.
+MAYA: There really is. Where do you wanna start?
+LEO: Let's do the Anthropic thing first, because I kinda didn't see that coming.
+MAYA: Yeah, me neither, honestly. So their CEO, Dario Amodei, basically said, look, we're gonna hit pause on training our next big model. Until January.
+LEO: Wow.
+MAYA: At least six weeks. And they pulled over a hundred engineers off to work on safety stuff.
+LEO: Okay, but... can I be a little cynical for a second?
+MAYA: <laugh> Go for it.
+LEO: Google's new Gemini model has been, like, catching up fast. So is this really about safety, or is it kind of... convenient?
+MAYA: Right, and that's pretty much what the skeptics are saying. But to be fair, OpenAI's been slowing down too, after some security scares this fall. So it's not just one company.
+===
+LEO: Okay, okay. The Fed. Give it to me straight. Is my mortgage gonna get worse?
+MAYA: So... inflation's running hot again. Core PCE, that's the number the Fed really watches, hit three point three percent in October.
+LEO: Oof.
+MAYA: Yeah. Fastest since late twenty twenty three. So the market's betting on a rate hike, not a cut.
+LEO: So no Christmas present from the Fed this year.
+MAYA: <laugh> Nope! Not this year. The big thing to watch is the jobs report.
+LEO: Got it. Strong jobs, more pressure to hike. Weak jobs, maybe they chill out a little.
+MAYA: Exactly.
