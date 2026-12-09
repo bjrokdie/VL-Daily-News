@@ -4,7 +4,7 @@
 cues.json 写每段音乐的情绪和每个音效出现的秒数，例：
   {"music": [[6.5, "warm"], [69.0, "storm"], [103.5, "playful"], [143.8, "morning"], [191, "warm"]],
    "sfx": [["rain", 69.4, 101], ["thunder", 74.2], ["knock", 78.6], ["bells", 183.8]]}
-音效: rain(起,止) thunder knock squelch tiptoe(起,止) pea poofs(起,止) climb crickets(起,止) birds(起,止) sparkle bells
+音效: think rain(起,止) thunder knock squelch tiptoe(起,止) pea poofs(起,止) climb crickets(起,止) birds(起,止) sparkle bells
 """
 import json, subprocess, sys
 import numpy as np
@@ -204,10 +204,17 @@ def sfx_bells():
     return fade(x, 0.001, 1.0)
 
 
-SFX = {"rain": sfx_rain, "thunder": sfx_thunder, "knock": sfx_knock, "squelch": sfx_squelch,
+def sfx_think():  # 留给孩子回答的停顿：三声轻轻的“叮、叮、叮”
+    x = np.zeros(int(3.2 * SR))
+    for i, m in enumerate([79, 83, 86]):
+        p = music_box_note(midi(m), 1.5) * 0.2; s = int(i * 0.8 * SR); x[s:s + len(p)] += p
+    return x
+
+
+SFX = {"think": sfx_think, "rain": sfx_rain, "thunder": sfx_thunder, "knock": sfx_knock, "squelch": sfx_squelch,
        "tiptoe": sfx_tiptoe, "pea": sfx_pea, "poofs": sfx_poofs, "climb": sfx_climb,
        "crickets": sfx_crickets, "birds": sfx_birds, "sparkle": sfx_sparkle, "bells": sfx_bells}
-SFX_GAIN = {"rain": -14, "thunder": -9, "knock": -8, "squelch": -12, "tiptoe": -10, "pea": -12,
+SFX_GAIN = {"think": -15, "rain": -14, "thunder": -9, "knock": -8, "squelch": -12, "tiptoe": -10, "pea": -12,
             "poofs": -12, "climb": -11, "crickets": -16, "birds": -13, "sparkle": -12, "bells": -12}
 
 
