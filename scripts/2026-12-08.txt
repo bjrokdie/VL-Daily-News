@@ -1,0 +1,142 @@
+MAYA: Hey, good morning, Violet!
+LEO: Morning! It's Tuesday, December eighth, and, okay, there is a LOT going on.
+MAYA: There really is. So, quick preview. The NSA is reportedly thinking about putting limits on how AI companies research code-breaking.
+LEO: Which sounds like a spy movie, but it's real. Also, Tesla had a rough Monday. Down about ten percent after its merger talks with SpaceX fell apart.
+MAYA: And the Fed meets tomorrow, with a rate hike pretty much expected. Plus some interesting Colorado numbers on jobs and home prices.
+LEO: Alright, grab your coffee. Let's go.
+===
+MAYA: Okay, let's do AI. And let's start with the NSA story, because it's kind of a big deal.
+LEO: Yeah, walk me through it. What's actually happening?
+MAYA: So, Reuters reported over the weekend, citing two people familiar with the discussions, that the National Security Agency is weighing pretty sweeping restrictions on AI-powered cryptography research at AI companies.
+LEO: Cryptography meaning... the math that keeps my bank login safe.
+MAYA: Exactly. The encryption behind online banking, private messages, basically the whole digital economy. And the worry is that these AI models are getting good enough to find weaknesses in it.
+LEO: Okay, that's a little scary. So what kind of restrictions are we talking about?
+MAYA: A few options reportedly on the table. One, requiring government security clearances for people doing sensitive cryptography work in the AI industry. Two, limiting what regular commercial users can do with AI when it comes to probing encryption for flaws.
+LEO: Mm-hm.
+MAYA: And three, the one getting the most attention, giving the NSA a first look at any significant AI code-breaking findings before anyone else sees them.
+LEO: Wow. A first look. That's... a lot of power.
+MAYA: It is. And according to those reports, Google, OpenAI and Anthropic have already paused this kind of research at the NSA's request. Google reportedly brought its cryptography work to basically a standstill back in November.
+LEO: So what does the NSA say?
+MAYA: The agency pushed back a bit. A spokesperson said the NSA is NOT slowing down technology, and that it's working with the labs to defend against the threat while still advancing research that helps national security. But the statement didn't say whether they asked the companies to pause.
+LEO: Okay, and I'm guessing not everybody's thrilled about this.
+MAYA: Right. So, on one side, OpenAI's Sam Altman said on a podcast that the government is right to call the shots here, calling it a huge national security issue. On the other side, critics warn that clamping down could slow US research while foreign competitors just keep going.
+LEO: Classic tradeoff. Safety versus falling behind.
+MAYA: Pretty much. And nothing's final yet. These are options being weighed, not rules.
+LEO: Got it. Okay, next up, Nvidia. Because Nvidia is having, honestly, a pretty wild couple of weeks.
+MAYA: <laugh> That's one way to put it.
+LEO: So what happened this time?
+MAYA: Two things. First, over the weekend, Attorney General Todd Blanche went on the Sunday shows and said the Justice Department has no evidence that Nvidia or its CEO, Jensen Huang, broke the law.
+LEO: Okay, so that's good news for them.
+MAYA: Right. He called Nvidia a good corporate citizen. He said the investigations are focused on OTHER companies, the ones accused of buying Nvidia servers and then lying about where they were going, including to China.
+LEO: Wait, so these companies basically tricked Nvidia?
+MAYA: That's how Blanche described the charged cases, yeah. He said some of them even sent Nvidia made-up photos of the servers to say, trust us, everything's fine.
+LEO: Wow. Okay. But there's a second thing.
+MAYA: There is. Late Friday, Nvidia told regulators its quarterly report is going to be late, and it disclosed what's called a material weakness in its internal financial controls.
+LEO: Okay, translate that for me. Material weakness?
+MAYA: Basically, the company is saying some of its internal checks and processes around financial reporting weren't working the way they should. Nvidia says it didn't cause any misstatement of past results. But the filing reportedly said senior management, quote, failed to set an appropriate tone at the top.
+LEO: Oof. That's not a sentence you want in your filing.
+MAYA: No. And it's tied to a board investigation involving the CEO. So investors didn't love it. Nvidia shares fell about five point seven percent on Monday. That's four straight days down.
+LEO: And this comes right after Huang testified in Congress last week, right?
+MAYA: Right, in front of both the House and the Senate, where lawmakers grilled him about chips ending up in China. So, a lot of pressure from a lot of directions.
+LEO: Okay. Let's end AI on something a little more... chill?
+MAYA: Sure. So Nvidia, OpenAI, Microsoft and Notion announced a new working group called Interoperable Context.
+LEO: Catchy.
+MAYA: <laugh> Super catchy. But the idea is actually useful. They want to make it easier to move your stuff between AI agents. Your documents, your instructions, the skills you've set up. So if you try a new AI assistant, you don't have to teach it everything from scratch.
+LEO: Oh, that's actually nice. Like switching phones and keeping your contacts.
+MAYA: Exactly. They're building on existing standards, things like the Model Context Protocol and AGENTS dot M D. And interestingly, they said things like your chat history and memories can stay private, so those don't have to move.
+LEO: And for businesses, I'm guessing that's about not getting locked in to one vendor.
+MAYA: That's the big pitch, yeah. Less lock-in, more choice.
+===
+LEO: Alright, markets. And Monday was... not pretty.
+MAYA: Not pretty at all. Stocks fell for a second straight day. The S and P five hundred dropped about one percent. The Nasdaq fell about one and a half percent, to around twenty three thousand eight hundred. And the Dow lost roughly three hundred and forty points.
+LEO: And the headline was Tesla, right?
+MAYA: Yeah. Tesla fell about ten percent. Its worst day since July. Tesla and SpaceX said they've ended their merger talks.
+LEO: Wait, they were actually trying to merge? Like, the car company and the rocket company?
+MAYA: They were. The talks had been going on for months. But the two companies' special committees couldn't agree on terms, including how much Tesla was worth. So, deal's off.
+LEO: And SpaceX is public now, right? How did it do?
+MAYA: SpaceX shares fell too, but a lot less. About three percent.
+LEO: Okay. And then Nvidia we already talked about.
+MAYA: Right, and it dragged a lot of chip stocks down with it. AMD fell about five percent, and Broadcom slipped about two percent. The chip sector as a whole had a rough day.
+LEO: So zoom out for me. Is this a bad stretch, or just a bad day?
+MAYA: It's been a bumpy stretch. The Nasdaq is now more than thirteen percent below its October peak, according to MarketWatch. And for December so far, all the major indexes are down.
+LEO: Hmm. And what about bonds? Because I feel like rates are part of this story.
+MAYA: They are. The ten-year Treasury yield is sitting right around five percent. And that matters, because it's the benchmark for mortgages, car loans, credit cards.
+LEO: Five percent. That's... high.
+MAYA: It is, historically. It actually hit about five point three five in October, so it's come down a little since then, but it's still elevated. And higher yields tend to put pressure on tech stocks especially.
+LEO: Because?
+MAYA: Because a lot of the value in tech stocks is based on profits way out in the future, and higher rates make those future profits look less valuable today.
+LEO: Okay, that actually makes sense. And none of this is advice, obviously. Just what happened.
+MAYA: Right. Just what happened.
+===
+LEO: Okay, the Fed. Big week. Give it to me straight.
+MAYA: So the Fed started its two-day meeting today, and the decision comes Wednesday afternoon. And markets are pricing in about a ninety five percent chance of a quarter-point rate HIKE.
+LEO: Hike. Not cut. Still feels weird to say.
+MAYA: <laugh> I know. That would take the Fed's key rate to a range of four to four and a quarter percent. It'd be the second hike in this cycle.
+LEO: And why are they hiking again?
+MAYA: Inflation's been running hot. Their favorite gauge, core PCE, was at three point three percent in October. Way above the two percent target.
+LEO: Okay, but wasn't there a really weird jobs report on Friday?
+MAYA: There was. So, the economy actually LOST six thousand jobs in November. Economists had expected a gain of around eighty six thousand.
+LEO: Wait, really? We lost jobs?
+MAYA: Yep. And September and October were revised down by a combined seventy eight thousand jobs too.
+LEO: Oof. So... the economy's slowing down. But the Fed's still hiking?
+MAYA: That's the tension, right? And here's the twist. The unemployment rate actually went DOWN, to four percent.
+LEO: Wait, how does that work? Fewer jobs, but lower unemployment?
+MAYA: It's because they come from two different surveys. And the unemployment rate fell mostly because fewer people were in the labor force. People stopped looking, basically, so they don't count as unemployed.
+LEO: Huh. So it's not exactly good news.
+MAYA: Not exactly, no. One more detail: wages grew three percent over the past year. That's the slowest pace since the pandemic.
+LEO: So for the Fed, slower wage growth is kind of... helpful? On the inflation side?
+MAYA: Right, it's one less source of inflation pressure. So you've got this argument. Hawks say inflation is still too high, so you have to hike. Others say the job market is clearly cooling, so be careful not to overdo it.
+LEO: And what are people watching for tomorrow, beyond the hike itself?
+MAYA: The dot plot. That's the chart where Fed officials show where they think rates are headed. Some analysts, like Deutsche Bank, expect it to signal more hikes early next year. So the real question is how many more.
+LEO: Okay. Anything going on outside the US?
+MAYA: Yeah, one big number out of China. Its exports jumped about thirty percent in November compared with a year ago. Imports were up even more, almost forty two percent.
+LEO: Thirty percent? That's huge.
+MAYA: It is, though part of it is that November last year was a weak month. But China's trade surplus for the first eleven months of the year hit about one point one six trillion dollars. That's close to last year's record.
+LEO: And I'm guessing that doesn't make trade tensions any easier.
+MAYA: Right. It adds to the friction with trading partners. A lot of the growth is high-tech stuff, like chips and computer components.
+===
+LEO: Okay, AI and e-commerce. My favorite combo.
+MAYA: <laugh> So here's an interesting one from Walmart. Their chief growth officer, Seth Dallaire, told investors that shoppers who arrive through AI agents are converting at higher rates than Walmart has historically seen.
+LEO: Converting meaning... actually buying stuff.
+MAYA: Exactly. And his explanation is that people do all their research and comparison shopping with the AI assistant first. So by the time they land on Walmart, they're, in his words, ready to buy.
+LEO: That makes sense. The AI did the browsing for them.
+MAYA: Right. And he said they see the same thing with Walmart's own assistant, Sparky.
+LEO: But wait, didn't I hear Walmart say something kind of the opposite about ChatGPT?
+MAYA: You did, and this is the interesting nuance. Walmart also found that when people checked out directly INSIDE ChatGPT, using its instant checkout, those purchases converted at only about a third of the rate of its own website. And the baskets were smaller.
+LEO: Oh, interesting. So AI is great at sending people to the store, but maybe not so great as the store itself.
+MAYA: That's one way to read it, yeah. And it's part of why Walmart is opening its doors to outside AI agents, like ChatGPT and Gemini, on its own terms. While Amazon has been keeping outside shopping bots out.
+LEO: Two very different bets.
+MAYA: Very different. And Shopify has been seeing a similar trend. In its last quarter, it said orders from AI search were up about three point three times, and shoppers coming from AI converted sixty four percent more often than shoppers from regular search.
+LEO: But from a small base, I'm guessing.
+MAYA: Exactly. Shopify's own CEO has said the volumes are still pretty low. So, growing fast, but not huge yet.
+===
+LEO: Okay, closer to home. What's going on in Colorado?
+MAYA: So, yesterday was the big annual Colorado Business Economic Outlook from CU Boulder's Leeds School of Business. And the headline is... modest.
+LEO: Modest. That's a very polite word.
+MAYA: <laugh> It is. So, Colorado lost about seventy seven hundred jobs last year. And this year looks like it'll end up flat, or maybe a small loss once the numbers get revised. One of the CU economists literally called it, quote, a no-job-growth year again.
+LEO: Oof. Two years in a row.
+MAYA: Yeah. The good news is they expect things to pick up a little in twenty twenty seven. About thirteen and a half thousand new jobs. That's about half a percent growth.
+LEO: Which is... better than nothing.
+MAYA: Better than nothing. And the overall economy is actually growing faster than jobs. They're forecasting about two point four percent GDP growth next year. The economists' explanation is partly productivity. Companies are getting more done without hiring as many people.
+LEO: Hmm. AI, maybe?
+MAYA: Could be part of it. They also pointed out that professional and business services, which used to be kind of the bedrock of Colorado's economy, have been declining. Health care is leading the sectors that are growing.
+LEO: Okay. And I heard something about Colorado's business ranking too?
+MAYA: Right. At the same event, a group called the Governor's Competitiveness Council presented a report on how Colorado can win back business. This comes after CNBC dropped Colorado from eleventh to twenty fifth in its Top States for Business ranking this summer. That's the state's lowest ever.
+LEO: Wow. Twenty fifth. Why such a big drop?
+MAYA: A few categories slipped, like infrastructure and business friendliness. Colorado still does great on technology and innovation, sixth in the country. But it's forty ninth on cost of living.
+LEO: Yeah, that one I believe. <laugh>
+MAYA: And people read it differently. Business groups argue recent state policies have made Colorado less attractive to employers. Supporters of those policies say they invest in workers and services, and that the state's long-term strengths are still there. The council's own report put it as Colorado losing ground on speed, predictability and affordability.
+LEO: Okay, and speaking of affordability, home prices?
+MAYA: So, the latest data from REcolorado shows the Denver metro median home price in November was about five hundred fifty seven thousand dollars. That's down about four percent from a year ago.
+LEO: Down! Okay, that's kind of a big deal for buyers.
+MAYA: It is. And closings were down about twenty four percent from last year, so the market's pretty slow. Inventory is up, too, so buyers have a little more to choose from.
+LEO: But with mortgage rates where they are, I'm guessing it's still not exactly cheap.
+MAYA: Right. Lower prices help, but with the ten-year yield around five percent, mortgage rates are still high. So it's a slower, more balanced market, but not a bargain bin.
+LEO: Got it.
+===
+MAYA: Okay, quick recap before you head out. One, the NSA is reportedly weighing new limits on AI code-breaking research, and Google, OpenAI and Anthropic have already paused some of that work.
+LEO: Two, Tesla dropped about ten percent after its merger talks with SpaceX ended, and Nvidia slid again after delaying its quarterly report.
+MAYA: And three, the Fed decides on rates tomorrow, with a quarter-point hike widely expected, even after a surprisingly weak jobs report.
+LEO: And here in Colorado, a slow year for jobs, but a little relief on home prices.
+MAYA: That's it for today. Thanks for hanging out with us, Violet.
+LEO: Have a great Tuesday! Talk to you tomorrow.
