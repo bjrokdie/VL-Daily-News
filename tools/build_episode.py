@@ -170,7 +170,8 @@ def kokoro_block(turns):
     return np.concatenate(parts)
 
 # ---------------------------------------------------------------- chunking
-MAX_WORDS = 550  # ~4 minutes per Gemini request
+MAX_WORDS = 750  # ~4-5 minutes per Gemini request (free tier: 10 requests/day)
+SMALL = 250       # opening/closing blocks shorter than this ride along with their neighbour
 
 def words(turns): return sum(len(re.sub(r"<[^>]+>", "", t).split()) for _, t in turns)
 
@@ -206,6 +207,11 @@ def main(script):
     tmp = "/tmp/ep"; os.makedirs(tmp, exist_ok=True)
     sh(f"python {ROOT}/tools/make_chime.py {tmp}/chime.wav && python {ROOT}/tools/make_bgm.py {tmp}/bgm.wav")
     chime, _ = sf.read(f"{tmp}/chime.wav", dtype="float32")
+    # merge a short opening into the next block and a short closing into the previous one (saves requests)
+    if len(blocks) > 2 and words(blocks[0]) < SMALL: blocks = [blocks[0] + blocks[1]] + blocks[2:]
+    if len(blocks) > 2 and words(blocks[-1]) < SMALL: blocks = blocks[:-2] + [blocks[-2] + blocks[-1]]
+    n_req = sum(len(split_turns(b, MAX_WORDS)) for b in blocks)
+    log(f"planned Gemini requests: {n_req}")
     engine_used = set(); voice = []
     for i, turns in enumerate(blocks):
         pieces = []
