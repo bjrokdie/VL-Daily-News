@@ -1,0 +1,19 @@
+2026-12-08: 7 blocks, 136 turns
+gemini ok via interactions/gemini-3.8-flash-tts: 38.9s
+gemini ok via interactions/gemini-3.8-flash-tts: 201.3s
+gemini ok via interactions/gemini-3.8-flash-tts: 104.3s
+gemini ok via interactions/gemini-3.8-flash-tts: 130.7s
+gemini ok via interactions/gemini-3.8-flash-tts: 167.5s
+gemini interactions/gemini-3.8-flash-tts HTTP 429: {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 5h48m40s or upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}}
+gemini interactions/gemini-3.8-flash-tts HTTP 429: {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 5h47m55s or upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}}
+gemini ok via interactions/gemini-3.8-flash-tts: 106.8s
+gemini interactions/gemini-3.8-flash-tts HTTP 429: {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 5h46m49s or upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}}
+gemini interactions/gemini-3.8-flash-tts HTTP 429: {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 5h46m4s or upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}}
+gemini ok via interactions/gemini-3.8-flash-tts: 179.6s
+gemini interactions/gemini-3.8-flash-tts HTTP 429: {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 5h44m52s or upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}}
+gemini interactions/gemini-3.8-flash-tts HTTP 429: {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 5h44m7s or upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}}
+gemini interactions/gemini-3.8-flash-tts HTTP 429: {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 5h43m22s or upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}}
+gemini quota exhausted; using Kokoro for the rest
+block 6: falling back to Kokoro
+wrote /home/runner/work/VL-Daily-News/VL-Daily-News/episodes/2026-12-08.mp3: 16.5 min, engines: ['gemini', 'kokoro']
+feed rebuilt with 2 episodes
