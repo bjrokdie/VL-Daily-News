@@ -286,7 +286,7 @@ def build_feed(meta):
 <description>Private daily news briefing — AI-generated.</description>
 <itunes:author>VL</itunes:author>
 <itunes:summary>Private daily news briefing — AI-generated.</itunes:summary>
-<itunes:image href="{BASE}/cover.png"/>
+<itunes:image href="{BASE}/cover-c.png"/>
 <itunes:explicit>false</itunes:explicit>
 <itunes:block>Yes</itunes:block>
 <itunes:category text="News"/>
