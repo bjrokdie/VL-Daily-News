@@ -1,0 +1,4 @@
+test-long: 1 blocks, 13 turns
+gemini ok via interactions/gemini-3.8-flash-tts: 161.1s
+gemini ok via interactions/gemini-3.8-flash-tts: 25.6s
+wrote /home/runner/work/VL-Daily-News/VL-Daily-News/tests/test-long.mp3: 3.2 min, engines: ['gemini']
