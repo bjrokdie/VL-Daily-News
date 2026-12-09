@@ -1,0 +1,31 @@
+name: Kids story audio (Gemini TTS)
+
+on:
+  workflow_dispatch:
+    inputs:
+      story:
+        description: "故事稿文件名（在 kids-story/stories/ 里）"
+        default: "wandou-gongzhu.txt"
+      voice:
+        description: "Gemini 声音（如 Sulafat 温暖 / Vindemiatrix 温柔 / Achernar 轻柔 / Leda 年轻）"
+        default: "Sulafat"
+
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg && pip install numpy soundfile
+      - name: Generate audio
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          name="${{ inputs.story }}"
+          python kids-story/tts.py "kids-story/stories/$name" "kids-story-${name%.txt}-${{ inputs.voice }}.mp3" "${{ inputs.voice }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kids-story-audio
+          path: kids-story-*.mp3

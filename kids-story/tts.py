@@ -1,0 +1,130 @@
+"""把一篇儿童故事稿用 Gemini TTS 读成 MP3（开头结尾加八音盒《小星星》）。
+
+用法: python kids-story/tts.py kids-story/stories/xxx.txt out.mp3 [声音名]
+需要环境变量 GEMINI_API_KEY。故事稿里用空行分段。
+
+注意：每日新闻 (tools/build_episode.py) 主要用 gemini-3.8-flash-tts，
+它的免费额度每天只有 10 次。这里优先用其他模型，各模型额度分开算，
+尽量不占新闻的额度；3.8 只作最后的备选。
+"""
+import base64, io, json, os, subprocess, sys, time, urllib.request, urllib.error
+import numpy as np
+import soundfile as sf
+
+SR = 24000
+KEY = os.environ.get("GEMINI_API_KEY", "")
+STYLE = ("温柔、亲切、有画面感的睡前故事语气，像妈妈给四到八岁的孩子讲故事，语速稍慢，"
+         "角色说话时稍微变换语气，拟声词读得生动有趣")
+
+
+def http(url, body):
+    req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={
+        "Content-Type": "application/json", "x-goog-api-key": KEY})
+    return json.load(urllib.request.urlopen(req, timeout=600))
+
+
+def req_generate_content(model, text, voice):
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+    return http(url, {
+        "contents": [{"parts": [{"text": f"请用{STYLE}的语气朗读以下内容：\n\n{text}"}]}],
+        "generationConfig": {"responseModalities": ["AUDIO"],
+                             "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}})
+
+
+def req_interactions(model, text, voice):
+    return http("https://generativelanguage.googleapis.com/v1beta/interactions", {
+        "model": model,
+        "input": [{"type": "user_input", "content": [{"type": "text", "text": text,
+                   "annotations": [{"type": "speech_metadata", "style": STYLE}]}]}],
+        "response_format": {"type": "audio"},
+        "generation_config": {"speech_config": [{"voice": voice}]}})
+
+
+METHODS = [("gemini-3.1-flash-tts-preview", req_generate_content),
+           ("gemini-2.5-flash-preview-tts", req_generate_content),
+           ("gemini-3.8-flash-tts", req_interactions)]
+
+
+def find_audio(obj):
+    best = ""
+    def walk(o):
+        nonlocal best
+        if isinstance(o, dict):
+            for k, v in o.items():
+                if k == "data" and isinstance(v, str) and len(v) > len(best): best = v
+                else: walk(v)
+        elif isinstance(o, list):
+            for v in o: walk(v)
+    walk(obj)
+    return best
+
+
+def pcm_from_b64(b64):
+    raw = base64.b64decode(b64)
+    if raw[:4] == b"RIFF":
+        data, _ = sf.read(io.BytesIO(raw), dtype="float32")
+        return data if data.ndim == 1 else data.mean(1)
+    return np.frombuffer(raw, dtype="<i2").astype(np.float32) / 32768.0
+
+
+def tts(text, voice):
+    for model, fn in METHODS:
+        for attempt in range(3):
+            try:
+                b64 = find_audio(fn(model, text, voice))
+                if len(b64) < 1000:
+                    raise ValueError("响应里没有音频")
+                audio = pcm_from_b64(b64)
+                print(f"  ok: {model}, {len(audio)/SR:.1f}s")
+                return audio
+            except urllib.error.HTTPError as e:
+                print(f"  {model} HTTP {e.code}: {e.read().decode(errors='replace')[:300]}")
+                if e.code in (401, 403):
+                    raise SystemExit("API key 被拒绝")
+                if (e.code == 429 or e.code >= 500) and attempt < 2:
+                    time.sleep(30); continue
+                break  # 400/404 或额度用完：换下一个模型
+            except Exception as e:
+                print(f"  {model} error: {e}")
+                break
+    raise SystemExit("所有 Gemini TTS 模型都失败了，看上面的日志")
+
+
+def music_box():
+    def note(f, dur=0.42):
+        t = np.arange(int(SR * dur)) / SR
+        return 0.18 * np.exp(-3.5 * t) * (np.sin(2*np.pi*f*t) + .3*np.sin(4*np.pi*f*t) + .1*np.sin(6*np.pi*f*t))
+    C, D, E, F, G, A = 523.25, 587.33, 659.25, 698.46, 783.99, 880.0
+    mel = [C, C, G, G, A, A, G, None, F, F, E, E, D, D, C]  # 《小星星》，公有领域
+    return np.concatenate([note(f) if f else np.zeros(int(SR * .42)) for f in mel]).astype(np.float32)
+
+
+def main():
+    src, out = sys.argv[1], sys.argv[2]
+    voice = sys.argv[3] if len(sys.argv) > 3 else "Sulafat"
+    if not KEY:
+        raise SystemExit("没有 GEMINI_API_KEY")
+    paras = [p.strip() for p in open(src, encoding="utf-8").read().split("\n\n") if p.strip()]
+    # 每块约 1500 字：2–3 分钟的稿子一次请求读完，省额度，声音也更连贯
+    chunks, cur = [], ""
+    for p in paras:
+        if cur and len(cur) + len(p) > 1500:
+            chunks.append(cur); cur = ""
+        cur += p + "\n\n"
+    chunks.append(cur)
+    gap = np.zeros(int(SR * 0.8), dtype=np.float32)
+    parts = []
+    for i, c in enumerate(chunks, 1):
+        print(f"第 {i}/{len(chunks)} 块 ({len(c)} 字)")
+        parts += [tts(c, voice), gap]
+    m = music_box()
+    full = np.concatenate([m, np.zeros(int(SR * .4), dtype=np.float32), *parts, m * np.linspace(1, .3, len(m))])
+    full = (full / np.max(np.abs(full)) * 0.9 * 32767).astype(np.int16)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", "-",
+                    "-af", "loudnorm=I=-16:TP=-1.5", "-ar", "44100", "-b:a", "128k", out],
+                   input=full.tobytes(), check=True)
+    print(f"完成: {out}  ({len(full)/SR:.0f} 秒)")
+
+
+if __name__ == "__main__":
+    main()
