@@ -16,7 +16,11 @@ _clients = {}
 def client(space):
     from gradio_client import Client
     if space not in _clients:
-        _clients[space] = Client(space, hf_token=os.environ.get("HF_TOKEN") or None)
+        tok = os.environ.get("HF_TOKEN") or None
+        try:
+            _clients[space] = Client(space, token=tok) if tok else Client(space)
+        except TypeError:
+            _clients[space] = Client(space, hf_token=tok)
     return _clients[space]
 
 
