@@ -6,7 +6,7 @@
                      "input": "参考图路径（kontext 用）", "seed": 1, "w": 1344, "h": 768}]}
 已存在的 out 会跳过。
 """
-import json, os, sys, time, traceback
+import json, os, sys, time, traceback, urllib.error
 from PIL import Image
 
 KONTEXT_SPACES = ["black-forest-labs/FLUX.1-Kontext-Dev"]
@@ -55,6 +55,36 @@ def kontext(job):
     raise last
 
 
+def klein(job):
+    """Cloudflare Workers AI FLUX.2 [klein]：免费额度每天 1 万 neurons（约 40–50 张），最多 4 张参考图保持人物一致。"""
+    import base64, io, uuid, urllib.request
+    acct, tok = os.environ["CF_ACCOUNT_ID"], os.environ["CF_API_TOKEN"]
+    model = job.get("model", "@cf/black-forest-labs/flux-2-klein-4b")
+    fields = {"prompt": job["prompt"], "width": str(job.get("w", 1344)), "height": str(job.get("h", 768))}
+    if "seed" in job: fields["seed"] = str(job["seed"])
+    files = {}
+    for i, ref in enumerate(job.get("refs", [])[:4]):
+        im = Image.open(ref).convert("RGB"); im.thumbnail((500, 500))  # 参考图必须小于 512x512
+        b = io.BytesIO(); im.save(b, "PNG"); files[f"input_image_{i}"] = b.getvalue()
+    bd = uuid.uuid4().hex; body = b""
+    for k, v in fields.items():
+        body += f"--{bd}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n".encode()
+    for k, v in files.items():
+        body += f"--{bd}\r\nContent-Disposition: form-data; name=\"{k}\"; filename=\"{k}.png\"\r\nContent-Type: image/png\r\n\r\n".encode() + v + b"\r\n"
+    body += f"--{bd}--\r\n".encode()
+    req = urllib.request.Request(f"https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/{model}", data=body,
+                                 headers={"Authorization": f"Bearer {tok}", "Content-Type": f"multipart/form-data; boundary={bd}"})
+    try:
+        resp = json.load(urllib.request.urlopen(req, timeout=300))
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"HTTP {e.code}: {e.read().decode(errors='replace')[:400]}")
+    img = (resp.get("result") or {}).get("image")
+    if not img: raise RuntimeError(f"no image: {str(resp)[:300]}")
+    path = f"/tmp/klein_{uuid.uuid4().hex}.png"
+    open(path, "wb").write(base64.b64decode(img))
+    return path
+
+
 def main():
     spec = json.load(open(sys.argv[1], encoding="utf-8"))
     for sp in spec.get("probe", []):
@@ -71,7 +101,7 @@ def main():
         done = False
         for attempt in range(2):
             try:
-                res = (kontext if job.get("engine") == "kontext" else schnell)(job)
+                res = {"kontext": kontext, "klein": klein}.get(job.get("engine"), schnell)(job)
                 path = first_image_path(res)
                 im = Image.open(path).convert("RGB")
                 if "w" in job and job.get("engine") == "kontext":
@@ -80,7 +110,7 @@ def main():
             except Exception as e:
                 msg = str(e)
                 print(f"  failed: {msg[:400]}", flush=True)
-                if "quota" in msg.lower() or "exceeded" in msg.lower():
+                if "quota" in msg.lower() or "exceeded" in msg.lower() or "HTTP 429" in msg:
                     print("  GPU quota reached; stopping this run", flush=True)
                     print(f"done ok={ok} bad={bad + 1}"); return
                 time.sleep(20)

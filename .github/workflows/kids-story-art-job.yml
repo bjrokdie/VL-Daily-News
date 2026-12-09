@@ -23,6 +23,8 @@ jobs:
       - name: Draw
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
         run: python kids-story/art_job.py "kids-story/art/jobs/${{ inputs.spec }}"
       - name: Commit images
         if: always()
