@@ -1,0 +1,135 @@
+{
+ "probe": [
+  "black-forest-labs/FLUX.1-Kontext-Dev"
+ ],
+ "jobs": [
+  {
+   "out": "kids-story/art/cast/princess_0.png",
+   "engine": "schnell",
+   "seed": 200,
+   "w": 768,
+   "h": 1024,
+   "prompt": "children's picture book illustration, hand-painted gouache and colored pencil on textured paper, warm soft lighting, cute rounded character with big expressive eyes, painterly, no text, no letters, no signature, no watermark. Character design: full body, standing, front view, a sweet young princess girl about 16 years old, long wavy chestnut-brown hair falling past her shoulders, big brown eyes, rosy cheeks, simple soft-pink dress with short puffed sleeves and a white collar, pink shoes. Alone, plain warm cream paper background, nothing else."
+  },
+  {
+   "out": "kids-story/art/cast/princess_1.png",
+   "engine": "schnell",
+   "seed": 201,
+   "w": 768,
+   "h": 1024,
+   "prompt": "children's picture book illustration, hand-painted gouache and colored pencil on textured paper, warm soft lighting, cute rounded character with big expressive eyes, painterly, no text, no letters, no signature, no watermark. Character design: full body, standing, front view, a sweet young princess girl about 16 years old, long wavy chestnut-brown hair falling past her shoulders, big brown eyes, rosy cheeks, simple soft-pink dress with short puffed sleeves and a white collar, pink shoes. Alone, plain warm cream paper background, nothing else."
+  },
+  {
+   "out": "kids-story/art/cast/princess_2.png",
+   "engine": "schnell",
+   "seed": 202,
+   "w": 768,
+   "h": 1024,
+   "prompt": "children's picture book illustration, hand-painted gouache and colored pencil on textured paper, warm soft lighting, cute rounded character with big expressive eyes, painterly, no text, no letters, no signature, no watermark. Character design: full body, standing, front view, a sweet young princess girl about 16 years old, long wavy chestnut-brown hair falling past her shoulders, big brown eyes, rosy cheeks, simple soft-pink dress with short puffed sleeves and a white collar, pink shoes. Alone, plain warm cream paper background, nothing else."
+  },
+  {
+   "out": "kids-story/art/cast/princess_3.png",
+   "engine": "schnell",
+   "seed": 203,
+   "w": 768,
+   "h": 1024,
+   "prompt": "children's picture book illustration, hand-painted gouache and colored pencil on textured paper, warm soft lighting, cute rounded character with big expressive eyes, painterly, no text, no letters, no signature, no watermark. Character design: full body, standing, front view, a sweet young princess girl about 16 years old, long wavy chestnut-brown hair falling past her shoulders, big brown eyes, rosy cheeks, simple soft-pink dress with short puffed sleeves and a white collar, pink shoes. Alone, plain warm cream paper background, nothing else."
+  },
+  {
+   "out": "kids-story/art/cast/prince_0.png",
+   "engine": "schnell",
+   "seed": 200,
+   "w": 768,
+   "h": 1024,
+   "prompt": "children's picture book illustration, hand-painted gouache and colored pencil on textured paper, warm soft lighting, cute rounded character with big expressive eyes, painterly, no text, no letters, no signature, no watermark. Character design: full body, standing, front view, a kind young prince about 18 years old, short wavy golden-blond hair, small gold crown, blue tunic with a gold belt, bright red cape, brown boots. Alone, plain warm cream paper background, nothing else."
+  },
+  {
+   "out": "kids-story/art/cast/prince_1.png",
+   "engine": "schnell",
+   "seed": 201,
+   "w": 768,
+   "h": 1024,
+   "prompt": "children's picture book illustration, hand-painted gouache and colored pencil on textured paper, warm soft lighting, cute rounded character with big expressive eyes, painterly, no text, no letters, no signature, no watermark. Character design: full body, standing, front view, a kind young prince about 18 years old, short wavy golden-blond hair, small gold crown, blue tunic with a gold belt, bright red cape, brown boots. Alone, plain warm cream paper background, nothing else."
+  },
+  {
+   "out": "kids-story/art/cast/prince_2.png",
+   "engine": "schnell",
+   "seed": 202,
+   "w": 768,
+   "h": 1024,
+   "prompt": "children's picture book illustration, hand-painted gouache and colored pencil on textured paper, warm soft lighting, cute rounded character with big expressive eyes, painterly, no text, no letters, no signature, no watermark. Character design: full body, standing, front view, a kind young prince about 18 years old, short wavy golden-blond hair, small gold crown, blue tunic with a gold belt, bright red cape, brown boots. Alone, plain warm cream paper background, nothing else."
+  },
+  {
+   "out": "kids-story/art/cast/prince_3.png",
+   "engine": "schnell",
+   "seed": 203,
+   "w": 768,
+   "h": 1024,
+   "prompt": "children's picture book illustration, hand-painted gouache and colored pencil on textured paper, warm soft lighting, cute rounded character with big expressive eyes, painterly, no text, no letters, no signature, no watermark. Character design: full body, standing, front view, a kind young prince about 18 years old, short wavy golden-blond hair, small gold crown, blue tunic with a gold belt, bright red cape, brown boots. Alone, plain warm cream paper background, nothing else."
+  },
+  {
+   "out": "kids-story/art/cast/king_0.png",
+   "engine": "schnell",
+   "seed": 200,
+   "w": 768,
+   "h": 1024,
+   "prompt": "children's picture book illustration, hand-painted gouache and colored pencil on textured paper, warm soft lighting, cute rounded character with big expressive eyes, painterly, no text, no letters, no signature, no watermark. Character design: full body, standing, front view, a round jolly old king, big fluffy white beard and white moustache, rosy nose, tall gold crown with red jewels, red velvet robe with white fur trim, purple cape. Alone, plain warm cream paper background, nothing else."
+  },
+  {
+   "out": "kids-story/art/cast/king_1.png",
+   "engine": "schnell",
+   "seed": 201,
+   "w": 768,
+   "h": 1024,
+   "prompt": "children's picture book illustration, hand-painted gouache and colored pencil on textured paper, warm soft lighting, cute rounded character with big expressive eyes, painterly, no text, no letters, no signature, no watermark. Character design: full body, standing, front view, a round jolly old king, big fluffy white beard and white moustache, rosy nose, tall gold crown with red jewels, red velvet robe with white fur trim, purple cape. Alone, plain warm cream paper background, nothing else."
+  },
+  {
+   "out": "kids-story/art/cast/king_2.png",
+   "engine": "schnell",
+   "seed": 202,
+   "w": 768,
+   "h": 1024,
+   "prompt": "children's picture book illustration, hand-painted gouache and colored pencil on textured paper, warm soft lighting, cute rounded character with big expressive eyes, painterly, no text, no letters, no signature, no watermark. Character design: full body, standing, front view, a round jolly old king, big fluffy white beard and white moustache, rosy nose, tall gold crown with red jewels, red velvet robe with white fur trim, purple cape. Alone, plain warm cream paper background, nothing else."
+  },
+  {
+   "out": "kids-story/art/cast/king_3.png",
+   "engine": "schnell",
+   "seed": 203,
+   "w": 768,
+   "h": 1024,
+   "prompt": "children's picture book illustration, hand-painted gouache and colored pencil on textured paper, warm soft lighting, cute rounded character with big expressive eyes, painterly, no text, no letters, no signature, no watermark. Character design: full body, standing, front view, a round jolly old king, big fluffy white beard and white moustache, rosy nose, tall gold crown with red jewels, red velvet robe with white fur trim, purple cape. Alone, plain warm cream paper background, nothing else."
+  },
+  {
+   "out": "kids-story/art/cast/queen_0.png",
+   "engine": "schnell",
+   "seed": 200,
+   "w": 768,
+   "h": 1024,
+   "prompt": "children's picture book illustration, hand-painted gouache and colored pencil on textured paper, warm soft lighting, cute rounded character with big expressive eyes, painterly, no text, no letters, no signature, no watermark. Character design: full body, standing, front view, a slender elegant queen, black hair in a neat bun, small gold tiara crown, lavender-purple long gown, a slightly mischievous kind smile. Alone, plain warm cream paper background, nothing else."
+  },
+  {
+   "out": "kids-story/art/cast/queen_1.png",
+   "engine": "schnell",
+   "seed": 201,
+   "w": 768,
+   "h": 1024,
+   "prompt": "children's picture book illustration, hand-painted gouache and colored pencil on textured paper, warm soft lighting, cute rounded character with big expressive eyes, painterly, no text, no letters, no signature, no watermark. Character design: full body, standing, front view, a slender elegant queen, black hair in a neat bun, small gold tiara crown, lavender-purple long gown, a slightly mischievous kind smile. Alone, plain warm cream paper background, nothing else."
+  },
+  {
+   "out": "kids-story/art/cast/queen_2.png",
+   "engine": "schnell",
+   "seed": 202,
+   "w": 768,
+   "h": 1024,
+   "prompt": "children's picture book illustration, hand-painted gouache and colored pencil on textured paper, warm soft lighting, cute rounded character with big expressive eyes, painterly, no text, no letters, no signature, no watermark. Character design: full body, standing, front view, a slender elegant queen, black hair in a neat bun, small gold tiara crown, lavender-purple long gown, a slightly mischievous kind smile. Alone, plain warm cream paper background, nothing else."
+  },
+  {
+   "out": "kids-story/art/cast/queen_3.png",
+   "engine": "schnell",
+   "seed": 203,
+   "w": 768,
+   "h": 1024,
+   "prompt": "children's picture book illustration, hand-painted gouache and colored pencil on textured paper, warm soft lighting, cute rounded character with big expressive eyes, painterly, no text, no letters, no signature, no watermark. Character design: full body, standing, front view, a slender elegant queen, black hair in a neat bun, small gold tiara crown, lavender-purple long gown, a slightly mischievous kind smile. Alone, plain warm cream paper background, nothing else."
+  }
+ ]
+}
