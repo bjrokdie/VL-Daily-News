@@ -18,10 +18,10 @@ SR = 24000
 BASE = "https://bjrokdie.github.io/VL-Daily-News"
 KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 SPEAKERS = {"MAYA": ("Maya", "Sulafat"), "LEO": ("Leo", "Achird")}  # Sulafat = warm, Achird = friendly
-DIRECTION = ("Read this as a calm, unhurried morning news conversation between two colleagues, Maya and Leo. "
-             "Natural and understated, like people talking quietly over coffee: relaxed pace, even energy, "
-             "no performed enthusiasm, no announcer voice.")
-STYLE = "calm, relaxed and understated; natural conversational pace; not upbeat"
+DIRECTION = ("Read this as a lively, upbeat morning show between two friends, Maya and Leo. "
+             "Warm, energetic and fun, with real chemistry and genuine reactions; natural and spontaneous, "
+             "like they're actually talking, not reading a script.")
+STYLE = "lively, warm and upbeat morning-show energy; natural and spontaneous, not scripted"
 LOG = []
 
 def log(*a):
