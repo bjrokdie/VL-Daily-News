@@ -18,9 +18,10 @@ SR = 24000
 BASE = "https://bjrokdie.github.io/VL-Daily-News"
 KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 SPEAKERS = {"MAYA": ("Maya", "Sulafat"), "LEO": ("Leo", "Achird")}  # Sulafat = warm, Achird = friendly
-DIRECTION = ("Read this as a relaxed, upbeat morning news podcast between two friends, Maya and Leo. "
-             "Natural, conversational and warm, like real people chatting over coffee: varied pace, "
-             "genuine reactions, quick back-and-forth. Do not sound like a newsreader.")
+DIRECTION = ("Read this as a calm, unhurried morning news conversation between two colleagues, Maya and Leo. "
+             "Natural and understated, like people talking quietly over coffee: relaxed pace, even energy, "
+             "no performed enthusiasm, no announcer voice.")
+STYLE = "calm, relaxed and understated; natural conversational pace; not upbeat"
 LOG = []
 
 def log(*a):
@@ -83,7 +84,7 @@ def req_generate_content(model, turns):
 def req_interactions(model, turns):
     url = "https://generativelanguage.googleapis.com/v1beta/interactions"
     items = [{"type": "text", "text": undot(t),
-              "annotations": [{"type": "speech_metadata", "speaker": SPEAKERS[s][0]}]} for s, t in turns]
+              "annotations": [{"type": "speech_metadata", "speaker": SPEAKERS[s][0], "style": STYLE}]} for s, t in turns]
     body = {"model": model, "input": items, "response_format": {"type": "audio"},
             "generation_config": {"speech_config": {"speakers": [{"speaker": n, "voice": v} for n, v in SPEAKERS.values()]}}}
     return http(url, body)
