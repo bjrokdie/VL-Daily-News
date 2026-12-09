@@ -1,4 +1,0 @@
-test-duo: 2 blocks, 19 turns
-gemini ok via interactions/gemini-3.8-flash-tts: 51.0s
-gemini ok via interactions/gemini-3.8-flash-tts: 35.0s
-wrote /home/runner/work/VL-Daily-News/VL-Daily-News/tests/test-duo.mp3: 1.6 min, engines: ['gemini']

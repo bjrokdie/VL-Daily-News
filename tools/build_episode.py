@@ -169,6 +169,32 @@ def kokoro_block(turns):
         parts += [a.astype(np.float32), np.zeros(int(0.25 * SR), np.float32)]
     return np.concatenate(parts)
 
+# ---------------------------------------------------------------- chunking
+MAX_WORDS = 550  # ~4 minutes per Gemini request
+
+def words(turns): return sum(len(re.sub(r"<[^>]+>", "", t).split()) for _, t in turns)
+
+def split_turns(turns, limit):
+    chunks, cur = [], []
+    for t in turns:
+        if cur and words(cur + [t]) > limit: chunks.append(cur); cur = []
+        cur.append(t)
+    if cur: chunks.append(cur)
+    return chunks
+
+def synth(turns, depth=0):
+    """Gemini with a truncation check: if the audio is far shorter than the text needs, split and redo."""
+    a = gemini_block(turns)
+    if a is None: return None
+    need = words(turns) / 3.2  # seconds at a brisk 190 wpm
+    if len(a) / SR < 0.6 * need and len(turns) > 1 and depth < 2:
+        log(f"audio looks truncated ({len(a)/SR:.0f}s for {words(turns)} words); splitting")
+        half = len(turns) // 2
+        parts = [synth(turns[:half], depth + 1), synth(turns[half:], depth + 1)]
+        if any(p is None for p in parts): return None
+        return np.concatenate([parts[0], np.zeros(int(0.25 * SR), np.float32), parts[1]])
+    return a
+
 # ---------------------------------------------------------------- assemble
 def sh(cmd): subprocess.run(cmd, shell=True, check=True)
 
@@ -182,11 +208,14 @@ def main(script):
     chime, _ = sf.read(f"{tmp}/chime.wav", dtype="float32")
     engine_used = set(); voice = []
     for i, turns in enumerate(blocks):
-        a = gemini_block(turns)
-        if a is None:
-            log(f"block {i}: falling back to Kokoro"); a = kokoro_block(turns); engine_used.add("kokoro")
-        else: engine_used.add("gemini")
-        a = a / max(1e-6, np.max(np.abs(a))) * 0.9
+        pieces = []
+        for chunk in split_turns(turns, MAX_WORDS):
+            a = synth(chunk)
+            if a is None:
+                log(f"block {i}: falling back to Kokoro"); a = kokoro_block(chunk); engine_used.add("kokoro")
+            else: engine_used.add("gemini")
+            pieces += [a / max(1e-6, np.max(np.abs(a))) * 0.9, np.zeros(int(0.25 * SR), np.float32)]
+        a = np.concatenate(pieces[:-1])
         if i: voice += [np.zeros(int(0.4 * SR), np.float32), chime * 0.8, np.zeros(int(0.3 * SR), np.float32)]
         voice.append(a)
     sf.write(f"{tmp}/voice.wav", np.concatenate(voice), SR)
