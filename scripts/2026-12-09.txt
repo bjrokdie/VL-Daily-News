@@ -1,0 +1,137 @@
+MAYA: Hey, good morning, Violet! It's Wednesday, December ninth, I'm Maya.
+LEO: And I'm Leo, and I have already checked the sky twice this morning, which tells you everything about my life.
+MAYA: Well, the sky is cooperating. Denver gets a mostly sunny day with a high near forty eight. But it turns breezy this afternoon, northwest winds around seven to seventeen miles an hour with gusts up to about thirty four.
+LEO: Translation: if you've got a light holiday wreath on the front door, maybe zip-tie it.
+MAYA: Ha, good tip. Tonight is mostly clear with a low around twenty four, no snow, no rain, and no weather alerts. And the warm-up keeps going, the Weather Service has Friday sunny with a high near fifty seven.
+LEO: Fifty seven in December. I'll take it, but the ski resorts are side-eyeing us.
+MAYA: On the show today: it's Fed day, and a rate HIKE is basically priced in.
+LEO: Microsoft asks Congress for the power to block dangerous AI models before they launch, and Anthropic draws a line on code-breaking.
+MAYA: Plus, the cable stocks had a day you're going to want to hear about. And Colorado's new AI hiring rules are nearly final.
+===
+MAYA: Let's kick off with AI, because the encryption story from earlier this week just keeps rippling outward.
+LEO: Quick refresher for me. This is the thing where AI models found a weakness in the math that protects internet traffic?
+MAYA: That's the one. Anthropic and OpenAI reported that their frontier models independently found weaknesses in widely used cryptography. The New York Times, citing unnamed sources, described it as a mathematical attack on a weaker variant of elliptic curve cryptography. The NSA called the threat significant and urged a fast move to post-quantum encryption.
+LEO: And now the companies are reacting.
+MAYA: Yesterday, two big moves. First, Microsoft. Company president Brad Smith published a proposal asking Congress to pass a bipartisan AI safety law in the first half of twenty twenty seven. The core idea: the government would test the most powerful models before release, and regulators could DELAY a launch until a company puts safety fixes in place.
+LEO: Wait, a tech company asking to be told "not yet"?
+MAYA: It's not totally new for Microsoft, they've pushed for federal oversight since at least twenty twenty three. But this goes further. Smith floated reserving some of the riskiest AI research for government labs, limiting private use of AI tools built to break encryption, and, this one's interesting, bank-style "know your customer" checks for cloud providers.
+LEO: Like when you open a bank account and they want your ID.
+MAYA: Exactly that. If you want frontier-scale computing power or access to high-risk capabilities, you'd have to verify who you are.
+LEO: Here's the skeptic's version, though. Microsoft sells access to OpenAI's and Anthropic's models, and Yahoo Finance noted it still trails those two in building the most advanced models. Rules that make launches slower and pricier can be easier on the biggest players than on smaller rivals.
+MAYA: That's a fair criticism people raise about any big-company call for regulation. Supporters say the risks are now concrete enough that some guardrails beat none. And notably, OpenAI and Anthropic made similar calls last week.
+LEO: What did they say?
+MAYA: OpenAI called for limits on how far AI should be allowed to surpass human intelligence. Anthropic said it would wait fourteen days before using a new model to help build its successor, and CEO Dario Amodei called for mandatory outside testing. He also ruled out a one-company pause, saying any halt would have to include China.
+LEO: Which, let's be honest, is the part that makes any pause really hard.
+MAYA: That's the sticking point every time. A slowdown that only binds American labs is a tough sell when the competition is global.
+LEO: And Anthropic did its own thing yesterday too, right?
+MAYA: It did. Anthropic updated its usage policy to ban using Claude to develop new or better ways to break widely used cryptography, or to solve the math that encryption depends on. It's effective immediately.
+LEO: What can you still do?
+MAYA: According to The Hacker News, you can still add encryption to an app, find flaws in how cryptography is implemented, or fix outdated settings. Anthropic expects the safeguards to touch fewer than six thousandths of one percent of sessions on its top model, and it admits some legit research may get blocked by mistake.
+LEO: Six thousandths of a percent. That's, like, the number of people who actually read the terms of service.
+MAYA: <laugh> Probably generous. And there's a ripple for regular web browsing too. Google plans to stop trusting certain certificate authorities using a common elliptic curve key type, P two fifty six, in Chrome starting March fifteenth, and Microsoft Edge will follow. LEO: Wait, what does that mean for me, sitting in Chrome?
+MAYA: For you, probably nothing visible. For website operators, it's homework. A Bitsight analysis found that key type is the most commonly issued, about forty three percent of certificates. That means plenty of sites will need to swap theirs before spring.
+LEO: Ah, the classic "IT team quietly saves the day" situation.
+MAYA: Pretty much. Chinese AI company MiniMax also restricted some capabilities of its latest model and delayed releasing its weights.
+LEO: Let's do the chip drama, because Nvidia has had a week.
+MAYA: Oh, it has. Nvidia closed about flat yesterday after a four-day slide of roughly sixteen percent. That slide came after it delayed its quarterly filing and disclosed weaknesses in its internal financial controls. And tomorrow, Thursday, CEO Jensen Huang is scheduled to testify in a classified hearing before the House Intelligence Committee.
+LEO: What's that one about?
+MAYA: CBS News reports he's faced bipartisan scrutiny over his relationship with a suspected Chinese intelligence asset, and over whether Nvidia's controls kept advanced chips from being diverted to China. He spent about fifteen hours with lawmakers last week, and Vice President Vance said Congress should strengthen export controls. Huang hasn't been charged with anything, and this hearing is behind closed doors.
+LEO: Closed doors, so we probably won't hear much Thursday night.
+MAYA: Probably not. Couple of quick hits before we move on. Google rolled out a new image model, Nano Banana three, in Search and the Gemini app. And The New York Times sued SpaceX's AI unit, alleging its Grok chatbot was built on the Times' copyrighted articles.
+LEO: Another week, another copyright lawsuit. At this point the lawyers should get their own AI model.
+===
+LEO: Okay, money time. Maya, after Monday's ugly session, did Wall Street find its footing?
+MAYA: Remind me how ugly we're talking.
+LEO: You're asking ME? <short pause> Fine. Monday the Nasdaq dropped one and a half percent, the S and P lost about one percent.
+MAYA: Nice, you did the homework. That was worry about AI valuations and Nvidia's problems. Sandisk fell more than eleven percent and Vertiv almost nine.
+MAYA: Mostly, yes. Tuesday the Dow gained three hundred eighteen points, about six tenths of a percent, to close at fifty thousand seven hundred thirty nine. The S and P five hundred rose about half a percent to seven thousand two hundred fifty seven. The Nasdaq was the leader, up eight tenths of a percent.
+LEO: And small caps?
+MAYA: The Russell two thousand actually slipped about three tenths of a percent. This was a big-name tech and software rebound. Microsoft jumped about four percent, its best move in a while, as software stocks rallied.
+LEO: Because of the safety proposal?
+MAYA: Partly the broader software mood. Security stocks were hot after all the encryption news. SailPoint popped about eleven percent after raising its operating income outlook, Okta about ten percent, CrowdStrike about six.
+LEO: Makes sense, everyone's suddenly thinking about locks.
+MAYA: Now, Violet, this next one is your world. Cable stocks had a monster day. Charter closed up roughly eleven and a half percent, and Comcast rose about eight and a half percent.
+LEO: Cable? Up double digits? I thought the story was that fiber and fixed wireless were eating cable's lunch.
+MAYA: That IS the backdrop, which is why the move is so striking. At a UBS conference, AT&T CEO John Stankey said AT&T's fourth-quarter broadband additions would be lighter, calling it "typically just not a great broadband quarter." Investors read that as slower fiber growth and fewer customers leaving cable.
+LEO: Hold on. Cable's rival basically said "we're having a slow quarter," and cable's stock threw a party.
+MAYA: <laugh> Pretty much. Comcast also had its own boosts. Wolfe Research upgraded it to outperform, partly on the planned separation of NBCUniversal and Sky, which Comcast says is still on track for mid twenty twenty seven. And at the same conference, Comcast's CFO forecast record wireless line additions and narrower broadband losses.
+LEO: And the skeptic's corner?
+MAYA: The losses are still real. Charter lost two hundred thirty three thousand internet customers in the third quarter on a pro forma basis, and Comcast lost about one hundred forty four thousand residential broadband customers. AT&T is building more than four million fiber locations a year. One good day doesn't change that trend. AT&T and T-Mobile each slipped about two percent.
+LEO: Got it. What about Tesla, after the SpaceX merger news?
+MAYA: Tesla fell about one percent Tuesday after a roughly ten percent drop Monday, when merger talks with SpaceX ended. Amazon rose almost two percent, helped by a small delivery-robot field test in Austin.
+LEO: Little robots on sidewalks. Do they wave?
+MAYA: Not that we know of. One more mover worth a mention: Cogent Biosciences plunged about thirty two percent after reports the FDA will likely extend its decision date on a key drug, citing possible liver injury.
+LEO: Yikes. Biotech really is a different sport.
+LEO: Bonds and bitcoin, give me the speed round.
+MAYA: The ten-year Treasury yield sat right at five percent. Oil fell for a fourth straight session, with US crude around eighty one dollars a barrel. And bitcoin steadied above forty seven thousand dollars, but it's still down about twenty two percent since late November.
+LEO: Oof. And didn't the stock market's hours change this week?
+MAYA: They did. Major US exchanges started trading twenty three hours a day, five days a week, on Monday. Analysts warn overnight trading could be thinner, meaning bigger price swings.
+LEO: Great, now I can doom-check my retirement account at three in the morning.
+===
+MAYA: And that brings us right to the big event of the day: the Federal Reserve.
+LEO: Here's where I get nervous. We're used to hearing about rate CUTS, and this time it's going the other way?
+MAYA: It is. The Fed wraps up its two-day meeting today, with the decision this afternoon Eastern time, so around lunchtime here in Denver. Markets overwhelmingly expect a quarter-point hike, which would move the target range to four to four and a quarter percent. Fed funds futures put the odds at about ninety five percent.
+LEO: Why hike when the last jobs report showed the economy actually LOST jobs?
+MAYA: That's the tension everybody's talking about. November payrolls fell by six thousand. But inflation has stayed stubbornly high, oil and fuel prices have been elevated, and Bloomberg Economics notes the unemployment rate has been falling. The Fed's argument for hiking is about getting inflation under control. This would be the second hike this cycle, after September's, which was the first increase since twenty twenty three.
+LEO: And not everyone's on board.
+MAYA: Definitely not. President Trump has been pressing the Fed for a "giant" cut. Some economists warn hiking into weak hiring risks tipping the economy over. Others argue that letting inflation run hotter is the bigger long-term danger. That's the debate the Fed is weighing.
+LEO: Okay, practical question. What does this mean for my mortgage?
+MAYA: If you have a fixed-rate mortgage, nothing changes on your payment. Credit card rates and other variable-rate debt tend to move up with the Fed. Mortgage rates track longer-term yields more than the Fed rate directly, and that ten-year yield is already around five percent. Savers, on the flip side, may see slightly better yields on savings accounts and CDs.
+LEO: The classic good news, bad news.
+MAYA: Exactly. And watch the "dot plot" this afternoon, which shows where Fed officials think rates are headed in twenty twenty seven.
+LEO: Is the Fed doing this alone?
+MAYA: Not at all, this is a global wave. The Bank of Canada is also expected to raise rates today. And Bloomberg reports the European Central Bank and Bank of England are widely expected to hike on December seventeenth, with the Bank of Japan possibly following the next day.
+LEO: Central banks hiking in a pack. Like a group chat where everyone suddenly agrees.
+MAYA: <laugh> A rare event. More data is coming, too. November consumer prices come out tomorrow, and economists expect a modest overall decline from cheaper fuel. Existing-home sales are expected to fall to a sixteen-year low.
+LEO: And China?
+MAYA: China's consumer prices rose six tenths of a percent from a year earlier in November, the weakest since July. But factory-gate prices, what producers charge, rose five point three percent. Some reports point to strong tech demand, with prices for data storage devices up sharply.
+LEO: Storage prices. The AI boom really does touch everything.
+MAYA: It really does. And one bit of relief on the energy side: Brent crude has dropped to around eighty nine dollars, as supply growth has outweighed worries about shipping risks in the Strait of Hormuz.
+LEO: Which, at some point, maybe shows up at the gas pump?
+MAYA: That's what forecasters are hoping for in tomorrow's inflation number, cheaper fuel pulling the headline down. Whether it's enough to change the Fed's thinking next year is a whole other question.
+===
+LEO: Let's go shopping. Or, I guess, let's let the robots go shopping.
+MAYA: <laugh> That's basically the whole section. Start with a new survey reported by Bloomberg. Consumer Intelligence Research Partners asked a thousand Amazon customers about AI shopping tools. About sixteen percent said they use AI to shop.
+LEO: And they're using Amazon's assistant, obviously?
+MAYA: Nope. Among those AI shoppers, about half used ChatGPT, forty five percent used Google's Gemini, and only about a quarter used Alexa for Shopping. Even loyal Amazon customers are about twice as likely to turn to an outside assistant.
+LEO: Ouch for Alexa. That's like hosting a party and your guests order takeout.
+MAYA: The counterpoint is that a lot of those shoppers probably still check out on Amazon. The question is who controls the first step, the search, and that's where the ad dollars are.
+LEO: What's Walmart doing?
+MAYA: Walmart's leaning in, with guardrails. Customers can set up "Agent Profiles" that let outside AI agents buy for them, with spending caps of fifty, one hundred, or two hundred dollars. The agents can't see your card details or change payment methods, and you can revoke access anytime. Walmart says US usage of its own assistant, Sparky, rose one hundred twenty nine percent from a year earlier.
+LEO: A two hundred dollar cap. Smart, because I do NOT trust an AI unsupervised during a holiday sale.
+MAYA: Meanwhile, Shopify is making its merchants easier for those agents to pick. It's now showing AI shopping agents delivery costs and delivery dates, so a bot can tell you "this one arrives Friday" before you commit.
+LEO: That's the stuff that actually decides whether I buy something.
+MAYA: Same here. Shipping date beats a five percent coupon for me every December.
+LEO: Oh, totally. Nobody wants the gift that shows up on the twenty sixth.
+MAYA: And on the build side, Alibaba unveiled new models this week, including a video model that makes clips up to forty five seconds long with sound, the kind of tool sellers can use for product videos.
+===
+MAYA: Now let's head home to Colorado, starting with a story that hits anyone who's ever applied for a job.
+LEO: Which is all of us.
+MAYA: Colorado's Department of Law adopted final rules for the state's rewritten AI law, the one that replaced the original Colorado AI Act. They cover what the law calls automated decision-making technology in big decisions like hiring, lending, and housing. They also cover a separate chatbot safety law.
+LEO: Chatbots, like customer service bots?
+MAYA: Conversational AI services in general. Operators have to tell you you're talking to an AI, estimate users' ages, add protections for teens, keep safety protocols for users in crisis, and file annual reports with the attorney general.
+LEO: Huh. So the bot has to admit it's a bot. Honestly, good.
+LEO: Translate that for a job seeker.
+MAYA: Forbes walked through the hiring piece. If an employer uses an AI tool to filter applicants, it's presumed the tool influenced the decision. Employers have to give advance notice that they use it. If it contributes to a rejection, they owe you a plain-language explanation within thirty days. And you can ask for human review, which generally has to be done within forty five days.
+LEO: So the rejection email might actually tell me WHY. Revolutionary.
+MAYA: Maybe. The requirements apply to decisions made on or after January first. But there are two caveats. The rules still need a few formal steps before they take effect, and a federal court order in a case brought by Elon Musk's xAI is temporarily limiting the attorney general's enforcement while a judge considers an injunction.
+LEO: And businesses?
+MAYA: Industry groups have argued these rules add cost and legal risk, especially for smaller firms. Consumer advocates say people deserve to know when software is judging them. For Violet's product brain: if you build features that score or rank people, this is the kind of rule that shapes the design.
+LEO: Speaking of business mood, there was a state report this week, too.
+MAYA: Yep. The governor's Competitiveness Council presented a report in Denver Monday. A couple of numbers jumped out. About eighty one thousand people left Colorado's labor force over the past two years. And sixty seven percent of business leaders surveyed said the state's economy is on the wrong track.
+LEO: That's grim.
+MAYA: But it's mixed. Unemployment held at four point one percent, a bit below the national rate. And participants noted Colorado had the fourth-fastest growth in per-person GDP over the past fifteen years. One concern: a Greenwood Village think tank found Colorado is losing public company headquarters at twice the rate it gains new ones.
+LEO: Any local angle on those cable stocks?
+MAYA: There is. Both Comcast and Charter have big operations along the Front Range, so a lot of Denver-area paychecks and stock plans moved yesterday. And the Fed decision lands on a housing market that's already soft here, with the metro median home price down from a year ago.
+LEO: Let's do some quick business bites, Denver style.
+MAYA: From BusinessDen: Equinox plans to open its first Colorado gym in Cherry Creek. A discount office buyer called RCS bought an office tower in Glendale, a sign of where office values are. And a software company that went fully remote years ago is now tripling down on Denver office space.
+LEO: The office comeback, one lease at a time.
+MAYA: And finally, yesterday was Colorado Gives Day. Last year's campaign raised a record fifty six point six million dollars from more than one hundred three thousand donors. Organizers say nonprofits are struggling this year, with federal funding cuts that haven't come back. Totals should be out soon, and donations through the month still count.
+LEO: Nice way to end the section. Generosity, Colorado style.
+===
+MAYA: That's the show! Quick recap. The Fed is expected to raise rates a quarter point this afternoon, while Canada's central bank is expected to hike too.
+LEO: Microsoft wants Congress to be able to delay dangerous AI launches, and Anthropic banned using Claude to crack encryption.
+MAYA: And cable stocks surged, Charter up about eleven and a half percent, Comcast about eight and a half, after AT&T warned of a slow broadband quarter.
+LEO: Hold onto your hat in that afternoon wind, Violet, and enjoy the sunshine.
+MAYA: Thanks for listening, have a great Wednesday!
+LEO: See you tomorrow!
