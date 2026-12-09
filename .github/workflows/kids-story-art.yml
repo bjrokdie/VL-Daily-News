@@ -1,0 +1,40 @@
+name: Kids story illustrations (Gemini image)
+
+on:
+  workflow_dispatch:
+    inputs:
+      spec:
+        description: "插画设定文件（在 kids-story/art/ 里）"
+        default: "wandou-gongzhu.json"
+      only:
+        description: "只画这几张（场景名，用空格分开；留空 = 画所有还没画的）"
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  art:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Draw
+        env:
+          # 图像模型没有免费额度，需要开了付费的 key。建议用单独的 Google 项目，
+          # 这样新闻用的 GEMINI_API_KEY 还能保持免费。
+          GEMINI_IMAGE_KEY: ${{ secrets.GEMINI_IMAGE_KEY }}
+          ONLY: ${{ inputs.only }}
+        run: python kids-story/illustrate.py "kids-story/art/${{ inputs.spec }}"
+      - name: Commit images
+        if: always()
+        run: |
+          git config user.name "vl-daily-news-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add kids-story/art
+          git diff --cached --quiet && exit 0
+          git commit -m "Kids story art: ${{ inputs.spec }}"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
