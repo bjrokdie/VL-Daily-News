@@ -227,6 +227,11 @@ def main(script):
     sf.write(f"{tmp}/voice.wav", np.concatenate(voice), SR)
     outdir = os.path.join(ROOT, "tests" if test else "episodes"); os.makedirs(outdir, exist_ok=True)
     mp3 = os.path.join(outdir, f"{name}.mp3")
+    if not test:  # a remake of an existing day gets a new file name, so podcast apps treat it as a new episode
+        old = sorted(f for f in os.listdir(outdir) if f.startswith(name) and f.endswith(".mp3"))
+        if old:
+            mp3 = os.path.join(outdir, f"{name}-v{len(old) + 1}.mp3")
+            for f in old: os.remove(os.path.join(outdir, f)); log("replaced", f)
     sh(f"bash {ROOT}/tools/mix.sh {tmp}/voice.wav {tmp}/bgm.wav {mp3}")
     dur = float(subprocess.check_output(f"ffprobe -v error -show_entries format=duration -of csv=p=0 {mp3}", shell=True))
     log(f"wrote {mp3}: {dur/60:.1f} min, engines: {sorted(engine_used)}")
@@ -235,7 +240,8 @@ def main(script):
         meta = json.load(open(meta_p)) if os.path.exists(meta_p) else {}
         side = os.path.splitext(script)[0] + ".json"
         desc = json.load(open(side)).get("desc", "") if os.path.exists(side) else ""
-        meta[f"{name}.mp3"] = {"desc": desc, "engine": sorted(engine_used)}
+        for f in [f for f in meta if f.startswith(name)]: meta.pop(f)
+        meta[os.path.basename(mp3)] = {"desc": desc, "engine": sorted(engine_used)}
         prune(meta); json.dump(meta, open(meta_p, "w"), indent=1)
         build_feed(meta)
     os.makedirs(os.path.join(ROOT, "logs"), exist_ok=True)
