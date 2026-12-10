@@ -1,0 +1,132 @@
+MAYA: Hey, good morning, Denver! It's Thursday, December tenth. I'm Maya.
+LEO: And I'm Leo, and I'm wearing a T-shirt under my sweater today, because I've been told it's basically spring out there.
+MAYA: You've been told correctly. The National Weather Service has Denver sunny today with a high near fifty six, and just a light south-southwest breeze, gusts maybe up to sixteen miles an hour. Tonight is mostly clear, with a low around thirty one.
+LEO: And tomorrow?
+MAYA: Even warmer. Friday climbs to around sixty under sunny skies. But here's the twist: Friday night clouds roll in, there's a slight chance of rain early in the evening, and then snow is likely after about eight o'clock. Sixty percent chance.
+LEO: Wait, sixty degrees and then snow on the same day? That is the most Colorado sentence ever spoken.
+MAYA: <laugh> It really is. Saturday tops out only around thirty five, with a small chance of snow lingering in the morning. No weather alerts right now, but if you've got plans Friday night, maybe keep the snow brush in the car.
+LEO: Noted. Snow brush, check. What's on the show today?
+MAYA: The Fed raised rates yesterday and signaled MORE hikes next year, and the November inflation numbers just dropped this morning.
+LEO: Nvidia's CEO heads into a closed-door hearing with House Intelligence today, and Google's new AI coworkers have arrived.
+MAYA: Plus, Amazon's data center arm buys a big chunk of land out by the airport, and Colorado hemp businesses are bracing for a federal rule that kicks in tomorrow.
+===
+MAYA: Let's start with AI, and with Nvidia, because today is a big day for Jensen Huang.
+LEO: Give me the quick version. I know there's a spy story in here somewhere.
+MAYA: There is. Huang is scheduled to testify behind closed doors this morning before the House Intelligence Committee. It's his third appearance in front of lawmakers in recent weeks. The background: he resigned and was later rehired after revelations of a relationship with a woman named Alice Huang, who US officials say was a high-ranking official at Megaspeed, a Singapore-based Nvidia partner, and who has been accused of being a Chinese spy.
+LEO: Oof. And the concern is the chips?
+MAYA: The chips are the whole story. Officials say Megaspeed helped China get Nvidia chips despite US export controls. Huang denies knowing about any smuggling scheme and says she wasn't a spy. But under oath last week, he did acknowledge, quote, "Regretfully, I do believe computers are being smuggled with our chips in it."
+LEO: That's a pretty big shift from "we found no evidence."
+MAYA: It is. And separately, the Justice Department has an indictment accusing an executive working for Megaspeed of trying to divert Nvidia chips to China. Megaspeed denies wrongdoing.
+LEO: And then Nvidia's paperwork finally showed up, right? The filing that was late?
+MAYA: Yep, the quarterly report it missed the deadline on. Nvidia filed it yesterday, and it's a revealing document. It discloses multiple securities class actions and shareholder lawsuits tied to the Megaspeed relationship. It lists the possible loss of Huang as CEO as a new risk factor. And it reports what's called a material weakness in internal controls, saying senior management "failed to set an appropriate tone at the top."
+LEO: That's a phrase you never want to read about yourself.
+MAYA: Definitely not. And in a separate filing, Nvidia said Huang forfeited unvested stock awards worth about one hundred eighty nine million dollars when he resigned. His base salary is now one dollar.
+LEO: One dollar. Well, he's not buying the coffee for the team this week.
+MAYA: Probably not. Interestingly, Nvidia's stock still rose about two point three percent yesterday, so investors seemed relieved the filing was finally out.
+LEO: Let's switch gears, because Google did something I actually want to try. Mini AI coworkers?
+MAYA: Yes, they're called "minis." Google is rolling out what it calls the Gemini agent globally, including inside Google Workspace. The idea is you give it a high-level goal, and it runs in the cloud across your company's data and tools, and not just Google's, it can work with Microsoft three sixty five, Salesforce and Slack too.
+LEO: And the minis are...?
+MAYA: Specialized little agents you create just by describing them in plain language. You can give them an avatar, and they handle recurring work, like customer onboarding or a weekly pipeline report. You can call on one in an email thread, a Chat mention, or a comment in a Doc.
+LEO: A tiny coworker who lives in my inbox and never asks to grab lunch.
+MAYA: Pretty much. And here's the part that surprised a lot of people: Google's agent can now run on models from Anthropic and OpenAI, not only Google's own Gemini.
+LEO: Wait, really? Google letting rivals' brains into its product?
+MAYA: Really. The business logic is that companies want choice, and Google would rather be the place where the work happens, whoever's model is under the hood. Personal minis are available first; team minis are "coming soon," and the broader rollout to business and enterprise plans happens over the coming weeks.
+LEO: Honestly, my first mini would just be the one that writes the weekly status report nobody reads.
+MAYA: <short pause> I feel personally attacked, but yes, that's the exact use case Google is pitching.
+LEO: The skeptic in me does ask, though: how many of these agent launches actually stick?
+MAYA: Fair question, and nobody knows yet. Which brings us to a more sobering AI story out of the UK.
+LEO: Uh oh, the sobering voice.
+MAYA: <laugh> Sorry. The UK's AI Security Institute tested how well AI models can carry out a simulated cyberattack on a mock corporate network, a twenty three step intrusion. And it found that Kimi K three point one Pro, an open-weight model from the Chinese company Moonshot AI, performed roughly on par with Anthropic's tightly restricted Mythos model. Kimi completed the full attack in about three out of ten runs.
+LEO: And "open-weight" means anyone can download it.
+MAYA: Correct, anyone can download, run and modify it. That's the significance: Anthropic gates access to Mythos specifically because of its hacking ability. If a freely downloadable model can do something similar, restricting one company's model doesn't fully contain the capability.
+LEO: Though three out of ten isn't exactly a master hacker.
+MAYA: That's the counterpoint, and the reporting makes it too. Three in ten isn't reliable autonomous hacking. But the trend line is what security people are watching.
+===
+LEO: Alright, over to markets. Maya, how did stocks take a rate hike?
+MAYA: Shrugged it off, honestly. Wednesday was nearly flat by the closing bell. The S and P five hundred was up one point, which is basically zero, closing at seven thousand two hundred fifty eight. The Dow slipped less than four points to fifty thousand seven hundred thirty five. The Nasdaq added about a sixth of a percent to twenty four thousand sixty three.
+LEO: Flat on Fed day. That's almost suspicious.
+MAYA: Under the surface, though, it was busy. Chip stocks had a great day. The Philadelphia semiconductor index jumped about three point three percent, and the star was Micron, up about eleven percent.
+LEO: Eleven percent for a memory chip company? What happened?
+MAYA: A rule expired. Micron got six point two billion dollars in CHIPS Act funding, and that deal limited big share buybacks for the first two years. That restriction lifted on December ninth, and Micron already has a buyback authorization of about thirty five billion dollars on the books.
+LEO: Translation: "the company can now buy back its own stock, and investors got excited."
+MAYA: You got it. Now, on the other side, Microsoft fell about four percent, its worst day in months.
+LEO: Microsoft? Why?
+MAYA: Two things. The European Commission designated Microsoft's Azure cloud and Amazon Web Services as "gatekeepers" under its Digital Markets Act. Microsoft has six months to comply with rules that make it easier for customers to switch cloud providers.
+LEO: Ah, so less lock-in, and lock-in is where the cloud money comes from.
+MAYA: That's the worry. And software stocks broadly were weighed down by cybersecurity fears. Salesforce fell almost five percent. Though one analyst argued the opposite, that more cyber threats could mean companies spend MORE on Microsoft's security products.
+LEO: There's always someone with the glass-half-full take. What about Broadcom? Didn't they report?
+MAYA: After the bell yesterday, and the numbers are enormous. Revenue was about thirty five point four billion dollars for the quarter, up ninety seven percent from a year ago. AI chip revenue alone was twenty two point three billion, up two hundred forty five percent.
+LEO: Two hundred forty five percent. I need to sit down.
+MAYA: And Broadcom guided to about thirty eight point seven billion dollars in revenue next quarter, with twenty six billion of that from AI. Shares jumped about four percent after hours, then gave most of it back during the evening.
+LEO: How about bonds? Because I feel like the ten-year has been hovering near five percent forever.
+MAYA: It dipped after the Fed. The ten-year Treasury yield fell to about four point nine three percent. And the gap between the two-year and ten-year yields narrowed to its flattest since December twenty twenty four.
+LEO: And crypto? Last I heard bitcoin was having a rough month.
+MAYA: Rough, then a bounce. Bitcoin had slid from around sixty thousand dollars toward forty thousand over the prior week, its lowest in more than two years. Yesterday it rebounded roughly five percent, back up toward fifty thousand.
+LEO: That's a roller coaster I'm happy to watch from the ground.
+MAYA: Ha, same. And this morning, before the opening bell, stock futures were pointing lower, down roughly half a percent to three quarters of a percent, as traders digested the Fed and waited on this morning's inflation report.
+===
+LEO: Which is our handoff to the economy. Let's get into the Fed, because I have mortgage questions.
+MAYA: Of course you do. The Federal Reserve raised its benchmark rate by a quarter point, to a range of four to four and a quarter percent. The vote was unanimous, twelve to nothing. It's the second hike this year, after September, and this was the fifth meeting led by Chair Kevin Warsh.
+LEO: And they're not done.
+MAYA: They're signaling they're not. The Fed's projections show officials expect at least two more hikes in twenty twenty seven. Warsh said the median projection has the rate reaching about four point six percent by the end of next year. And they raised their forecast for core inflation next year to two point seven percent, up from two point three.
+LEO: The message being, "inflation is still too sticky."
+MAYA: Pretty much. Warsh called inflation "among the most regressive and unfair burdens" for Americans. And he made an interesting comment on housing, saying the housing market is "suffering more than these other asset classes."
+LEO: Okay, here's my question. If the Fed is hiking, does that mean my mortgage rate goes up tomorrow?
+MAYA: Not directly. Mortgage rates track longer-term bond yields more than the Fed's overnight rate. And remember, the ten-year yield actually fell a bit yesterday. But mortgage rates are already elevated, above seven percent, and that's part of why the housing market is struggling.
+LEO: Got it. And there was some drama with the White House?
+MAYA: A little. President Trump reportedly emailed Fed officials on Tuesday urging lower rates, and after the decision he posted, in all caps, "LOWER INTEREST RATES!" Warsh said he did not receive one of those emails, and described a good relationship with the president. His line was, "Independent does not mean isolated."
+LEO: That's a good line. Somebody workshopped that one.
+MAYA: <laugh> Maybe. Now the brand new data. The November consumer price index came out just this morning. Prices overall dipped one tenth of a percent from October, mostly because gasoline fell sharply, energy was down four point six percent on the month. But over the past year, inflation is still running at three point seven percent.
+LEO: And the core number, without food and energy?
+MAYA: Core rose two tenths of a percent on the month, and two point nine percent from a year ago. Both of those were right in line with what economists expected.
+LEO: No big surprise, then. Where's it still hurting?
+MAYA: Groceries and housing. Food prices rose half a percent in just one month, and shelter costs were up four tenths of a percent. So the drop at the pump helps, but the grocery bill isn't getting any friendlier.
+LEO: As anyone who's bought eggs lately can confirm. Is the US the only one doing this hiking thing?
+MAYA: Not at all. The Bank of Canada also raised rates on Wednesday, a quarter point to two point seven five percent, its second increase in six weeks. Canadian inflation has been running at three point one percent. And economists broadly expect the European Central Bank to hike later this month too.
+LEO: Huh, a synchronized thing.
+MAYA: Warsh actually used that exact idea. He said "a synchronous tightening is to be expected." The skeptics, though, and there are well-known economists among them, argue that hiking while the job market is weakening is a mistake, since the US lost jobs in November. Others, like Harvard's Jason Furman, say tightening is justified with core inflation where it is.
+LEO: Both camps have a real argument, then. The next Fed meeting is in January, so that's the one to watch.
+MAYA: And before that, more inflation data and a jobs report. Plenty of chances for the story to shift.
+===
+MAYA: Time for AI and e-commerce, and we have fresh numbers on how the robots did their holiday shopping.
+LEO: I love that sentence.
+MAYA: Ha. A bot-detection company called DataDome analyzed Black Friday traffic. It found automated shopping activity rose forty seven percent versus the pre-sale baseline, compared with twenty eight percent for human visitors. And AI agent requests on checkout pages, the actual "buy" part, jumped seventy seven percent.
+LEO: The bots out-shopped us on Black Friday.
+MAYA: In growth terms, yes. And one agent dominated. Meta's Muse accounted for nearly fifty three percent of AI agent requests across retail sites on Black Friday. Meanwhile, when people clicked through FROM an AI assistant to a store, ChatGPT accounted for more than ninety five percent of those referrals.
+LEO: Let me be the skeptic here. Are people actually letting these things buy stuff?
+MAYA: Still a small slice. A big new industry outlook from Activate Consulting expects AI shopping agents to handle about five percent of US online retail purchases by twenty thirty. Accenture Song's CEO is more bullish and predicted ten percent within a year. So, a wide range of guesses.
+LEO: Five percent in four years versus ten percent in one. Somebody's going to be wrong at a dinner party.
+MAYA: And the same report had a fun finding: sixty four percent of people who don't yet pay for AI said they'd rather see ads than pay a subscription.
+LEO: Which explains why everybody is racing to put shopping inside the chatbot.
+MAYA: That's the race. And Amazon is building the plumbing. Its cloud unit expanded a payments feature so AI shopping agents can complete a purchase right inside a chat, using Stripe, PayPal or Amazon Pay. The shopper reviews the exact cart and approves it, card details stay with the payment provider, and merchants can set spending caps the agent can't override.
+LEO: Spending caps the agent can't override. That's the feature that would let me sleep at night.
+MAYA: And for merchants the pitch is simple: by one widely cited estimate, around seventy percent of online carts get abandoned before checkout. If an agent can close that gap, that's real money.
+===
+LEO: Let's bring it home to Colorado and Denver. Maya, I hear Amazon's been land shopping near the airport.
+MAYA: Amazon's data center arm, specifically. BusinessDen reports it bought about one hundred fifty acres in Aurora, at East fifty sixth Avenue and North Hayesmount Road, roughly two miles from Denver International Airport. The price: about seventy eight point seven million dollars.
+LEO: For dirt. Very expensive dirt.
+MAYA: Very appreciated dirt. The seller, a local developer called JAGreen, bought the site for twelve point five million dollars back in twenty twenty two.
+LEO: Wow. That's a nice return on a field.
+MAYA: <laugh> And the timing is interesting. Aurora put a moratorium on new data center construction in late November, because of concerns about how much power and water these facilities use and how much land they take up. BusinessDen reports this particular site is exempt.
+LEO: And didn't Aurora just pass new rules too?
+MAYA: It did. According to Colorado Public Radio, Aurora approved stricter rules for data centers this week. Large data centers now have to study their noise output and sit at least seven hundred fifty feet from homes. And Aurora already accepted Microsoft's application for a large data center campus last month, so the AI building boom is very much landing in our backyard.
+LEO: Which ties right back to that Broadcom AI chip number. Those chips have to live somewhere.
+MAYA: Great connection. Next, a story with a hard deadline: tomorrow. A new federal limit on hemp-derived products takes effect Friday. It caps hemp products at zero point four milligrams of total THC, and it was tucked into the funding package that ended the November government shutdown.
+LEO: Zero point four milligrams. How does that compare to what's on shelves?
+MAYA: Way lower. The US Hemp Roundtable estimates ninety five percent of hemp products on the market will become illegal. Colorado has allowed products under one point five milligrams of THC in regular retail stores since twenty twenty three, and state agencies say the federal change doesn't alter state rules. But businesses are worried. One Colorado extraction company, EVG Extracts, told Colorado Public Radio its revenue is already down fifty percent this year, about fifteen million dollars.
+LEO: Ouch. That's a real hit for a local industry, even if supporters of the limit say it closes a loophole.
+MAYA: That's the debate in a nutshell. Supporters say intoxicating hemp products slipped through a loophole in the twenty eighteen Farm Bill, which capped THC by weight rather than per product. The industry says the new limit wipes out legitimate businesses. Now, the state budget. A legislative panel, the Colorado Commission on Medicaid, voted Wednesday to recommend restructuring the department that runs the program to cut administrative costs.
+LEO: Why now?
+MAYA: Because Medicaid now takes up about a third of the state budget, and costs have been rising faster than the budget overall. It covers about one point two million Coloradans, roughly one in five people in the state. And there have been spending problems, including federal officials saying the agency misspent nearly seventy eight million dollars on autism therapy payments.
+LEO: Sounds like that'll be on the to-do list for the incoming governor and the legislature next year.
+MAYA: Right at the top. And one more, because it connects to our weather: Breckenridge's town council approved up to sixteen million extra gallons of water for the ski resort's snowmaking, after a slow start to the season.
+LEO: Sixteen million gallons. Meanwhile we're down here in T-shirts.
+MAYA: Which is precisely why they need it. Fingers crossed that Friday night storm helps the mountains too.
+===
+LEO: That's our show. Maya, give us the quick recap.
+MAYA: The Fed raised rates a quarter point to four to four and a quarter percent and signaled more hikes next year, while this morning's inflation report showed prices up three point seven percent over the past year, right in line with expectations.
+LEO: Nvidia's Jensen Huang faces a closed-door House Intelligence hearing today, a day after Nvidia's late filing revealed lawsuits, a one dollar salary, and a warning that the company could lose him.
+MAYA: And here at home, Amazon's data center arm bought a hundred fifty acres near DIA for nearly seventy nine million dollars, as Aurora tightens its rules on data centers.
+LEO: Enjoy the sunshine today, and get ready for that sixty-degrees-then-snow Friday.
+MAYA: Thanks for listening, everybody. Have a great Thursday, and we'll see you tomorrow!
+LEO: Bye, Denver!
