@@ -14,5 +14,11 @@
   "engine": [
    "gemini"
   ]
+ },
+ "2026-12-10.mp3": {
+  "desc": "Weather: Sunny and mild, high 56, low 31; near 60 Friday, then snow likely Friday night. AI: Nvidia's Huang faces closed-door House Intelligence hearing; Nvidia's late 10-Q reveals lawsuits, $1 salary, risk of losing Huang; Google rolls out Gemini agent and 'minis' that also run Claude and OpenAI models; UK tests find open-weight Kimi matches Mythos at simulated hacking. Markets: Stocks flat on Fed day; Micron up 11% as buyback limits lift; Microsoft down 4%; Broadcom AI revenue up 245%; bitcoin rebounds toward $50K. Economy: Fed hikes to 4-4.25%, signals two more hikes in 2027; November CPI 3.7% yearly, core 2.9%; Bank of Canada hikes to 2.75%. E-commerce: AI agent checkout traffic up 77% on Black Friday, Meta's Muse leads; Amazon adds in-chat agent payments. Colorado: Amazon data center arm buys 150 acres near DIA for $78.7M as Aurora tightens data center rules; federal hemp THC limit hits Friday; Medicaid commission urges overhaul; Breckenridge adds snowmaking water.",
+  "engine": [
+   "gemini"
+  ]
  }
 }

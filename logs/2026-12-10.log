@@ -1,0 +1,11 @@
+2026-12-10: 7 blocks, 126 turns
+planned Gemini requests: 7
+gemini ok via interactions/gemini-3.8-flash-tts: 88.5s
+gemini ok via interactions/gemini-3.8-flash-tts: 257.3s
+gemini ok via interactions/gemini-3.8-flash-tts: 29.2s
+gemini ok via interactions/gemini-3.8-flash-tts: 194.6s
+gemini ok via interactions/gemini-3.8-flash-tts: 212.2s
+gemini ok via interactions/gemini-3.8-flash-tts: 130.5s
+gemini ok via interactions/gemini-3.8-flash-tts: 254.9s
+wrote /home/runner/work/VL-Daily-News/VL-Daily-News/episodes/2026-12-10.mp3: 19.7 min, engines: ['gemini']
+feed rebuilt with 4 episodes
