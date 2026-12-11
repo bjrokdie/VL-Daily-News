@@ -1,0 +1,138 @@
+MAYA: Hey, good morning, Denver! It's Friday, December eleventh, I'm Maya.
+LEO: And I'm Leo, and I have a confession. I put my snow shovel back in the garage yesterday because it felt like April.
+MAYA: <laugh> Bad timing. Today is still gorgeous, mostly sunny with a high near sixty, but it gets breezy this afternoon, southwest gusts up to around thirty miles an hour. Then a cold front shows up this evening, roughly eight to ten o'clock along I twenty five.
+LEO: And the front brings what, exactly?
+MAYA: Snow showers, mainly late tonight, after about eleven. The National Weather Service puts the chance at sixty percent, but we're talking a dusting to maybe an inch in Denver, and some neighborhoods might get nothing at all. North winds kick up overnight with gusts in the thirties, and the low drops into the upper teens.
+LEO: A forty degree drop between this afternoon and tomorrow morning. Classic Colorado.
+MAYA: Saturday's high only reaches the mid thirties, and Sunday sits right around freezing. No alerts out, but watch for slick spots early Saturday, and if you're heading to the mountains this weekend, pack for winter driving.
+LEO: Shovel's coming back out. Now, what's on the show?
+MAYA: Wall Street had its worst day in nearly three weeks, the Dow down almost sixteen hundred points, and a data center pause in West Virginia is a big part of why.
+LEO: Nvidia's Jensen Huang finally faced the House Intelligence Committee behind closed doors, and lawmakers came out, let's say, not thrilled.
+MAYA: And here at home, Colorado's business leaders are making peace with the new graduated income tax, while Vail Resorts heads into a shareholder showdown on Monday. Let's go.
+===
+LEO: Kicking things off with AI, and I want to start with that hearing, because the reactions were something.
+MAYA: They really were. Nvidia CEO Jensen Huang testified Thursday in a classified session before the House Intelligence Committee. The backdrop, per CBS News: his relationship with a woman named Alice Huang, whom officials suspect of being a Chinese intelligence asset. She's a former executive at Megaspeed, a Singapore company suspected of diverting Nvidia chips to China. The Justice Department is investigating her, and China denies she was a spy.
+LEO: And what did he actually say?
+MAYA: In his prepared remarks he called the relationship a "serious personal mistake" that "reflected poor judgment about security." He said he should have been more careful with his devices in China, but that he's seen no evidence they were compromised.
+LEO: How did that land?
+MAYA: Badly, on both sides of the aisle. The top Democrat on the committee, Jim Himes, called it "a counterintelligence catastrophe." Republican Dan Crenshaw said Huang "doesn't recall" things a lot and that he's "not less concerned" than before. And Colorado's own Jason Crow, who sits on the committee, criticized the administration's response and accused it of hubris.
+LEO: Local angle, nice. Okay, but I want to play devil's advocate for a second. He says he saw no evidence of a breach. Isn't it possible this is mostly a personal scandal and not a security one?
+MAYA: That's essentially his position, and the committee chairman, Republican Rick Crawford, was more measured, saying lawmakers "got answers" but whether they're satisfactory "remains to be seen." The issue for lawmakers is they can't tell what damage, if any, was done. One more wrinkle: his security clearance was revoked after he resigned from Nvidia last month, and it wasn't restored when the company brought him back.
+LEO: That's a sentence I never expected to say about the most valuable chip company in the world.
+MAYA: And it hit the stock. Nvidia fell five and a half percent Thursday, which brings us to story number two, and honestly this one might matter more for the AI industry.
+LEO: The data center thing.
+MAYA: Yes. Nscale, a London based AI cloud company, began what it calls a "managed ramp-down" at its Monarch campus in West Virginia, one of the biggest AI data center projects in the country. It says it's a temporary pause while it sorts out financing.
+LEO: And who was supposed to use that campus?
+MAYA: Anthropic. It agreed to pay about forty five billion dollars over six years for computing capacity there. And Anthropic can cancel if the capacity isn't delivered on schedule.
+LEO: Oof. Why the money crunch?
+MAYA: According to Bloomberg, Nscale has been negotiating a bridge loan with Nvidia, backed by credit guarantees, and those talks have dragged on. And Nvidia itself flagged in its delayed quarterly filing that some of these so-called neocloud customers are struggling with delayed financing and late construction.
+LEO: Wait, so Nvidia sells the chips, and also might lend the money to buy the chips?
+MAYA: That's the loop investors are nervous about. The question is whether all this AI building is funded by real demand or by a circle of companies financing each other. On Thursday, CoreWeave and Nebius, two other neoclouds, both dropped in early trading, around five and six and a half percent.
+LEO: To be fair, though, one company hitting a funding wall doesn't mean the whole build-out is a bubble, right?
+MAYA: Right, and Nscale says it has about a hundred and three billion dollars in contracted future revenue. The catch, per its own filing, is only two point six billion of that was active as of August. So the demand is promised, the cash is the hard part.
+LEO: Let's go to Washington. I saw something about an AI committee modeled on, of all things, the atomic bomb era?
+MAYA: <laugh> Sort of. Incoming Senate Democrats voted in their caucus to pursue a Joint Select Committee on AI, with members from both the House and Senate. Senator Elissa Slotkin of Michigan announced it, and it's modeled on the Atomic Energy committee set up in nineteen forty six.
+LEO: Does a caucus vote actually create it?
+MAYA: No. It needs Senate Republicans and the House to sign on after the new Congress is seated in January. Slotkin says voters want guardrails on AI to protect the economy and national security, tying it to midterm concerns about data centers, jobs, and the US-China race.
+LEO: And the skeptic would say another committee is just another layer of process.
+MAYA: That's the argument you'll hear, yes. Supporters say one panel with real lawmaking power beats a dozen committees each grabbing a piece.
+LEO: Quick money story before we move on?
+MAYA: Exa, a startup that builds search engines for AI agents, raised five hundred million dollars at a seven billion dollar valuation, per TechCrunch. That's triple the valuation from seven months ago.
+LEO: Hang on, on the same day one AI company pauses construction for lack of cash, another one triples its price tag. The vibes are, uh, mixed.
+MAYA: Mixed is the word of the week.
+===
+MAYA: Which is a perfect segue into markets, because Thursday was rough.
+LEO: How rough are we talking?
+MAYA: The S and P five hundred fell two point nine percent to seven thousand forty six. The Dow dropped one thousand five hundred eighty six points, about three point one percent, to forty nine thousand one hundred forty eight. And the Nasdaq lost three percent, closing around twenty three thousand three hundred thirty four.
+LEO: Yikes. Was it just tech?
+MAYA: Not even close. According to the AP, nearly ninety five percent of the stocks in the S and P five hundred went down. The small company Russell two thousand fell three percent too. It was the market's worst day in nearly three weeks, and the S and P is now about ten percent below its all-time high.
+LEO: Ten percent. That's the official correction line, right?
+MAYA: Right at the edge of it. And for the year, the S and P is now only up about two point nine percent, and the Nasdaq is basically flat, up less than half a percent.
+LEO: What was the trigger? Give me the one sentence version.
+MAYA: Inflation is still too high, the Fed just hiked and signaled more, and the AI financing worries we just talked about piled on top.
+LEO: Who got hit hardest?
+MAYA: Housing related names, since they're the most sensitive to rates. Builders FirstSource fell six point seven percent and homebuilder Lennar lost four point three. Ciena, the networking company, dropped eleven point six percent after a profit miss. Nvidia, five and a half percent.
+LEO: Anything green?
+MAYA: Broadcom, up two percent, after beating estimates. Its AI chip revenue jumped two hundred forty five percent to twenty two point three billion dollars, and it expects twenty six billion next quarter.
+LEO: Funny, so the AI demand is clearly there, it's the AI debt people are scared of.
+MAYA: That's a good way to put it. And on debt, multiple outlets, including Bloomberg, reported that the cost of insuring Oracle's bonds against default hit record levels this week, a sign of how worried credit investors are about borrowing to build AI.
+LEO: What about bonds and the safe stuff?
+MAYA: The ten year Treasury yield briefly jumped to four point nine nine percent right after the inflation report, then eased back to about four point nine two as investors moved toward safety. The dollar index hit its highest level since March of last year.
+LEO: Crypto?
+MAYA: Bitcoin slid back toward forty seven thousand dollars, after topping fifty thousand on Wednesday. For perspective, it was around ninety seven thousand earlier this year.
+LEO: Ouch. And oil?
+MAYA: Brent crude settled up half a percent at ninety dollars and eighteen cents a barrel.
+LEO: And this morning, is it calming down?
+MAYA: Not yet. Overnight, Asia got hammered: South Korea's Kospi fell four point six percent, Taiwan about five percent, and Japan's Nikkei three percent. Those markets are packed with chip and hardware companies. US stock futures were pointing lower again early this morning, with Nasdaq futures down about nine tenths of a percent.
+LEO: Fear gauge?
+MAYA: The VIX, Wall Street's volatility index, jumped more than twenty six percent to above twenty six.
+LEO: Obligatory reminder from me: one bad day, even a really bad day, isn't a forecast. Plenty of people just hold on and wait it out.
+MAYA: Fair, and that's not advice, just context. We'll see how Friday shakes out.
+===
+LEO: Let's dig into the economy, because I feel like everything today leads back to the Fed.
+MAYA: It kind of does. Quick refresher: on Wednesday the Federal Reserve raised its key rate a quarter point to a range of four to four and a quarter percent, and officials signaled two more hikes are likely next year. Then the latest consumer price report showed prices up three point seven percent from a year ago, roughly in line with what economists expected.
+LEO: In line with expectations, and stocks still tanked?
+MAYA: Because in line is still way above the Fed's two percent target. AP reported traders at one point priced in three possible hikes in twenty twenty seven before pulling back a bit. And Morgan Stanley and Barclays now expect at least two hikes next year.
+LEO: Okay, here's my real-life question. If rates keep going up, what happens to my mortgage?
+MAYA: If you already have a fixed rate, nothing, your payment's locked. For new buyers, mortgage rates tend to follow the ten year Treasury yield more than the Fed directly, and with that yield hovering near five percent, borrowing to buy a house stays expensive. Same for credit cards and car loans, which follow the Fed more closely.
+LEO: <sigh> Renting a little longer, then.
+MAYA: For a lot of people, yes. There's also a political layer here. President Trump criticized the Fed again and has pushed for rate cuts instead of hikes. The AP noted that cuts could make inflation worse.
+LEO: And what about jobs? Because last week's report showed the economy actually losing jobs.
+MAYA: Yep, and here's the weird part. Weekly jobless claims rose twelve thousand to one hundred ninety three thousand, but that's still near levels last seen in nineteen sixty nine. So people aren't getting laid off in big numbers.
+LEO: Wait, then how is the economy losing jobs?
+MAYA: Companies aren't firing much, but they also aren't hiring. The median time people spend unemployed rose to twelve point two weeks in November, a five year high. So if you're already out of work, it's taking longer to land something.
+LEO: The low-fire, low-hire economy. Got it.
+MAYA: Now, trade. President Trump said Thursday the US and China will extend their trade truce, which was set to expire January tenth. Quote, "We'll extend it, yeah, and we'll do better," and he said China is "going to buy a lot more soybeans and other things."
+LEO: Soybeans, always the soybeans. When do they meet?
+MAYA: Next week, on the sidelines of the G twenty summit that Trump is hosting at Doral in Florida. It'll be his fourth face-to-face meeting with Xi Jinping this year.
+LEO: And around the world, is everyone hiking like us?
+MAYA: Not everyone. The Swiss National Bank held its rate at zero on Thursday, though markets expect it to start hiking next year. And Japan is in a tough spot: the yen has weakened to about one hundred sixty one per dollar, which has traders watching for Tokyo to step in and support its currency.
+LEO: One more thing I keep hearing about. Isn't the government supposed to shut down tonight?
+MAYA: The funding deadline is today. The House passed a temporary spending bill earlier this week, and the Senate is expected to vote on it, with reports saying a shutdown looks avoidable. We'll have an update Monday.
+===
+LEO: Shifting gears to shopping, which is way more fun than inflation. What are the AI agents up to this week?
+MAYA: <laugh> Getting your dinner, apparently. Instinct, a personal AI agent you text with, now places DoorDash orders for you. You connect your DoorDash account once, and then you can text it a photo of a grocery list or a recipe and it builds the cart.
+LEO: Hold on, a photo of my grocery list? My grocery list is mostly illegible.
+MAYA: Then good luck to the AI. It can also pull an address and date from an invitation, or combine separate texts from people in a group chat into one order. And importantly, it confirms the order, total and address with you before it checks out.
+LEO: Good, because I don't want a robot buying forty burritos for the group chat.
+MAYA: Exactly the fear. And this is a real company: Instinct raised a billion dollars at a ten billion dollar valuation in September, and it already hooks into Shopify checkout, OpenTable and Zocdoc.
+LEO: Are people actually buying stuff this way, though? Or just browsing?
+MAYA: Here's some data. Adobe found that on Cyber Monday, traffic to US retail sites coming from AI tools grew ninety one percent from last year. And that traffic converted seventy two percent better than regular traffic, meaning people who arrive from an AI chat are much more likely to buy. A year ago that gap was just seventeen percent.
+LEO: The AI does the research, and then you show up ready to buy.
+MAYA: That's the pattern. Adobe expects AI-driven traffic to retailers to grow about a hundred thirty percent over the whole holiday season.
+LEO: Skeptic hat on: growing a hundred thirty percent from a small base is still small, right?
+MAYA: True, AI is still a slice of total shopping traffic. But the trend line is steep. And Amazon is thinking even further ahead. At an event in India this week, Amazon executive Amit Agarwal said AI agents could eventually predict when you're about to run out of everyday stuff and arrange delivery before you even place the order, according to India's BusinessLine.
+LEO: My toilet paper just magically shows up. That's either amazing or a little creepy.
+MAYA: Probably both. Amazon also rolled out new AI tools there that let sellers automate order management and price tracking.
+===
+MAYA: Alright, let's bring it home to Colorado, and start with taxes.
+LEO: The graduated income tax. Amendment eighty seven passed in November. Where do things stand?
+MAYA: The Colorado Sun reports business leaders are shifting from fighting it to trying to shape how the money gets spent. It replaces our flat income tax with a graduated one that doubles the rate for the highest earners, and it's expected to bring in about two billion dollars in new revenue.
+LEO: Two billion. And businesses are just, fine with it now?
+MAYA: Resigned might be the better word. Seth Levine, a venture capitalist at Foundry in Boulder, put it this way: "As a business community, there's nothing more we can do about eighty seven. It already passed." He says about half a dozen people approached him wanting to get involved in guiding it.
+LEO: And the other side?
+MAYA: Concerns about competitiveness haven't gone away. Debbie Brown of the Colorado Business Roundtable said, "We're losing ground on speed, predictability and affordability." And the conservative group Advance Colorado plans to bring a measure to reverse it.
+LEO: Round two at the ballot box, probably. What about Vail? I hear there's drama.
+MAYA: Big drama. Broomfield based Vail Resorts reported its North American season pass sales are down about twelve percent in units and about five percent in dollars from last year. It lost two hundred eight million dollars last quarter, partly because snowfall in Australia was about eighty five percent below last year.
+LEO: Australia? Why does Vail care about snow in Australia?
+MAYA: They own resorts there, and it's their summer quarter, so that's where the skiing happens.
+LEO: Ah, I forgot it's ski season down under in our summer. What's the showdown?
+MAYA: On Monday, December fourteenth, shareholders vote on the board. An activist investor, Oasis Management, wants to install two new directors, including former Disney CEO Bob Chapek, arguing mismanagement has hurt returns. Vail's board says its strategy is working. CEO Rob Katz said pass trends improved since September, but also admitted, quote, "We can't create overall industry skiing demand just on our own."
+LEO: Long lift lines, pricey tickets, not much snow. A lot of skiers in this state have opinions.
+MAYA: <laugh> They really do. Now, the train. The CoCo passenger rail sales tax that voters approved last month could start being collected on New Year's Day, CPR reports.
+LEO: Remind me how much?
+MAYA: A third of a cent on the dollar, about thirty three cents on a hundred dollar purchase, in thirty one Front Range cities. It's expected to raise about two hundred ninety five million dollars a year. The goal is Denver to Fort Collins service by twenty twenty nine, and the full line from Fort Collins to Pueblo by twenty thirty two.
+LEO: Real estate corner. I saw a wild office deal.
+MAYA: You did. A Virginia dentist and his brother bought a sixteen story office tower in downtown Denver for two point nine million dollars, per Hoodline and Becker's Dental. The German fund that owned it paid twenty six million back in twenty fifteen.
+LEO: Wait. That's, like, eighty nine percent off.
+MAYA: Eighty nine percent. And he's hoping it could someday become a dental school. Right now, CU's school in Aurora is the only one in the state.
+LEO: Downtown office values in one headline. And one more?
+MAYA: Yes, a farewell. BusinessDen reports John Dikeou, credited with helping bring the Rockies and Coors Field to Denver, has died at ninety one.
+LEO: Every time you're at a game at Coors Field, part of that is his doing.
+===
+MAYA: That's the show. Quick recap: Wall Street had its roughest day in weeks, with the Dow down about sixteen hundred points, as inflation and AI financing worries collided.
+LEO: An AI data center in West Virginia that Anthropic promised forty five billion dollars toward is on pause, and Nvidia's Jensen Huang left lawmakers frustrated after a classified hearing.
+MAYA: And here in Colorado, business leaders are shifting to shaping the new income tax, while Vail Resorts faces a shareholder showdown on Monday.
+LEO: Enjoy the sixty degrees today, and maybe leave the shovel by the door tonight.
+MAYA: Have a great weekend, everybody. This has been VL Daily News. See you Monday!
+LEO: Bye, Denver!
