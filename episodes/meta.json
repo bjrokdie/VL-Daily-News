@@ -26,5 +26,11 @@
   "engine": [
    "gemini"
   ]
+ },
+ "2026-12-12.mp3": {
+  "desc": "Weather: Early slick spots, then mostly sunny and cold, high near 35, low around 15; up to 6 inches in the mountains this weekend. AI: Time names Anthropic's Dario Amodei Person of the Year; Anthropic raises its misalignment risk rating over internal Model 7 and delays next training run; House blocks defense bill carrying AI chip export curbs, China threatens countermeasures; DeepMind and Latent Labs AI biology advances. Markets: S&P 500 up 0.3%, Nasdaq up 1.1%, Dow down 155 but S&P loses 3.2% on the week, near correction; chips rebound, Broadcom up 8.7%; oil falls 6% to ~$77, airlines jump; 10-year near 4.9%. Economy: Senate passes stopgap 82-14, funding through March 19; consumer sentiment rises to 55.7, inflation expectations ease; gas $3.45 national average; UK GDP flat in October. E-commerce: China's Double 12 stretched to ten days as two-thirds of shoppers use AI to hunt deals; Meta's Muse adds seven business integrations. Colorado: Colorado Springs starts writing data center rules; homeownership slips to 64% as affordable units age; warmest and wettest fall on record, northern snowpack lagging; Rep. Jason Crow at Huang hearing; 10 Coloradans on Forbes 30 Under 30.",
+  "engine": [
+   "gemini"
+  ]
  }
 }
