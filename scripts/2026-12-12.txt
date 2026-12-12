@@ -1,0 +1,127 @@
+MAYA: Hey, good morning, Denver! It's Saturday, December twelfth, and you're listening to VL Daily News. I'm Maya.
+LEO: And I'm Leo, and I'd like it on the record that yesterday was almost sixty degrees and today I'm wearing two sweaters.
+MAYA: <laugh> Welcome to December on the Front Range. Those overnight snow showers left a little dusting in spots, so watch for slick patches early this morning, especially on bridges and shady side streets. Then it turns mostly sunny, with a high only around thirty five and a small chance of a stray flurry.
+LEO: And tonight?
+MAYA: Cold. A low around fifteen. Sunday is sunny with a high in the mid thirties, Monday a touch warmer, near thirty eight. And if you're heading west, the mountains could pick up as much as six inches this weekend, so give yourself extra time on I seventy.
+LEO: Six inches up high. The ski areas will take every flake they can get, and we'll get to why later in the show.
+MAYA: Here's what else is coming up. Time magazine picks an AI CEO as its Person of the Year, and that same company quietly raises its own risk rating.
+LEO: Oil drops six percent in a single day, Congress dodges a shutdown with about three hours to spare, and over in China today is a shopping holiday where a lot of people are letting AI hunt the deals.
+MAYA: Plus Colorado Springs starts writing rules for AI data centers. Let's go.
+===
+MAYA: First up, artificial intelligence, and a cover story. Time magazine has named Dario Amodei, the CEO of Anthropic, its twenty twenty six Person of the Year.
+LEO: Huh. Not a president, not a pop star. An AI company boss.
+MAYA: Time's editor in chief called him "the author of this dizzying moment." Amodei is forty three, grew up in San Francisco, used to run research at OpenAI, and has a PhD in biophysics. And the timing lines up with a huge year for his company. Anthropic went public on the Nasdaq on November nineteenth at one hundred eleven dollars and fifty cents a share, and ABC reports the stock is up nearly twenty four percent since then.
+LEO: The interesting thing is he's famous for warning about AI. He's like the guy building the rocket who keeps saying, "Please wear your seatbelts."
+MAYA: That's kind of the whole profile. Time describes him as a self declared referee in the AI race, someone who talks about catastrophic risk while also selling the product. And here's the twist. The very same week, Anthropic published an update to its own risk report.
+LEO: Wait, this is the company grading its own homework?
+MAYA: In a way, yes. They raised their estimate of the risk of catastrophic harm from a misaligned AI, meaning a model pursuing goals its makers didn't intend, from "very low" back in August to "low." And the risk that AI starts automating AI research itself moved from "low" to somewhere between low and medium.
+LEO: Did something go wrong? Like, did a robot escape?
+MAYA: <laugh> No robot escapes. SiliconANGLE reports the company said it hasn't observed new dangers. The change is because of an unreleased internal model called Model seven, which they say is more capable than anything they've put out publicly. Their argument is basically: the smarter it gets, the harder it is to be confident in our own tests.
+LEO: Which is either refreshingly honest or a very sophisticated marketing campaign, and I genuinely can't tell which.
+MAYA: Critics do make that second argument, to be fair. Here's the concrete part though. Anthropic says it'll wait fourteen days before using any brand new model to help build the next one, and it's pushing back the start of training its next big model to January, maybe later, to tighten security around it.
+LEO: They hit the brakes, then. A little tap on the brakes.
+MAYA: A tap. Now, from the lab to Capitol Hill. Remember the AI chip export rules everyone's been fighting about?
+LEO: The ones meant to keep the most advanced chips away from China.
+MAYA: Those. Several of those bills, with names like the Chip Security Act and the AI Overwatch Act, got bundled into the giant annual defense bill. And on Thursday the House voted two twenty four to one ninety seven to block even starting debate on it. Fourteen Republicans joined Democrats.
+LEO: Hold on. Was that about chips?
+MAYA: Mostly not, which is the funny part. Democrats objected to funding for military operations against Iran and to the overall price tag, about one point one five trillion dollars. The chip provisions just got caught in the crossfire. Meanwhile China's Commerce Ministry said that if those controls become law, it will "resolutely take countermeasures."
+LEO: The chip rules are stuck in a traffic jam they didn't cause. And the backdrop is that Nvidia hearing we talked about yesterday.
+MAYA: Right, and the House can still try to revive the bill. Congress has passed a defense bill every single year since nineteen sixty one, so there's real pressure to get it done before the end of the year.
+LEO: Before we lighten up, is there any AI news that's just, you know, good?
+MAYA: Science, as usual. Google DeepMind added more than one hundred fifty million new predictions to its AlphaFold database, mapping which enzymes switch proteins on and off inside cells, a big open puzzle in drug research. And Fortune reports a London startup called Latent Labs, founded by a former DeepMind scientist, says its new model designed antibodies that hit all twenty four of its tough test targets on the first try, with no lab tweaking. It also signed a partnership with the drugmaker AbbVie.
+LEO: First try? I can't make toast on the first try.
+MAYA: To be clear, that's the company's own claim, and real medicines are still years of testing away. But it's the kind of thing that makes researchers sit up.
+LEO: Fair. Now give me a couple of quick ones, something lighter.
+MAYA: Google released new transcription models called Gemini Transcribe. Google says they handle recordings up to eight hours long, across ninety three languages, and you can feed them up to a thousand custom terms, like your company's weird product names.
+LEO: Finally, a computer that can spell the name of my fantasy football team.
+MAYA: <short pause> I'm not going to ask. And Midjourney rolled out version nine of its image generator, with live previews that update as you type your prompt.
+LEO: Robots get report cards, chips get stuck in traffic, and Time gives the cover to an AI guy. Got it.
+===
+LEO: Speaking of traffic jams, let's check the markets, because this week was a bumpy ride.
+MAYA: Bumpy is generous. Friday itself was mixed. The S and P five hundred rose about a quarter of a percent to seven thousand sixty six. The Nasdaq jumped one point one percent. But the Dow slipped one hundred fifty five points, about a third of a percent.
+LEO: And for the whole week?
+MAYA: Ouch week. The S and P lost three point two percent, the Dow three point five, the Nasdaq two and a half, and small companies in the Russell two thousand fell four point six percent.
+LEO: Oof. That's the Dow's thousand five hundred point drop on Thursday doing a lot of the work.
+MAYA: It is. And here's a number traders are watching. The S and P is now about nine point six percent below its October high. A drop of ten percent is what Wall Street calls a correction, and that line sits right around seven thousand thirty seven. So we're hovering just above it.
+LEO: Like standing on the edge of the pool deciding if you're getting in.
+MAYA: Nice. What bounced on Friday? Chips. The Philadelphia semiconductor index rose four point two percent after falling almost five percent the day before. Broadcom jumped about eight point seven percent, as investors warmed back up to its AI chip outlook, Micron rose six point six, and Nvidia added about one and a half percent.
+LEO: Here's my skeptic question. Thursday everybody's terrified of AI spending, Friday everybody loves chip stocks again. What changed overnight?
+MAYA: Honestly, not much news. Analysts at the Motley Fool described investors sorting AI companies into two piles: the ones SELLING the picks and shovels, like chipmakers, and the ones SPENDING fortunes on data centers, where people are asking whether the payoff will come. Friday favored the sellers. Not every tech name, though. Dell fell almost nine percent after reports of supply chain changes.
+LEO: Now the oil thing. Six percent in one day is huge for oil.
+MAYA: It's a big move. US crude settled around seventy seven dollars a barrel, its lowest since August. Yahoo Finance reports traders are betting on de escalation in the US Iran conflict. The House passed a war powers resolution Thursday that would pull US forces out unless Congress authorizes the fighting, and shipping data showed a modest pickup in tankers moving through the Strait of Hormuz.
+LEO: Who wins and who loses?
+MAYA: Energy stocks lost. Exxon fell about five percent and Chevron five and a half. The winners were the airlines, because jet fuel is a giant expense. United Airlines soared almost eleven percent.
+LEO: Somewhere a United pilot is very happy and has no idea why.
+MAYA: <laugh> Bond yields eased a bit, with the ten year Treasury hovering around four point nine percent, still close to five. Gold was roughly flat near three thousand seven hundred fifty dollars an ounce. And the market's fear gauge, the VIX, cooled to about twenty three, down from twenty six on Thursday.
+LEO: Calmer, but nobody's popping champagne.
+MAYA: Calmer Friday, rough week. And a little perspective helps here. Even after this week, the S and P five hundred is still up about three percent for the year, and the Russell two thousand is up about six and a half.
+LEO: Huh. So if you only looked at your account in January and again today, you'd shrug.
+MAYA: Pretty much. It's the ride in between that's been wild. As always, none of this is investment advice, just the scoreboard.
+===
+MAYA: Now to the broader economy, starting with a deadline that came VERY close. Congress has avoided a government shutdown.
+LEO: How close are we talking?
+MAYA: The Senate passed a stopgap funding bill eighty two to fourteen on Friday night, with less than three hours before the midnight deadline. The House had already passed it on Wednesday, three forty four to seventy four. It keeps the government funded at current levels through March nineteenth, and it now goes to President Trump, who's expected to sign it.
+LEO: Which means we're doing this again in March.
+MAYA: We are. It's what's called a clean stopgap. Senate Majority Leader John Thune dropped a bigger package that would have bundled in the defense bill and the farm bill. So those fights are just pushed into next year.
+LEO: Classic Congress. Kick the can, but at least the can is funded.
+MAYA: <laugh> Next, how people are feeling. The University of Michigan's consumer sentiment index rose to fifty five point seven in early December, up from fifty one point five in November. That's the highest reading since February.
+LEO: Good news, right?
+MAYA: Mostly, with a big asterisk. The interviews wrapped up December first, so they don't reflect this week's Fed rate hike or the stock slide. And fifty five is still low historically. The encouraging part is inflation expectations. People now expect prices to rise three point five percent over the next year, down from three point seven, and three point two percent per year over the longer run.
+LEO: Okay, here's my real question. Oil is falling. When does that show up at the pump? Because that's the number I actually see every week.
+MAYA: It already is. AAA's national average for regular was three dollars and forty five cents on Friday, about forty nine cents cheaper than a month ago. And the oil drop on Friday could push it lower. Cheaper gas also helps on inflation, which matters a lot after the Fed raised rates on Wednesday.
+LEO: And the Iran vote. Is that a done deal?
+MAYA: Not at all. The war powers resolution still has to pass the Senate, which rejected a similar House measure back in November. Markets are pricing in hope, not a guarantee.
+LEO: Wait, here's a twist then. If inflation cools, does the Fed back off the hikes it signaled?
+MAYA: That's the question everyone's asking, and nobody knows yet. Remember, November's consumer price index came in at three point seven percent for the year, so there's still a long way to go. Which is why next week's calendar matters. Tuesday brings the producer price index, which shows inflation before it reaches stores. Wednesday is November retail sales, where economists expect roughly no change after a small rise in October. Then weekly jobless claims Thursday and the final consumer sentiment reading Friday.
+LEO: A full week of homework. Anything from overseas?
+MAYA: Britain's economy flatlined in October. Zero growth, when economists expected a tenth of a percent. Services shrank and car sales fell back after a strong September. Over three months, though, the UK still grew zero point six percent, and the statistics office said AI related services and computer programming were among the biggest contributors.
+LEO: Even the British economy is being held up by AI. That's a theme today.
+MAYA: It really is a theme.
+===
+LEO: Let's go shopping. And I mean literally, because today is a big shopping day in China, right?
+MAYA: It is. December twelfth is called Double Twelve, a follow up to the giant Singles Day sale in November. And this year, Alibaba's Tmall stretched the event to about ten days, from December fourth through the fourteenth, double last year's five.
+LEO: Ten days. That's not a sale, that's a lifestyle.
+MAYA: And the discounts are kind of specific. Tmall's official instant discount is one, five or twelve percent depending on the category, and the merchant pays for it. Douyin, the Chinese version of TikTok, is running its year end carnival all the way to December thirty first.
+MAYA: <laugh> And AI is now a big part of how people shop it. Alibaba connected its Qwen AI assistant to Taobao and Tmall back in May, so you can ask it to find and compare products for you. ByteDance's Doubao chatbot has become its own sales channel, and JD has an AI shopping assistant focused on electronics and appliances.
+LEO: Are people actually using these, or is it a demo nobody touches?
+MAYA: According to a survey of about a thousand shoppers by the China Youth Daily social research center, two thirds said they used AI during Singles Day. Seventy one percent used it mainly to compare prices and hunt down coupons. And about twenty seven percent said they let AI play a deep role in deciding what to buy.
+LEO: That's the part I find interesting. Most people want a bargain finder, not a robot that buys stuff for them.
+MAYA: Right, the deal hunting is the killer app. For scale, Singles Day online sales this year reached about one point seven eight trillion yuan, up four point eight percent, according to the data firm Syntun.
+LEO: And here in the US?
+MAYA: Meta made a move with Muse, its AI agent. TechCrunch reports Muse for small businesses now connects to seven more apps, including Adobe, HubSpot, Gusto, Xero and Zendesk, on top of tools it already worked with, like Shopify and Slack. So a shop owner could have it pull sales data, spot an opportunity and draft the marketing.
+LEO: Do I trust an AI to spend my money though?
+MAYA: Meta's answer is that nothing publishes, sends or spends without your approval. It's free to start, and Meta will test it inside its paid business plans, which start at fourteen ninety nine a month.
+LEO: And this is the same Muse that Amazon blocked from shopping on its site.
+MAYA: Same one. Amazon cited safety concerns, while Walmart and Shopify have welcomed it. So the battle lines in AI shopping are pretty clear heading into Christmas.
+===
+MAYA: And now, closer to home. Colorado and Denver, starting with data centers again, this time down in Colorado Springs.
+LEO: After Aurora tightened its rules this week, right?
+MAYA: Right. Colorado Public Radio reports Colorado Springs has no zoning rules specifically for big AI data centers. They're treated like ordinary light industrial buildings. So the city is starting from scratch: it launched an online survey, which got nearly a thousand responses almost immediately, listening sessions come in January, and the goal is to wrap up by spring.
+LEO: Why now?
+MAYA: Two big projects. The city approved one data center, called Project Taurus, and another large lab called Project Vineyard would work almost exactly like one. Both drew strong opposition, and both are now before City Council. Mayor Yemi Mobolade described these campuses as consuming significant energy and water.
+LEO: And let me guess, there's some politics in it.
+MAYA: A little. Council President Lynette Crow Iverson said council got little warning and questioned the timing. Still, she says they'll work with the process.
+LEO: From data centers to dollars and cents. Housing.
+MAYA: At an affordable housing summit at the University of Denver on Thursday, the State Demography Office's Heather Jones laid out some numbers, as reported by the Denver Gazette. Colorado's homeownership rate was sixty seven percent in two thousand. Today it's sixty four.
+LEO: Three points doesn't sound like much.
+MAYA: It's a lot of families. And the gap between what a typical household earns and what it takes to afford a typical home is about fifty thousand dollars a year. That's down from about sixty thousand at the pandemic peak, but still huge. The state needs about thirty thousand six hundred new homes a year.
+LEO: Any good news for renters?
+MAYA: Actually, yes. Rents have fallen for seven straight quarters as all those new Front Range apartments fill up. The worry is older affordable buildings. Researchers at Enterprise Community Partners found at least a quarter of the units they looked at need rehab, and many have affordability agreements that expire within a decade.
+LEO: We build new ones while the old ones quietly age out. A leaky bucket.
+MAYA: That's literally how the Gazette put it. Now, the weather story I promised. Colorado just had its warmest fall on record, AND its wettest.
+LEO: Both? How?
+MAYA: The rain was mostly in southern Colorado, where storms in October and November caused flooding. State Climatologist Russ Schumacher told KUNC the last four seasons were the warmest in state history. But up north, the snowpack is lagging. Statewide it's about eighty three percent of normal, and the northern and central mountains, where a lot of the big ski areas are, sit at just fifty four to sixty eight percent.
+LEO: Which is why that six inches this weekend matters.
+MAYA: Exactly, and reservoirs are already low after last winter's drought. Schumacher says it'll take some big storms to catch up.
+LEO: And Vail Resorts shareholders meet next week, with some investors angry about thin snow and pricey lift tickets. Not a great combo.
+MAYA: Not great. One more local connection to our top AI story. Colorado's own Congressman Jason Crow was in that closed door Intelligence Committee session with Nvidia's Jensen Huang, and he criticized the Trump administration's response to the chip security concerns.
+LEO: And a quick happy one. BusinessDen reports ten people with Colorado connections made the Forbes thirty under thirty list this year.
+MAYA: Congrats to them. I'm feeling slightly unaccomplished now.
+LEO: <laugh> You host a podcast before breakfast. That counts.
+===
+MAYA: That's our show for this Saturday. The big three. Time named Anthropic's Dario Amodei Person of the Year, the same week his company raised its own AI risk rating.
+LEO: Oil plunged six percent on hopes of de escalation with Iran, airlines soared, and stocks still finished a rough week just above correction territory.
+MAYA: And Congress avoided a shutdown with under three hours to go, so the next deadline is March nineteenth.
+LEO: Bundle up, watch for slick spots this morning, and if you're headed to the mountains, enjoy that fresh snow.
+MAYA: Have a wonderful weekend, Denver. I'm Maya.
+LEO: And I'm Leo. See you next time on VL Daily News!
