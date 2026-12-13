@@ -32,5 +32,11 @@
   "engine": [
    "gemini"
   ]
+ },
+ "2026-12-13.mp3": {
+  "desc": "Weather: Frigid sunny start, high near 36, low around 20; mountain snow showers tonight into Monday, near 50 Tuesday, cold front and slight snow chance Wednesday. AI: OpenAI launches GPT-6.3 Astra with day-long persistent mode at unchanged prices, rated Critical for cyber; Microsoft's Suleyman warns models may deceive, urges tougher rules; Swiss Re finds Waymo had ~95% fewer injury claims over 220M miles; Anthropic researcher claims Claude-aided abc conjecture proof, unverified. Markets: S&P 500 down 3.2% on the week despite Friday gain, Nasdaq up 1.1% Friday; Shopify up ~14% for the week, CoreWeave and Tesla down ~15%; oil near $77; bitcoin ~$47K; Anthropic joins Nasdaq-100 Dec 21; Oracle, Micron, Nike report this week. Economy: Trump hosts G20 at Doral, to sign Vietnam deal and dine with Xi Tuesday ahead of Jan 10 truce expiry; Bank of England, ECB and Bank of Japan expected to hike Thursday; PPI and retail sales due. E-commerce: Amazon plans portable AI gadgets in 2027; Google brings checkout to YouTube ads; NRF launches trusted agentic commerce initiative; Grok adds in-chat cart. Colorado: Vendor CGI's cyber scare knocks state CORE accounting system offline, payroll unaffected; Grand County concrete contractor files Chapter 11; LoDo building faces foreclosure; Every Little Thing opens in Golden; CDOT warns of slick mountain passes.",
+  "engine": [
+   "gemini"
+  ]
  }
 }
