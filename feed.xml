@@ -11,7 +11,17 @@
 <itunes:explicit>false</itunes:explicit>
 <itunes:block>Yes</itunes:block>
 <itunes:category text="News"/>
-<lastBuildDate>Sun, 13 Dec 2026 13:38:23 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 13:42:52 +0000</lastBuildDate>
+<item>
+<title>Daily Briefing — Monday, December 14</title>
+<description>Weather: Clouds early then sunny, high near 39, low around 20; low 50s and gusty Tuesday, cold front and mountain snow Wednesday. AI: WSJ says OpenAI missed most November revenue targets, enterprise 42% below goal; Hawley introduces No AI Chips to China Act, Lutnick faces Senate Wednesday; Guardrails Alliance $600K ads urge House Democrats to back an AI freeze; AI-assisted attacks hit unemployment systems in 17+ states. Markets: S&amp;P 500 lost 3%+ last week, futures up 0.5%; Oracle reports tonight with $664B backlog, ~half tied to OpenAI; oil's 6% drop sends airlines soaring; 10-year near 4.9%; bitcoin ~$46,750. Economy: Traders see ~83% odds of January Fed hike; PPI Tuesday, retail sales Wednesday; ECB, BoE, BoJ decide Thursday-Friday; Trump signs Vietnam deal, dines with Xi Tuesday at G20 Doral. E-commerce: Bain says ~$85B spent Black Friday-Cyber Monday, 46% of AI users hunt apparel deals with it; Amex Offers come to ChatGPT; Amazon brings Alexa for Shopping with price history to India. Colorado: Philadelphia beats Denver for 2028 DNC, Denver sole finalist for 2032; Vail Resorts faces Oasis proxy fight, Epic Pass sales down 12%; Steamboat gets 13 inches; Jeffco density plan meets Applewood pushback.</description>
+<itunes:summary>Weather: Clouds early then sunny, high near 39, low around 20; low 50s and gusty Tuesday, cold front and mountain snow Wednesday. AI: WSJ says OpenAI missed most November revenue targets, enterprise 42% below goal; Hawley introduces No AI Chips to China Act, Lutnick faces Senate Wednesday; Guardrails Alliance $600K ads urge House Democrats to back an AI freeze; AI-assisted attacks hit unemployment systems in 17+ states. Markets: S&amp;P 500 lost 3%+ last week, futures up 0.5%; Oracle reports tonight with $664B backlog, ~half tied to OpenAI; oil's 6% drop sends airlines soaring; 10-year near 4.9%; bitcoin ~$46,750. Economy: Traders see ~83% odds of January Fed hike; PPI Tuesday, retail sales Wednesday; ECB, BoE, BoJ decide Thursday-Friday; Trump signs Vietnam deal, dines with Xi Tuesday at G20 Doral. E-commerce: Bain says ~$85B spent Black Friday-Cyber Monday, 46% of AI users hunt apparel deals with it; Amex Offers come to ChatGPT; Amazon brings Alexa for Shopping with price history to India. Colorado: Philadelphia beats Denver for 2028 DNC, Denver sole finalist for 2032; Vail Resorts faces Oasis proxy fight, Epic Pass sales down 12%; Steamboat gets 13 inches; Jeffco density plan meets Applewood pushback.</itunes:summary>
+<enclosure url="https://bjrokdie.github.io/VL-Daily-News/episodes/2026-12-14.mp3" length="9461036" type="audio/mpeg"/>
+<guid isPermaLink="false">2026-12-14.mp3</guid>
+<pubDate>Mon, 14 Dec 2026 06:00:00 -0700</pubDate>
+<itunes:duration>1182</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>Daily Briefing — Sunday, December 13</title>
 <description>Weather: Frigid sunny start, high near 36, low around 20; mountain snow showers tonight into Monday, near 50 Tuesday, cold front and slight snow chance Wednesday. AI: OpenAI launches GPT-6.3 Astra with day-long persistent mode at unchanged prices, rated Critical for cyber; Microsoft's Suleyman warns models may deceive, urges tougher rules; Swiss Re finds Waymo had ~95% fewer injury claims over 220M miles; Anthropic researcher claims Claude-aided abc conjecture proof, unverified. Markets: S&amp;P 500 down 3.2% on the week despite Friday gain, Nasdaq up 1.1% Friday; Shopify up ~14% for the week, CoreWeave and Tesla down ~15%; oil near $77; bitcoin ~$47K; Anthropic joins Nasdaq-100 Dec 21; Oracle, Micron, Nike report this week. Economy: Trump hosts G20 at Doral, to sign Vietnam deal and dine with Xi Tuesday ahead of Jan 10 truce expiry; Bank of England, ECB and Bank of Japan expected to hike Thursday; PPI and retail sales due. E-commerce: Amazon plans portable AI gadgets in 2027; Google brings checkout to YouTube ads; NRF launches trusted agentic commerce initiative; Grok adds in-chat cart. Colorado: Vendor CGI's cyber scare knocks state CORE accounting system offline, payroll unaffected; Grand County concrete contractor files Chapter 11; LoDo building faces foreclosure; Every Little Thing opens in Golden; CDOT warns of slick mountain passes.</description>
@@ -70,16 +80,6 @@
 <guid isPermaLink="false">2026-12-08-v2.mp3</guid>
 <pubDate>Tue, 08 Dec 2026 06:00:00 -0700</pubDate>
 <itunes:duration>991</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>Daily Briefing — Monday, December 7</title>
-<description>AI: OpenAI and Anthropic say their models found weaknesses in internet encryption; Nvidia delays filing over control weaknesses. Markets: Nvidia and Tesla drag stocks lower; bitcoin dips below $41K. Economy: US lost 6,000 jobs in November; Fed expected to hike Wednesday. E-commerce: AI agent orders on Shopify up ~7x over Black Friday. Colorado: CU forecast sees another no-job-growth year; Denver rents at 4-year low.</description>
-<itunes:summary>AI: OpenAI and Anthropic say their models found weaknesses in internet encryption; Nvidia delays filing over control weaknesses. Markets: Nvidia and Tesla drag stocks lower; bitcoin dips below $41K. Economy: US lost 6,000 jobs in November; Fed expected to hike Wednesday. E-commerce: AI agent orders on Shopify up ~7x over Black Friday. Colorado: CU forecast sees another no-job-growth year; Denver rents at 4-year low.</itunes:summary>
-<enclosure url="https://bjrokdie.github.io/VL-Daily-News/episodes/2026-12-07.mp3" length="9945069" type="audio/mpeg"/>
-<guid isPermaLink="false">2026-12-07.mp3</guid>
-<pubDate>Mon, 07 Dec 2026 06:00:00 -0700</pubDate>
-<itunes:duration>1243</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
 </item>
 </channel>
