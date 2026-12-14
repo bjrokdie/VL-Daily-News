@@ -1,0 +1,117 @@
+MAYA: Hey, good morning, Denver! It's Monday, December fourteenth, and this is VL Daily News. I'm Maya.
+LEO: And I'm Leo, and I'd like it noted that I scraped my windshield this morning with a library card. It did not go well.
+MAYA: <laugh> That's the Monday spirit. Weather first. We start chilly, with some clouds early, then it clears out to sunshine this afternoon with a high near thirty nine. Tonight's mostly clear and cold, down to around twenty.
+LEO: And then tomorrow pulls a total personality swap, right?
+MAYA: Total swap. Tuesday jumps into the low fifties with lots of sun, and west winds pick up late in the day with gusts near thirty. Then a sharp cold front slides through Tuesday night into Wednesday, so Wednesday's high drops back into the upper thirties. Denver itself mostly misses the snow, but the mountains get another round late Tuesday, plus strong winds, so if you're heading up I-70 midweek, pack the patience and the ice scraper.
+LEO: A real ice scraper. Noted. No alerts out for the metro right now, so that's the good news. Here's what's coming up: OpenAI reportedly missed most of its November sales targets, and one miss was a big one.
+MAYA: Oracle reports tonight, and it might be the most nerve-wracking earnings call of the season for the whole AI trade.
+LEO: And Denver lost the twenty twenty eight Democratic convention to Philadelphia, but there's a twist for twenty thirty two. Let's go.
+===
+MAYA: Let's kick off with AI, and the story the whole industry is chewing on this morning. The Wall Street Journal reports that OpenAI missed most of its internal revenue targets in November.
+LEO: Wait, really? OpenAI? The company everyone assumes is printing money?
+MAYA: That's why it landed so hard. According to the Journal, as reported by TechCrunch, sales of OpenAI's enterprise product came in forty two percent below target. Sales to corporate customers grew only about one percent from October. The consumer side did better, growing about six percent month over month, but subscriptions still fell short of goals.
+LEO: One percent in a month. For a company that's supposed to be the rocket ship, that's, uh, more of a golf cart.
+MAYA: <laugh> A very expensive golf cart. An earlier Journal report put OpenAI's annualized revenue at roughly fifty billion dollars at the end of November, which suggests growth has basically stalled for a couple of months. The paper also says spending from some big customers, including GitHub and the trading firm Jane Street, has fallen sharply, and that OpenAI has struggled to grow spending from large advertisers.
+LEO: Then what went wrong? Because from the outside it feels like they launch something new every week.
+MAYA: The reporting points to two things. Price cuts earlier this year, and a lackluster launch of GPT six point two. Sam Altman himself acknowledged, quote, "there was stuff people didn't like about six point two."
+LEO: Honest, at least.
+MAYA: And the company is reportedly hoping the brand new GPT six point three Astra turns things around. Early reviews have been strong. The Decoder reported Astra learned to operate a robotic microfilm scanner in about twenty minutes.
+LEO: I'm going to play the skeptic here, because somebody has to. One bad month isn't a trend. Businesses buy software in lumps, it's December, budgets are weird.
+MAYA: That's a fair counterpoint, and it's what OpenAI's defenders would say. The reason it matters beyond one company is that a huge chunk of the AI building boom, data centers, chips, power plants, is financed on the assumption that this revenue keeps compounding. Which, hold that thought, because it comes right back in the markets segment with Oracle.
+LEO: Before we leave OpenAI, is anyone else having a rough week, or is it just them?
+MAYA: Anthropic's catching some heat of a different kind. Business Insider reports more than two hundred academics and industry figures signed an open letter criticizing Anthropic's restrictions on using its models for cryptography research. The company had limited that work over concerns about breaking encryption, and the letter argues the limits get in the way of legitimate security research.
+LEO: Safety people saying a safety rule is bad for safety. That's a twisty one.
+MAYA: It is, and both sides genuinely think they're protecting people, which is what makes the encryption debate so hard.
+LEO: Foreshadowing! I love it. What's happening in Washington?
+MAYA: A lot. Senator Josh Hawley, Republican of Missouri, is set to introduce what he's calling the No AI Chips to China Act today, according to CBS News. It would ban exporting or diverting American AI technology and intellectual property to China, bar US companies from doing AI research there, and ban US investment in Chinese AI development.
+LEO: That's sweeping. And this comes after the Nvidia hearing, right?
+MAYA: Right. In a classified House Intelligence Committee hearing last week, Nvidia CEO Jensen Huang acknowledged that Nvidia chips have been diverted to China. Ranking Member Jim Himes called it a "counterintelligence failure." And Commerce Secretary Howard Lutnick faces the Senate Banking Committee on Wednesday over export controls.
+LEO: The chip story gets a sequel this week, then. Popcorn.
+MAYA: It does. And on the other side of the AI debate, Axios reports an AI safety group called the Guardrails Alliance is launching a six hundred thousand dollar ad campaign today aimed at House Democrats, including Minority Leader Hakeem Jeffries. The ads call for a freeze on AI development until Congress passes safeguards, and they cite a YouGov poll in which seventy five percent of respondents said AI should be more strongly regulated.
+LEO: A freeze, though. Critics would say that's basically handing the lead to other countries.
+MAYA: That's the main argument against it, yes, and you hear it from both parties. Last one in this block, and it's a sobering one. AI-assisted cyberattacks have hit unemployment systems in at least seventeen states this month, according to an official who spoke to the AP. Attackers filed claims in the names of people who had died and redirected benefit payments. Maryland became the first state to declare an emergency on Friday and is deploying National Guard cyber specialists.
+LEO: Oof. And Colorado's been caught up in the wider wave too.
+MAYA: We have. That's the vendor CGI, whose payment systems went down here and in several other states, which we covered yesterday. State paychecks, at last word, weren't affected.
+===
+LEO: Alright, money time. Maya, last week was rough. How rough?
+MAYA: Rough. The S and P five hundred lost a bit more than three percent on the week, the Nasdaq one hundred fell about two percent, and the Dow lost roughly three and a half percent. Friday was mixed: the S and P five hundred gained three tenths of a percent, the Nasdaq rose one point one percent, and the Dow slipped three tenths.
+LEO: And this morning?
+MAYA: A better start. Before the open, S and P and Dow futures are each up about half a percent, according to the AP. Asia rallied overnight. Japan's Nikkei jumped two point one percent after the Bank of Japan's quarterly tankan survey showed improving business sentiment, and South Korea's Kospi rose one point nine percent.
+LEO: Here's my question as a person who flies home for the holidays. Did I hear oil crashed?
+MAYA: You did. Brent crude fell six percent on Friday, briefly hitting its lowest level in four months, as the International Energy Agency said oil demand may be falling. That set off a huge day for airlines. United jumped ten point eight percent on Friday, its best day in about two years, and American rose nine point three percent. This morning oil is bouncing a little, with US crude up seven tenths of a percent to about seventy seven dollars and seventy six cents a barrel.
+LEO: Cheaper jet fuel, happier airline investors. Do I get a cheaper ticket?
+MAYA: <laugh> That's not how airline pricing has ever worked, but you can dream. Bonds rallied too. The ten-year Treasury yield ended the week around four point nine percent, down about a tenth of a point. And the dollar rose for a seventh straight week, its longest winning streak since late twenty twenty four.
+LEO: And crypto? Still in the doghouse?
+MAYA: Still sulking. Bitcoin was around forty six thousand seven hundred fifty dollars early this morning, down about two point three percent over twenty four hours. And here's a wild data point: Strategy, the company that's basically a giant bitcoin piggy bank, bought another five hundred bitcoin last week. It now holds about eight hundred fifty three thousand coins, and at today's price that stack is worth roughly thirty eight percent less than what it paid.
+LEO: That's a big piggy bank with a crack in it.
+MAYA: Now, the main event: Oracle reports after the bell today, and this is where our OpenAI story comes back.
+LEO: Called it.
+MAYA: You did. Oracle's stock closed Friday at about ninety seven dollars, which is roughly sixty one percent below its fifty two week high of around two hundred fifty. The bull case is its order backlog, what it calls remaining performance obligations, which hit a record six hundred sixty four billion dollars last quarter. That's more than double the company's market value.
+LEO: Okay, six hundred sixty four BILLION in orders sounds incredible. Why is the stock down sixty percent?
+MAYA: Because of who those orders are from and how Oracle pays to fill them. S and P Global Ratings estimates about half that backlog is tied to OpenAI. And Oracle expects to spend ninety to ninety five billion dollars this fiscal year building data centers, which is about equal to its entire revenue target. It's been borrowing heavily, and the cost of insuring its debt against default recently hit record highs.
+LEO: Ah, I see it. If OpenAI's revenue is stalling, people worry about whether OpenAI can pay Oracle, and whether Oracle can pay its lenders. It's dominoes.
+MAYA: That's the worry, though Oracle would point out that cloud demand is still growing fast. Analysts expect about twenty one point three billion dollars in revenue, growth in the mid thirties percent, and options traders are pricing a move of roughly thirteen to seventeen percent in either direction.
+LEO: That's a lot of drama for a database company. What else is on deck?
+MAYA: Micron and Nike report Thursday after the close, plus Accenture that morning, so we'll get a read on both AI chips and the consumer.
+===
+MAYA: Now, the economy, and this week is basically a central bank marathon.
+LEO: Hold on, didn't our Fed just go last week? I thought we got a break.
+MAYA: The Fed did go. It raised rates a quarter point on the ninth, to a range of four to four and a quarter percent. But traders are already betting on another hike at the next meeting, January twenty seventh. CME FedWatch put the odds of a January hike at about eighty three percent as of Friday.
+LEO: Eighty three percent. So, for the person with a car loan or a credit card balance, this is not the "rates are coming down" season.
+MAYA: Not right now. Here's the thing, though: the Fed sets short-term rates. Credit card rates and other variable rates tend to follow the Fed, so they're moving the wrong way for borrowers. Fixed mortgage rates track longer-term bond yields more closely, and those actually dipped last week, which is a small bit of relief.
+LEO: I'll take small relief. What data do we get this week?
+MAYA: Two big ones. Tomorrow, the November producer price index, which measures prices businesses get for what they sell. Economists expect it to fall two tenths of a percent for the month after rising three tenths in October, partly thanks to cheaper energy. Then Wednesday, November retail sales, where the forecast is basically flat.
+LEO: Flat retail sales in the middle of the holiday shopping season. That's a vibe.
+MAYA: It would be a cautious-shopper vibe, yes. Then Thursday is the big one overseas. The European Central Bank is expected to raise rates a quarter point, taking its deposit rate to two point seventy five percent. The Bank of England is a real cliffhanger: a narrow majority of economists in one survey expects it to hold at four percent, while markets are pricing a hike.
+LEO: Economists versus traders, cage match.
+MAYA: Pretty much. And the Bank of Japan wraps up its meeting Friday, with a hike widely expected, reportedly to one point five percent.
+LEO: Hang on. Everyone's raising rates at the same time. Is that unusual?
+MAYA: It's a big shift. For a long stretch, central banks were cutting or on hold. Now inflation has crept back up in a lot of places. In the US, consumer prices were up three point seven percent over the past year in November. Central banks are leaning against that.
+LEO: And trade?
+MAYA: The G20 summit is this week at the Trump National Doral resort near Miami, and according to Reuters, President Trump will sign a trade agreement with Vietnam's leader, To Lam. Then on Tuesday he has dinner with Chinese President Xi Jinping, their fourth meeting this year.
+LEO: The famous truce. When does it run out again?
+MAYA: January tenth. That truce limits the tariffs from Trump's second term on Chinese goods to twenty percent, and Trump has said he expects to extend it. The White House isn't expecting a formal US-China announcement after the dinner, though. Reuters also says there could be a trade announcement with India, with Prime Minister Modi attending.
+LEO: Dinner diplomacy. I hope somebody orders dessert, because that's a lot of tension for one table.
+MAYA: We'll report back on the menu.
+===
+LEO: Next up, AI and shopping. And Maya, I'll confess I asked a chatbot to find a gift for my uncle, and it suggested socks. Three times.
+MAYA: To be fair, socks are a classic. And you're not alone in asking. Bain and Company says US shoppers spent nearly eighty five billion dollars online and in stores from Black Friday through Cyber Monday. That's about eight percent of Bain's one trillion dollar holiday forecast. And among US consumers who use AI, forty six percent use it to hunt for deals and compare prices on clothing, and forty four percent do it for groceries.
+LEO: Groceries! People are asking AI where the cheap eggs are.
+MAYA: Exactly the point. Price is king this year. Bain found sixty one percent of shoppers rank the lowest price first, and fifty six percent have switched to store brands or cheaper labels.
+LEO: Sounds like the AI's real job this season is bargain bloodhound.
+MAYA: Bargain bloodhound, I love that. And people really did show up for the sales this year: Bain says ninety percent of US consumers planned to shop a major sales event this season, up from seventy five percent last year. Forty nine percent also said they're buying fewer items overall.
+LEO: Fewer things, but only on sale. That's a very specific kind of tired.
+MAYA: <sigh> Relatable. And the card companies want in. American Express launched a plug-in inside ChatGPT last week that lets eligible US cardholders link their account and ask about their Amex Offers, the statement credits and points deals. ChatGPT can even surface relevant offers on its own, say, a luggage deal when you're planning a trip. Amex says those offers had four hundred sixty four million enrollments in the US last year.
+LEO: Here's the skeptic in me again. If the chatbot is now showing me card deals, is it still a neutral helper, or is it becoming a mall?
+MAYA: That's the big question around this whole category. And notice how it ties back to our first story: the Journal reported OpenAI has struggled to grow spending from big advertisers, so commerce partnerships like this matter a lot to them.
+LEO: Everything's connected. It's like a detective board with red string.
+MAYA: <laugh> Overseas, Amazon rolled out its Alexa for Shopping assistant in India, on Amazon dot in and in its app. It shows a full year of price history and sends deal alerts. Amazon also launched an AI tool for sellers there that automates things like order management and price tracking.
+LEO: Price history right in the assistant. Honestly, that'd stop me from panic-buying a "deal" that's been the same price since July.
+===
+MAYA: Let's head home to Colorado. And the big one from the weekend: Denver will not host the twenty twenty eight Democratic National Convention.
+LEO: Oh no. Who got it?
+MAYA: Philadelphia. The DNC picked Philly on Sunday, beating Denver and Boston, and the convention is set for August seventh through tenth, twenty twenty eight. But here's the twist: the DNC named Denver the sole finalist for twenty thirty two, with a final decision expected in the coming months.
+LEO: So, "not this time, but we'll call you." In a good way!
+MAYA: In a good way. Mayor Mike Johnston said the choice of Denver "six years out" reflects "the strength of our city today," and Colorado Democratic Party chair Shad Murib said they "couldn't be more thrilled" to bring the convention home in twenty thirty two. Denver last hosted in two thousand eight, when the final night moved to what was then Invesco Field.
+LEO: I remember the traffic. I don't remember the speeches. I remember the traffic.
+MAYA: Every big event in this town comes down to parking, honestly.
+LEO: And what about the money the city put up to win this?
+MAYA: Colorado Politics reports the Denver City Council had committed forty million dollars in downtown redevelopment funds to help land the convention. Johnston says that money now goes back to the Downtown Denver Development Authority for other downtown priorities.
+LEO: Forty million back in the downtown kitty. That's not nothing, with all the empty office space down there.
+MAYA: Not nothing at all. Next, a Colorado business story with some real drama: Vail Resorts' shareholder showdown is this week.
+LEO: Wait, the ski company has a boardroom brawl?
+MAYA: It does. A Hong Kong hedge fund called Oasis Management is trying to put two nominees on the Broomfield-based company's board, financier Ashton Hudson and former Disney CEO Bob Chapek. In a letter, Oasis said Vail "has gone downhill," pointing to falling market share, pass sales and skier visits. Colorado Public Radio reports Epic Pass sales are down twelve percent from last year, and Vail's shares have lost more than half their value over five years.
+LEO: And Vail's side?
+MAYA: Vail is urging shareholders to stick with its board. It's questioned Chapek's record, noting he was fired from Disney in twenty twenty two, and it points to its CEO change last year and directors who've stepped down. The proxy adviser Glass Lewis has backed all nine of Vail's nominees.
+LEO: As someone who has stood in a lift line long enough to make friends and lose them, I'm watching this one closely.
+MAYA: <laugh> Speaking of skiing, the snow finally showed up. Steamboat picked up thirteen inches at the summit over the weekend, and another round hits the mountains late Tuesday, with strong winds Wednesday that could make travel dicey in the high country.
+LEO: And back down in the metro, there's a housing fight in Jeffco, right?
+MAYA: Right. The Denver Post reports Jefferson County's plan to allow more housing density is meeting pushback from some residents, especially in Applewood West, a neighborhood of big ranch homes near I-70 built mostly in the late fifties and early sixties. Some residents call the change "radical."
+LEO: And the other side says the metro needs more homes, period.
+MAYA: That's the tension playing out all over the Front Range right now: more supply to ease costs versus keeping neighborhood character. We'll keep following it as the county moves ahead.
+===
+LEO: That's the show! Quick recap, Maya?
+MAYA: Three big ones. OpenAI reportedly missed most of its November revenue targets, with enterprise sales forty two percent below goal. Oracle reports tonight, with a six hundred sixty four billion dollar backlog and a lot of questions about how it gets paid for. And Denver lost the twenty twenty eight Democratic convention to Philadelphia but is now the sole finalist for twenty thirty two.
+LEO: Plus a central bank marathon all week, and a fifty degree Tuesday before the wind and the cold front come back. Enjoy that one, everyone.
+MAYA: Have a great Monday, Denver. Thanks for starting your week with us.
+LEO: Bundle up, scrape responsibly, and we'll see you tomorrow on VL Daily News!
