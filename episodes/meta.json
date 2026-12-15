@@ -1,11 +1,4 @@
 {
- "2026-12-08-v2.mp3": {
-  "desc": "AI: NSA weighs limits on AI code-breaking research; AG Blanche says no evidence Nvidia broke laws; Nvidia delays quarterly report over internal-control weaknesses; Nvidia, OpenAI, Microsoft and Notion form AI-agent interoperability group. Markets: Tesla falls ~10% as SpaceX merger talks end; Nasdaq down 1.5%; 10-year yield near 5%. Economy: Fed expected to hike a quarter point Wednesday; US lost 6,000 jobs in November; China exports up 30%. E-commerce: Walmart sees higher conversion from AI-agent shoppers. Colorado: CU forecast sees modest 2027 job growth; state at 25th in CNBC business ranking; Denver metro median home price down 4%.",
-  "engine": [
-   "gemini",
-   "kokoro"
-  ]
- },
  "2026-12-09.mp3": {
   "desc": "Weather: Sunny and breezy, high 48, low 24, near 57 by Friday. AI: Microsoft asks Congress for power to delay dangerous AI launches; Anthropic bans using Claude to break encryption; Nvidia's Huang faces classified House hearing Thursday. Markets: Stocks rebound, Microsoft up 4%; Charter up ~11.5% and Comcast ~8.5% after AT&T flags slow broadband quarter. Economy: Fed expected to hike a quarter point today to 4-4.25%; Bank of Canada also expected to hike; China CPI 0.6%. E-commerce: Survey finds Amazon shoppers prefer ChatGPT and Gemini over Alexa; Walmart AI-agent spending caps; Shopify shows agents delivery dates. Colorado: State finalizes AI hiring and chatbot rules; competitiveness report finds 81,000 left labor force; Colorado Gives Day.",
   "engine": [
@@ -38,6 +31,12 @@
  },
  "2026-12-14.mp3": {
   "desc": "Weather: Clouds early then sunny, high near 39, low around 20; low 50s and gusty Tuesday, cold front and mountain snow Wednesday. AI: WSJ says OpenAI missed most November revenue targets, enterprise 42% below goal; Hawley introduces No AI Chips to China Act, Lutnick faces Senate Wednesday; Guardrails Alliance $600K ads urge House Democrats to back an AI freeze; AI-assisted attacks hit unemployment systems in 17+ states. Markets: S&P 500 lost 3%+ last week, futures up 0.5%; Oracle reports tonight with $664B backlog, ~half tied to OpenAI; oil's 6% drop sends airlines soaring; 10-year near 4.9%; bitcoin ~$46,750. Economy: Traders see ~83% odds of January Fed hike; PPI Tuesday, retail sales Wednesday; ECB, BoE, BoJ decide Thursday-Friday; Trump signs Vietnam deal, dines with Xi Tuesday at G20 Doral. E-commerce: Bain says ~$85B spent Black Friday-Cyber Monday, 46% of AI users hunt apparel deals with it; Amex Offers come to ChatGPT; Amazon brings Alexa for Shopping with price history to India. Colorado: Philadelphia beats Denver for 2028 DNC, Denver sole finalist for 2032; Vail Resorts faces Oasis proxy fight, Epic Pass sales down 12%; Steamboat gets 13 inches; Jeffco density plan meets Applewood pushback.",
+  "engine": [
+   "gemini"
+  ]
+ },
+ "2026-12-15.mp3": {
+  "desc": "Weather: Mostly sunny and mild, high near 50, low in the low 20s; cold front tonight brings 2-5 inches of mountain snow, maybe a dusting on Denver's east side Wednesday. AI: Reuters says Nvidia halts shipments of four China-compliant AI chips; Oracle cloud revenue up 80% but backlog dips to $638B and free cash flow is -$24.4B; Cloudflare signs $8.6B AI deal; OpenAI launches Skydive voice computer control; Banks-Kim Frontier Model Visibility Act; Anthropic lock-up expires. Markets: S&P 500 down 1.2% Monday, Dow down 494, Nasdaq flat for the year; banks lead losses; futures up ~0.5% on Oracle; 10-year ~4.87%; bitcoin slips below $45K; JPMorgan and Jefferies cut S&P targets. Economy: Fed at 4-4.25% after last week's hike, ~83% odds of a January hike; November PPI today, retail sales Wednesday; US signs trade deals with India and Vietnam at G20; Trump-Xi dinner tonight ahead of Jan 10 truce expiry. E-commerce: AI agents tripled Black Friday orders but remain under 0.5% of e-commerce; Adobe sees AI retail traffic up 393%; Amazon blocks agents while Walmart and Shopify back an open agent protocol; German regulator warns of self-preferencing. Colorado: Rewritten AI law (SB 26-189) takes effect Jan 1; Gov.-elect Weiser pitches himself as consumer champion, hears southern Colorado data center and water concerns; CU Leeds outlook sees second year of job losses, record-low labor force participation; Purina pays Denver plant neighbors $1.5M over odor.",
   "engine": [
    "gemini"
   ]
