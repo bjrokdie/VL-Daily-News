@@ -1,0 +1,134 @@
+MAYA: Hey, good morning, Denver! It's Tuesday, December fifteenth, I'm Maya.
+LEO: And I'm Leo, and I have a confession. I went outside yesterday without a jacket because somebody told me it was going to warm up.
+MAYA: That was a day early! Today's the warm day. We're looking at mostly sunny skies and a high right around fifty in the city.
+LEO: Fifty! In the middle of December! I'll take it.
+MAYA: Enjoy it while it lasts, because a cold front slides through tonight. Lows drop back into the low twenties, and the mountains pick up snow tonight into Wednesday morning, about two to five inches in the central and northern high country, and maybe five to eight around Steamboat.
+LEO: And down here? Do I need the scraper?
+MAYA: The metro mostly misses it. Maybe a dusting on the far east side early Wednesday, and some light snow lingering out on the eastern plains. Wednesday is noticeably cooler, then we bounce back toward the upper forties by Thursday and Friday.
+LEO: Fun fact I read this morning: Denver's official airport station has recorded less than one inch of snow so far this season. Zero point nine inches.
+MAYA: Which is wild for mid-December. If you're driving I-70 tomorrow morning, plan for slick spots up high, but the city stays dry.
+LEO: Alright, what's on the menu today?
+MAYA: Nvidia reportedly hits the brakes on chip shipments to China, and Oracle's big AI quarter comes with a very big bill.
+LEO: Bitcoin slides under forty five thousand dollars, and the US signs trade deals with India and Vietnam just before a Trump and Xi dinner tonight.
+MAYA: Plus, the robots are doing your holiday shopping, and Colorado's rewritten AI law is about two weeks from kicking in. Let's go.
+===
+MAYA: Let's start with AI, and the biggest chip story of the morning. Reuters is reporting, citing two people familiar with the matter, that Nvidia is suspending shipments of four AI chip products to customers in China.
+LEO: Wait, aren't those the chips that were specifically designed to be allowed into China?
+MAYA: That's exactly what makes it a big deal. These are the export compliant ones, models like the L20, the RTX Pro five thousand, and the RTX Pro six thousand D. Nvidia also reportedly cancelled small trial shipments of another one, the RTX Pro fifty five hundred, that were planned for December. Reuters called it a major reversal of Nvidia's strategy, which was basically: sell China as much as US rules allow, using toned down chips.
+LEO: And do we know why?
+MAYA: We don't. The sources didn't say why, or how long it lasts, and Nvidia didn't comment right away. But the backdrop matters. Nvidia and Jensen Huang are under bipartisan scrutiny in Washington over chips allegedly ending up where they shouldn't. And China has been a huge business lately. Nvidia's revenue from customers in China and Hong Kong was about eleven billion dollars last quarter, up from around three billion a year earlier.
+LEO: Oof. That's not a rounding error.
+MAYA: Not at all. And Reuters reported back in October that ByteDance, Alibaba and Tencent had ordered more than three million of those RTX Pro fifty five hundred cards.
+LEO: The skeptic in me says this might be a pause to calm down Congress rather than a permanent exit. But I guess we'll find out.
+MAYA: That's the open question. Now, from chips to the companies buying them. Oracle reported after the bell Monday, and the headline numbers were strong. Revenue was about twenty two point one billion dollars, up thirty eight percent, beating estimates. Cloud revenue jumped eighty percent, and the cloud infrastructure piece, the part that rents out computing power for AI, was up a hundred and forty six percent.
+LEO: A hundred and forty six percent. That's not growth, that's a rocket launch.
+MAYA: Right, and Oracle also said it signed forty two billion dollars of new contracts, with names like Google and Meta among the customers. But here's the catch. Its backlog, what it calls remaining performance obligations, actually dipped, to six hundred thirty eight billion dollars from six hundred sixty four billion at the end of August.
+LEO: Hold on, it signed forty two billion in new deals and the backlog went DOWN?
+MAYA: According to the reporting, Oracle removed some contracts to comply with new US rules on AI chip exports to China linked entities. Also worth knowing, OpenAI accounts for nearly half of that cloud backlog.
+LEO: A lot of eggs, one very famous basket.
+MAYA: Pretty much. And then there's the cash. Oracle spent almost thirty one billion dollars on capital projects in the quarter, mostly data centers, and free cash flow was negative twenty four point four billion. Total debt is now around a hundred thirty five billion. Management says the build out is fully funded through fiscal twenty thirty, and it expects free cash flow to turn positive in the second half of fiscal twenty twenty eight.
+LEO: The bull case is "look at that demand," and the bear case is "look at that bill."
+MAYA: You just wrote the analyst notes for everyone. Another big contract story: Cloudflare announced a seven year deal worth more than eight point six billion dollars with an unnamed US AI company. Most of it, about seven point nine billion, is for computing infrastructure to run AI agents at scale. Cloudflare raised its revenue forecast and the stock jumped in after hours trading.
+LEO: Unnamed AI company. Love a mystery. Now, products. Anything new I can actually use?
+MAYA: OpenAI launched something called Skydive. It's a mode in the ChatGPT desktop app for Mac where you control your computer by voice in real time. In the demo it opens emails, reschedules appointments, even designs 3D models. OpenAI says it's more than ten times faster than ChatGPT's previous computer use tool, and you can watch what it's doing and redirect it as it goes.
+LEO: Hang on, I can yell "move my dentist appointment" at my laptop and it just happens?
+MAYA: In theory! For now it's for ChatGPT Pro users outside Europe, the UK and Switzerland, plus Business Premium users. A Windows version is in the works.
+LEO: I'm going to be that guy yelling at his laptop in the coffee shop. <laugh>
+MAYA: Please don't. Over to Washington. Senators Jim Banks, a Republican from Indiana, and Andy Kim, a Democrat from New Jersey, introduced the Frontier Model Visibility Act. It covers only closed, proprietary frontier models from big developers, meaning at least five hundred million dollars in annual revenue or a billion dollars a year spent developing frontier models. Open weight models are excluded.
+LEO: And what would it actually make them do?
+MAYA: Developers would have to tell the Commerce Department within seventy two hours of learning about a serious threat event, give at least quarterly updates on capabilities, and Commerce could issue a temporary cease and desist if something creates a national security risk. It's a proposal, not law.
+LEO: Supporters say "we can't manage risks we can't see," critics will say "here comes the paperwork." Both sides, right on schedule.
+MAYA: And one more market linked AI item: today is the first big lock up expiration for Anthropic since its stock market debut, meaning up to roughly three hundred million shares held by insiders and early investors can now be sold. That's something traders watch because it can add selling pressure.
+===
+LEO: Speaking of selling pressure, let's talk markets, because Monday was a bit of a fake out, wasn't it?
+MAYA: It really was. Stocks rallied early, then the gains faded and everything closed lower. The S and P five hundred fell about one point two percent, down eighty one points to six thousand nine hundred eighty four. The Dow dropped four hundred ninety four points, about one percent, to forty eight thousand four hundred ninety nine. The Nasdaq lost about one point two percent too, and the Russell two thousand small caps were down about one percent.
+LEO: And that's after last week, when the S and P already lost more than three percent.
+MAYA: Yep. And here's a number that surprised me. For the whole year, the S and P five hundred is now up only about two percent, and the Nasdaq is up a third of a percent.
+LEO: Wait, really? With all the AI hype, the Nasdaq is basically flat for the year?
+MAYA: Basically flat. Monday's biggest drag was banks. The worry is that higher interest rates slow the economy. JPMorgan Chase, for example, is now nearly nineteen percent below its record from August.
+LEO: Banks usually like higher rates, though. Don't they make more on loans?
+MAYA: Up to a point. But if rates rise enough to slow borrowing and push up defaults, that cuts the other way. And some AI stocks rose in the morning but gave it all back by the close.
+LEO: What about this morning? Any good news?
+MAYA: Futures were up about half a percent early this morning, helped by Oracle. Its stock was up about two and a half percent before the open. Though for context, Oracle shares are down roughly forty nine percent this year.
+LEO: Half off. Ouch. Who else is moving?
+MAYA: Cloudflare was up about five percent premarket on that AI deal. Tesla was up about two percent after EU member states backed a bloc wide rollout of its driver assistance system. And Nvidia was muted after that China report.
+LEO: And are the big Wall Street strategists still optimistic?
+MAYA: Less than they were. JPMorgan cut its year ahead target for the S and P five hundred to seven thousand seven hundred, and Jefferies cut its target to eight thousand two hundred from nine thousand. Those are forecasts, not promises, of course.
+LEO: Noted. Now, bonds. Do I want to know?
+MAYA: The ten year Treasury yield is sitting around four point eight seven percent. The two year is about four point seven five. And the gap between those two is near its narrowest in about two years.
+LEO: Translate that for me. Why should I care about the gap?
+MAYA: When short term rates climb almost up to long term rates, it usually means investors expect the Fed to keep hiking in the near term. And that ten year yield is what mortgage rates tend to follow, so it's a big reason home loans stay expensive.
+LEO: Got it. And crypto. I saw the headline.
+MAYA: Bitcoin fell about three percent and slipped below forty five thousand dollars, which Yahoo Finance reports is its first time under that level in more than two years. It's given back its December gains. The explanation offered is the Fed looking more aggressive and a strong dollar.
+LEO: And the folks who said bitcoin is a hedge against inflation...
+MAYA: Are having an awkward month. <laugh> Last thing, oil. US crude is trading around seventy six dollars a barrel, still down from where it was earlier this month after last week's big drop.
+===
+MAYA: Let's zoom out to the economy, because the Fed is the main character right now.
+LEO: Quick refresher, because I lose track. The Fed raised rates last week, right?
+MAYA: Last Wednesday. A quarter point hike, unanimous, bringing the federal funds rate to a range of four to four and a quarter percent. Chair Kevin Warsh said it would help support "a timely return of inflation" to the Fed's two percent goal.
+LEO: And how far off are we from two percent?
+MAYA: Pretty far. The Fed's preferred inflation measure, PCE, was up three point eight percent from a year earlier in October. Fed officials themselves don't see it getting back to two percent until twenty twenty nine.
+LEO: Twenty twenty nine! Okay, that's sobering.
+MAYA: And markets expect more hikes. Money markets put roughly eighty three percent odds on another quarter point increase in January, and they see a March hike as fully priced in. Morgan Stanley's economists expect hikes in January, March and April.
+LEO: Alright, this is the question everyone's thinking. What does that mean for my mortgage, my car loan, my credit card?
+MAYA: In general, Fed hikes push up rates on credit cards and adjustable loans pretty quickly. Mortgages follow longer term bond yields more than the Fed directly, but with the ten year near four point nine percent, there's not much relief in sight there either.
+LEO: Not the year to max out the credit card.
+MAYA: <short pause> Not the year. Today we also get a fresh read on inflation from the business side. The producer price index for November, wholesale prices basically, was scheduled to come out at six thirty Denver time this morning, so it may have just landed as you're listening. Retail sales come tomorrow.
+LEO: And Fed people are talking today too?
+MAYA: Yes, Fed Governor Michelle Bowman testifies to a Senate committee, and New York Fed President John Williams speaks. Then overseas, the European Central Bank decides on Thursday, and a quarter point hike there is fully priced in too.
+LEO: Everybody's hiking. It's like a group hike. <laugh> Sorry. Trade?
+MAYA: Lots on trade. At the G20 summit at Trump's Doral resort near Miami, the US signed trade deals with India and Vietnam. President Trump called the India deal "one of the biggest deals ever" and said it's worth at least five hundred billion dollars, though few details were released. It reportedly includes Indian purchases of Boeing planes. Last year Trump raised tariffs on Indian goods to fifty percent, then cut them to eighteen as talks began.
+LEO: And Vietnam?
+MAYA: Vietnam would eliminate tariffs on most US exports. The signed deals total about nineteen point two billion dollars, including twenty new Boeing aircraft and US farm products, plus cooperation on small modular nuclear reactors. The US had a goods trade deficit with Vietnam of about a hundred seventy eight billion dollars last year.
+LEO: And what tariff does the US put on Vietnamese goods under this deal?
+MAYA: Reports differ, and the exact rate wasn't spelled out at the signing, so we'll wait for the paperwork on that one.
+LEO: Fair. And the big one is tonight?
+MAYA: Tonight. Trump hosts China's Xi Jinping for a private dinner at Doral, their fourth meeting this year. The trade truce between the two countries expires January tenth. Trump said last week it would be extended, but China's foreign ministry hasn't confirmed. Meanwhile, Washington has proposed new tariffs of up to twenty percent on Chinese goods, with public hearings starting January twenty fifth.
+LEO: And Xi had something to say at the summit, right?
+MAYA: He did. He criticized protectionism, saying it "cannot protect or nurture new industries or new jobs." Supporters of the tariffs argue they protect American manufacturing from China's excess capacity. So, two very different views going into one dinner.
+LEO: I'd love to know what's on the menu. Probably not American soybeans. Actually, maybe it is!
+MAYA: China is reportedly on track with its soybean purchase pledge, so... possibly! <laugh>
+===
+LEO: Let's switch gears to AI and shopping, because I'm told the robots are doing my holiday shopping now.
+MAYA: Some of it! Quartz reported this week that AI shopping agents tripled their Black Friday orders compared with last year. But, and this is important, they still made up a very small share of total orders.
+LEO: A big jump from a small number.
+MAYA: Exactly the right way to think about it. Other numbers point the same way. Time magazine cites an Adobe report that AI driven traffic to US retail websites is up three hundred ninety three percent this year. And orders involving AI on Shopify stores were up five hundred sixty percent from a year earlier, according to a New York Times report.
+LEO: Those are huge percentages. But what's the actual slice of the pie?
+MAYA: Bain estimates purchases made by agents are about zero point four percent of global e-commerce transactions, and just zero point two percent of the dollars.
+LEO: Less than half a percent. The robots are still interns.
+MAYA: Interns with potential. And they make mistakes. Visa ran tests where shopping agents failed forty three percent of tasks.
+LEO: Forty three percent? I'd fire that intern.
+MAYA: Then there's the fight over who controls the checkout. Amazon has been blocking outside agents, including Meta's assistant, Muse, and it's suing Perplexity over the shopping agent in its browser. Walmart has taken a more open approach. Walmart, Shopify and Stripe are among the backers of a new open standard from Meta and the AI company Sierra, called the Personal Agent Protocol, which lets shoppers choose whether an agent can just look at their accounts or actually act on them.
+LEO: So, Amazon builds a wall and Walmart builds a door with a bouncer.
+MAYA: That's a pretty good summary. And regulators are paying attention. Germany's competition authority, the Bundeskartellamt, published a paper last week warning that shopping agents might steer you toward their operator's own products, and that when an agent only offers one or two suggestions, it can steer purchases more than a page of search results. It named Amazon, Microsoft and Google as active in almost every layer of this technology, though it didn't accuse anyone of breaking the law.
+LEO: Any practical tips for those of us actually using these things this week?
+MAYA: Time had some good ones. Ask the AI to cite its sources and then check the product page and reviews yourself. Tell it what you DON'T want, that narrows things down fast. And ask conversational questions instead of keyword strings. Also know that some brands try to game AI recommendations with self ranked "best of" lists, and Google has warned against that.
+LEO: Trust, but verify. Same as with my brother's restaurant recommendations.
+===
+MAYA: Let's bring it home to Colorado. And we start with a law that's about to take effect. Colorado's rewritten AI law, Senate Bill twenty six one eighty nine, kicks in on January first, about two weeks from now.
+LEO: Hmm, didn't Colorado already pass an AI law? I remember people arguing about it.
+MAYA: You're thinking of the original Colorado AI Act from twenty twenty four. This new law repeals and replaces it. It's narrower. It focuses on what it calls automated decision making technology, used to materially influence big decisions in your life, things like jobs, housing, loans, insurance, health care, education and government services.
+LEO: So, like, an algorithm deciding whether I get an apartment.
+MAYA: Exactly that kind of thing. Companies using it have to tell you it's being used. If you get a bad outcome, they have to give you an explanation within thirty days. You can access and correct your personal data and ask for a meaningful human review, where reasonable. And it drops some of the heavier requirements in the original law, like annual impact assessments.
+LEO: Who enforces it? Can I sue?
+MAYA: No private lawsuits. The state attorney general has exclusive enforcement authority, and the AG's office is supposed to finish its rules by January first.
+LEO: Consumer advocates probably wish it went further, and some businesses probably still think it's too much.
+MAYA: That's been the debate all along. Which connects to our next story. Governor elect Phil Weiser, who of course is the current attorney general, sat down with KUNC and laid out his priorities. He called himself a "consumer champion," and pointed to things like so called surveillance pricing and medical debt.
+LEO: Surveillance pricing. That's when the price you see depends on what a company knows about you?
+MAYA: That's the idea. He also said he'd sign legislation overseeing tech companies that Governor Polis vetoed, and he contrasted himself with Polis on regulating social media. And Colorado Public Radio reports that residents from Pueblo, the San Luis Valley, and Otero and Crowley counties brought him their concerns about jobs, data centers, mental health and water.
+LEO: Data centers keep coming up. Which, after the Oracle numbers, makes sense. Somebody has to host all that computing.
+MAYA: And rural Colorado is where a lot of those proposals land, so power and water questions are going to be a big theme in the next session. Now, the bigger economic picture. The latest Colorado Business Economic Outlook from CU Boulder's Leeds School of Business is sobering. The state shed seventy seven hundred jobs last year. This year's job growth looks likely to end up negative too once the numbers are revised in March.
+LEO: Two years in a row of job losses? In Colorado? That's not the story we usually tell about ourselves.
+MAYA: It's not. The forecast does call for about thirteen thousand five hundred jobs to be added in twenty twenty seven. Unemployment is projected around four percent. But here's the number that jumped out at me: Colorado's labor force participation rate was about sixty five point two percent in late twenty twenty six, the lowest since records began fifty years ago.
+LEO: Huh. Fewer people working or looking for work, even though the state still has really high incomes?
+MAYA: Correct. Per person income is about ninety thousand dollars, ninth in the country. So, a wealthy state with a cooling job market.
+LEO: And one quick business item from Denver?
+MAYA: BusinessDen reports that Purina will pay neighbors of its Denver plant one point five million dollars to settle a lawsuit over the odor.
+LEO: For anyone who's driven past on I-70, that smell is... memorable.
+MAYA: <sigh> Let's just say the neighbors noticed. And finally, a sports note for the Front Range: Colorado State named Brent Vigen, from Montana State, as its new football coach.
+===
+LEO: That's our show! Maya, give me the big three.
+MAYA: One, Nvidia has reportedly halted shipments of several China specific AI chips, a major shift in its strategy. Two, Oracle posted blockbuster cloud growth, but with heavy spending, big debt, and a backlog that leans on OpenAI. Three, the Fed's hiking cycle keeps weighing on markets, with stocks lower, bitcoin under forty five thousand, and a Trump and Xi dinner tonight ahead of the January trade truce deadline.
+LEO: And here at home, enjoy that fifty degree sunshine today, because the cold front shows up tonight.
+MAYA: Thanks so much for listening, Denver. Have a great Tuesday.
+LEO: Stay warm, stay curious, and we'll see you tomorrow!
