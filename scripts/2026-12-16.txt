@@ -1,0 +1,141 @@
+MAYA: Hey, good morning, Denver! It's Wednesday, December sixteenth, I'm Maya.
+LEO: And I'm Leo, and I'd like to file a formal complaint about the wind last night. It rattled my windows like it owed somebody money.
+MAYA: <laugh> That was the cold front blowing through overnight. The good news is it's already moving on. Expect a breezy start, then sunshine taking over, with a high right around forty two in Denver.
+LEO: Forty two. Coat weather, but not "scrape the windshield and cry" weather.
+MAYA: Tonight drops to around twenty seven under clear skies. The high country picked up fresh snow overnight, so if you're heading up I seventy this morning, plan on slick spots. Down here it stays dry.
+LEO: And then?
+MAYA: Then we bounce. Thursday climbs back to about fifty with mostly sunny skies, and Friday looks similar. No alerts for the metro.
+LEO: Love a weather rebound. Speaking of rebounds, or the lack of them, coming up: Nvidia has now lost HALF its value since October, and the story behind it is a strange one.
+MAYA: Plus wholesale inflation that looks calm on the surface but isn't, three big central banks getting ready to raise rates, and Amazon's thirty minute delivery going nationwide.
+LEO: And here in Colorado, state regulators just told data centers: if you want our power, you pay for it.
+===
+MAYA: Let's get into tech, and we have to start with Nvidia, because the numbers are honestly hard to believe.
+LEO: Hit me.
+MAYA: Nvidia fell three point six percent on Tuesday to about a hundred and nineteen dollars a share. That's less than half of where it peaked in early October. In market value, that's almost two point nine TRILLION dollars gone.
+LEO: Wait, two point nine trillion. That's more than most countries' entire economies.
+MAYA: It is. And this isn't just about AI demand cooling. There's a whole cloud of issues around the company and its CEO, Jensen Huang. The New York Times reported that in a closed-door session with the House Intelligence Committee last week, Huang acknowledged relationships with foreign women, including one in Taiwan. A Huang spokesperson says his earlier testimony remains accurate.
+LEO: And why does Congress care about a CEO's personal life? That's the part people are going to ask.
+MAYA: Because of national security. US prosecutors have alleged that an intermediary tied to a company called Megaspeed helped move Nvidia chips to China illegally, and there were reports of a relationship with that company's former head. Megaspeed denies any involvement. At a public Senate hearing on December third, senators from both parties said he'd compromised national security.
+LEO: Oof. That's not a great look for the most important chip company on the planet.
+MAYA: And then, overnight, a twist. China's Foreign Ministry put out a readout of Trump's private dinner with Xi Jinping after the G20 in Miami, and it quotes Trump as saying, quote, "the United States is willing to export more chips to China."
+LEO: Hold on. Last week Nvidia reportedly paused some China shipments, and now the president is saying more chips?
+MAYA: That's the tension. The readout gives no details, so it's not clear whether that means more of the chips already allowed, or loosening limits on the advanced ones. Back in November Trump said he wanted only older chips to go. The market liked it though. Nvidia was up a little in early trading, and chip stocks overall were bouncing.
+LEO: And Commerce Secretary Howard Lutnick is in front of a Senate panel today, right? So, more chip drama incoming.
+MAYA: Lots more. One more AI item, and it's a security story. Reuters reported an exclusive this week: a fresh wave of hacks, using AI tools, hit NASA, the Department of Energy, the Patent Office, and nearly eighty other federal, state and local agencies. They followed the disclosure of a weakness in Microsoft's web server software.
+LEO: Meaning the bad guys are using AI to find the doors faster.
+MAYA: That's the worry. Faster than agencies can patch. Okay, let's leave AI there, because there's a lot more going on in tech. Apple just started shipping the first Mac minis ever assembled in the US.
+LEO: Oh, nice. Where?
+MAYA: Houston. Apple's Houston plant was already building AI servers for Apple's own data centers, and now a new line has doubled the campus footprint for Mac mini assembly. These are the new models with the M6 and M5 Pro chips, and customers start getting them next week.
+LEO: Does it get a "Made in USA" sticker on the box, then?
+MAYA: Not quite. "Assembled in USA" is more like it. The parts still come from all over the world, and production in China and Vietnam keeps going. Apple hasn't said what share comes from Texas. But it's part of a pledge of more than sixty billion dollars in Texas through twenty twenty eight, inside a bigger six hundred billion dollar US commitment.
+LEO: Feels a bit like a symbolic first step. A real one, but a first step.
+MAYA: Fair. Though Texas is already a big Apple state. Its Austin campus has more than ten thousand workers, and Apple says the Houston operations will create thousands of local jobs.
+LEO: Huh. I didn't realize Austin was that big for them.
+MAYA: It's their largest US hub outside Cupertino. And now a story about the phone line in your grandma's kitchen.
+LEO: Ha! The beige one with the curly cord.
+MAYA: That one. Verizon has asked the FCC to let it stop offering old copper landline service in Massachusetts, eight other states and Washington, DC. It's already been approved in parts of twenty two states. Under the fast track process, the request gets approved automatically this Sunday, December twentieth, unless the FCC steps in.
+LEO: How many people actually still have a copper landline?
+MAYA: More than you'd think. Across that area, about seven hundred fifty thousand locations. Nationally, traditional phone lines fell from about twenty four million to thirteen and a half million between late twenty twenty two and late twenty twenty five.
+LEO: Then why are senators pushing back? It sounds like progress.
+MAYA: Two reasons. Verizon's replacement is wireless home phone service starting at twenty dollars a month, and lawmakers say coverage maps don't guarantee a signal INSIDE a house, especially in rural areas. The second is power outages. An old copper line keeps a corded phone working when the power's out. Verizon offers free backup batteries, but the question is how long they last.
+LEO: Right, that's the one time you really need a phone that works.
+MAYA: And this isn't just a New England thing. Phone companies all over the country want off copper. Verizon says copper is outdated, expensive to maintain, and a target for damage and theft.
+LEO: People steal it for scrap, right? I've seen those stories.
+MAYA: They do. And the alternatives cost about the same or more. Copper service runs twenty to thirty dollars a month, and Verizon's fiber voice is thirty dollars a month on top of internet. You can also go with AT&T, T-Mobile, Comcast or Charter.
+LEO: The curly cord phone's days are numbered.
+MAYA: Numbered, but not over. Even if approval goes through Sunday, existing service doesn't shut off right away.
+===
+LEO: Let's talk money. Tuesday was rough again, wasn't it?
+MAYA: Second straight down day, and a big one. The S and P five hundred fell one point three percent to six thousand eight hundred ninety three. The Dow dropped seven hundred eighty six points, one point six percent, to forty seven thousand seven hundred thirteen. The Nasdaq slid zero point nine percent.
+LEO: And the headline everyone saw?
+MAYA: The Dow and the Nasdaq are now both in the red for the year. The S and P is clinging to a gain of just zero point seven percent. Back in early October, it was up more than fourteen percent.
+LEO: That's like running most of a marathon and then walking backward for the last few miles.
+MAYA: <laugh> Pretty much. And it was broad. More than eighty percent of S and P stocks fell, and on the New York Stock Exchange, losers outnumbered winners by more than three to one. Banks were down, JPMorgan lost one point three percent, Citi almost two. Big tech too: Apple, Microsoft, Alphabet and Netflix each down about one and a half percent.
+LEO: Was anything up? Please tell me something was up.
+MAYA: Oracle jumped nearly ten percent after earnings beat estimates and it said it's bringing new computing capacity online faster than expected. And Cloudflare rose about ten percent after announcing an eight point six billion dollar computing deal with a US AI company it didn't name.
+LEO: And the losers besides Nvidia?
+MAYA: Retail and travel. Home Depot fell two point seven percent, Target two point six, Expedia almost five. And Wall Street's fear gauge, the VIX, finished above twenty five, which signals real nervousness.
+LEO: What about bonds? Because that's my mortgage question.
+MAYA: Yields actually eased a bit. The ten year Treasury slipped to about four point eight three percent, from four point eight six. That's the one mortgage rates tend to follow. So no relief to celebrate, but not getting worse yesterday.
+LEO: And crypto? I feel like I already know the answer.
+MAYA: You do. Bitcoin slid to roughly forty four thousand dollars, and crypto stocks like Coinbase and Circle hit fifty two week lows. Gold's around three thousand six hundred eighty dollars an ounce, down nearly fifteen percent this year. And oil keeps falling: Brent settled at about eighty three dollars, a four month low.
+LEO: Cheaper gas, at least. So what about this morning?
+MAYA: Futures were pointing higher earlier, the S and P up around three quarters of a percent and the Nasdaq more than one percent, led by the chip rebound on that China headline. Pfizer was down nearly five percent overnight after a weak twenty twenty seven outlook. And we get earnings today from homebuilder Lennar, which is a good read on housing.
+LEO: Bounce days after selloffs, though. I've learned not to get too excited.
+MAYA: Smart instinct. Today's retail sales report could move things either way, which brings us to the economy.
+===
+LEO: Let's do inflation. I saw a headline saying wholesale prices FELL. That sounds like good news.
+MAYA: It does, on the surface. The producer price index, which tracks what businesses get paid, dropped zero point one percent in November. But that's mostly because energy and gasoline prices plunged.
+LEO: Ah, here comes the "but."
+MAYA: Here it is. Strip out food and energy, and core wholesale prices rose zero point four percent in one month. Compared to a year ago, core is up four point nine percent.
+LEO: Four point nine. That's, uh, not the direction the Fed wants.
+MAYA: And to be fair, not every number this week was hot. Wait, actually, this one cuts both ways. A New York Fed survey of factories in that state jumped to fifteen point nine this month, from seven point eight. Positive means activity is growing, so manufacturers there are feeling better.
+LEO: Ooh, a little sunshine.
+MAYA: A little. But stronger demand can also keep price pressure going, and that's exactly what the Fed is watching.
+MAYA: Not at all. And remember, the Fed already raised rates at its last meeting, to a range of four to four and a quarter percent. New York Fed President John Williams said further tightening would probably be appropriate next year. Futures now put the odds of another hike in January at around eighty percent.
+LEO: For people with credit card debt or a variable rate loan, that's the wrong way.
+MAYA: Yep. And it's not just us. This is a big week for central banks around the world. The European Central Bank decides Thursday and markets expect a hike to two point seventy five percent. The Bank of England also decides Thursday, with roughly eighty percent odds of a hike to four point two five percent, even though UK inflation came in a bit cooler than expected at three point six percent. And Friday, the Bank of Japan is expected to hike to one point five percent.
+LEO: Three hikes in two days. Is everyone fighting the same thing?
+MAYA: Mostly, yes, sticky inflation. Japan has an extra problem though: the yen is very weak. The dollar hit about a hundred sixty two yen this week.
+LEO: Great news for anyone planning a ski trip to Hokkaido.
+MAYA: <laugh> The silver lining. Now, retail sales. The November report comes out this morning at six thirty our time, and forecasters expect it to be roughly flat. If shoppers turn out stronger than that, it supports the case for the Fed to keep hiking. Weaker, and the story becomes a slowing consumer.
+LEO: And the Trump and Xi dinner? Anything on trade beyond the chips?
+MAYA: Not much in hard terms. No extension was announced for the US China trade truce, which expires January tenth. Trump told reporters AI guardrails were the most important topic. The G20 itself wrapped up with what's being called the Doral Declaration, though Brazil didn't sign it.
+LEO: The January tenth deadline, then, is the date to circle.
+MAYA: That's the one. Tariffs could snap back if there's no deal, and that would hit prices on a lot of stuff we buy.
+===
+MAYA: Switching gears to shopping. Leo, how fast do you need your paper towels?
+LEO: Honestly? Yesterday.
+MAYA: Then Amazon has news for you. Its thirty minute delivery service, called Amazon Now, is expanding to more than three hundred cities and towns in eighteen states. New big markets include Los Angeles, Chicago, Miami, Washington, DC and Nashville. Denver already had it.
+LEO: Thirty minutes. How much does that cost?
+MAYA: Three ninety nine an order for Prime members, thirteen ninety nine for everyone else. Through the end of the year, most areas get free delivery on orders over twenty five dollars. It covers household basics, toys, beauty stuff, and even wine and spirits. Amazon says its fastest deliveries have taken about eight minutes.
+LEO: Eight minutes. My pizza takes longer than that.
+MAYA: And to staff the season, Amazon is hiring more than three hundred thousand seasonal workers, up from two hundred fifty thousand in recent years.
+LEO: But are people actually spending this holiday? Prices feel high.
+MAYA: Here's where it gets interesting. Market research firm Circana says people are spending more dollars but buying fewer things. Over the four weeks through the end of November, retail dollar sales rose one point seven percent, but the number of items sold dropped zero point eight percent.
+LEO: Paying more, getting less.
+MAYA: That's the pattern. And for general merchandise, the non-food stuff, spending during the Black Friday and Cyber Monday weeks was down one point three percent from last year. Online was huge though: e-commerce made up forty three percent of spending in Black Friday week, and fifty four percent in Cyber Monday week.
+LEO: More than half online that week. Wow.
+MAYA: And Circana says fifty six percent of shoppers won't finish until December, so retailers are betting on these final two weeks. Their phrase for this season is "consumer selectivity."
+LEO: Translation: people are picky because their wallets hurt.
+MAYA: Their survey backs that up. Seventy four percent of shoppers said they planned to change habits to save money, and the average planned holiday budget is down two percent, to seven hundred seventy nine dollars.
+LEO: Hmm. But I bet some groups are still splurging.
+MAYA: You'd win that bet. Parents, Gen Z and millennials were the most likely to say they'd spend more. Though among people spending more, about half said it's simply because prices are higher.
+LEO: <sigh> That tracks.
+MAYA: Pretty much. And one cautionary tale from overseas. In Australia, the supermarket giant Woolworths says online shopping won't come back until the new year after a series of cyberattacks. Reuters reports that one JPMorgan analyst estimates about eight hundred fifty million dollars in lost sales.
+LEO: Over Christmas. That's brutal.
+MAYA: It's a reminder that for retailers, cybersecurity isn't an IT problem anymore. It's a sales problem.
+===
+LEO: Okay, home turf. What's happening in Colorado?
+MAYA: A big one for anyone who pays an Xcel bill. The state Public Utilities Commission informally agreed this week on new rules for what they call large loads, which mostly means data centers.
+LEO: And the point is what, making sure my bill doesn't go up because of a giant server farm?
+MAYA: That's the stated goal. New large customers are supposed to pay the cost of serving them, so regular customers aren't stuck with it. The commission lowered the threshold from fifty megawatts to twenty five, so more projects are covered. Those customers have to sign fifteen year contracts with minimum bills, and if they leave early, they still owe the rest.
+LEO: Whoa, fifteen years. That's a real commitment.
+MAYA: It is. Regulators also said Xcel's proposed starting price was too low and raised it. And there's an optional clean energy tariff requiring at least ninety percent carbon-free power. A final written order is expected in the coming weeks.
+LEO: And this is happening while cities are pushing back on data centers, right?
+MAYA: They are. Westminster now bars data centers from using city water, and Adams County passed a temporary pause on new data centers. Meanwhile, Governor-elect Phil Weiser has called a data center bill one of his top priorities for the next legislative session.
+LEO: Speaking of Weiser, he picked his economic team?
+MAYA: He did. To run the state's economic development office, he picked Stanton Dodge, a former DISH Network executive who's now the chief legal officer at DraftKings. For the Department of Revenue, he nominated Mowa Haile, founder of the contractor Sky Blue Builders. Weiser said the department has been slow to respond to businesses.
+LEO: The Department of Revenue being slow? I'm shocked. Shocked, I tell you.
+MAYA: <laugh> He also created a new "experience economy" job, focused on music, sports, outdoor recreation, and events like the Sundance Film Festival, and named former ski industry and Olympic Committee executive Rana Dershowitz to it. He's talked about incentives for quantum computing and making permitting easier, and he keeps tying it all back to housing costs.
+LEO: Because companies can't hire people who can't afford to live here.
+MAYA: That's his argument. Now, a less fun story. Colorado state government has been hit by three cyber incidents in three weeks.
+LEO: Three?
+MAYA: Three. The MyColorado app was compromised back on November eighteenth. Then on December tenth, suspicious activity was found in the system the state uses to pay its vendors, and the state took its financial system offline as a precaution. And the Treasury Department says personal information was exposed in its SecureSavings retirement program earlier this month.
+LEO: If you're in SecureSavings, what should you do?
+MAYA: Watch for official notices from the state, keep an eye on your accounts, and be extra careful with any email or text claiming to be from the state. State officials haven't said how many people were affected.
+LEO: Got it. Anything lighter?
+MAYA: Two quick ones. Colorado's supply of type O blood is at its lowest December level in four years, so if you've been meaning to donate, now's a really good time.
+LEO: Good holiday gift that costs nothing.
+MAYA: And the Nuggets picked up a win in Portland last night.
+LEO: That's what I'm talking about. And Avalanche fans, any news on Nathan MacKinnon?
+MAYA: He was back at practice, and he could return by New Year's.
+LEO: Best news of the whole show, honestly.
+MAYA: <laugh> We'll let the economists argue with you on that one.
+===
+MAYA: That's our show. Quick recap: Nvidia has now lost half its value since October, while Beijing says Trump offered to export more chips to China.
+LEO: Wholesale prices dipped, but the core number is running hot, and the ECB, Bank of England and Bank of Japan are all expected to raise rates in the next couple of days.
+MAYA: And here in Colorado, state regulators want data centers to pay their own way on power, while Governor-elect Weiser builds out his economic team.
+LEO: Bundle up this morning, enjoy the sunshine this afternoon, and maybe go give some blood.
+MAYA: Thanks for listening, Denver. Have a great Wednesday.
+LEO: See you tomorrow!
