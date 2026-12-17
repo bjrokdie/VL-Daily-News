@@ -3,6 +3,7 @@
 # Music plays alone for 3 s, ducks under the voice, then fades out over 4 s. 64 kbps keeps a 20-min episode ~10 MB.
 # The finished mix is loudness-normalized (two-pass loudnorm) to -14 LUFS, true peak about -1.5 dBTP,
 # so episodes play at about the same volume as music in Apple Podcasts / CarPlay.
+# Music bed is kept ~16 LU under the voices while they talk; normalization raises voice and music by the same amount, so the balance never changes.
 set -e
 V="$1"; M="$2"; O="$3"
 TARGET_I="${TARGET_LUFS:--14}"; TARGET_TP=-1.5; TARGET_LRA=11
@@ -12,7 +13,7 @@ T=$(python3 -c "print($D+7)"); FO=$(python3 -c "print($D+3)")
 TMP=$(mktemp -d); trap 'rm -rf "$TMP"' EXIT
 ffmpeg -loglevel error -y -i "$V" -stream_loop -1 -i "$M" -filter_complex \
 "[0:a]aformat=channel_layouts=stereo,adelay=3000|3000,apad=pad_dur=4[v];\
-[1:a]atrim=0:$T,volume=0.18,afade=t=in:d=2,afade=t=out:st=$FO:d=4[m];\
+[1:a]atrim=0:$T,volume=0.13,afade=t=in:d=2,afade=t=out:st=$FO:d=4[m];\
 [v]asplit[v1][v2];[m][v2]sidechaincompress=threshold=0.03:ratio=4:attack=50:release=600[md];\
 [v1][md]amix=inputs=2:duration=longest:normalize=0,alimiter=limit=0.95[out]" -map "[out]" -t $T -c:a pcm_s16le "$TMP/mix.wav"
 # Pass 1: measure loudness.
