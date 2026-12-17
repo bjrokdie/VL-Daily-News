@@ -286,12 +286,15 @@ def build_feed(meta):
 <title>Altitude Daily</title>
 <link>{BASE}/</link>
 <language>en-us</language>
-<description>Weekday morning news from Denver: tech, markets, the economy, e-commerce and Colorado. Private, AI-generated.</description>
+<description>A lively 20-minute weekday morning news show from Denver. Two hosts break down the day in tech, markets, the economy, e-commerce and Colorado, with the Denver weather to start. Researched and written with AI from mainstream news sources, with AI-generated voices.</description>
 <itunes:author>Altitude Daily</itunes:author>
-<itunes:summary>Weekday morning news from Denver: tech, markets, the economy, e-commerce and Colorado. Private, AI-generated.</itunes:summary>
+<itunes:owner>
+<itunes:name>Altitude Daily</itunes:name>
+<itunes:email>violetliu.boylan@gmail.com</itunes:email>
+</itunes:owner>
+<itunes:summary>A lively 20-minute weekday morning news show from Denver. Two hosts break down the day in tech, markets, the economy, e-commerce and Colorado, with the Denver weather to start. Researched and written with AI from mainstream news sources, with AI-generated voices.</itunes:summary>
 <itunes:image href="{BASE}/cover-altitude.png"/>
 <itunes:explicit>false</itunes:explicit>
-<itunes:block>Yes</itunes:block>
 <itunes:category text="News"/>
 <lastBuildDate>{now}</lastBuildDate>
 {chr(10).join(items)}
