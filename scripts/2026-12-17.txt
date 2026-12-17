@@ -1,0 +1,116 @@
+MAYA: Hey, good morning, Denver! It's Thursday, December seventeenth, and this is VL Daily News. I'm Maya.
+LEO: And I'm Leo, and I have to say, I walked outside yesterday expecting misery and got... pleasantly chilly sunshine.
+MAYA: Today's even better. Mostly sunny, a high right around fifty, dry, basically zero chance of anything falling from the sky. Tonight drops to the mid twenties, so the scraper still lives in the car.
+LEO: Fifty degrees, one week before Christmas. I'm not complaining. I'm just noting it for the record.
+MAYA: Noted. And Friday looks like a near copy, low fifties and mostly sunny, with a milder night. If you were waiting for a nice afternoon to hang the lights you've been avoiding, this is it.
+LEO: <laugh> That's a personal attack. Okay, what's on the menu?
+MAYA: Apple just signed an eight and a half billion dollar deal to buy memory chips made in Virginia, and the head of one of the biggest cable companies in the country said, out loud, "We're not here to save video."
+LEO: Plus Wall Street finally had a good day, retail sales came in weirdly split, and Denver home sales just hit their lowest November in eighteen years. Let's go.
+===
+MAYA: Let's start in tech, and with a chip story that is not about AI for once. Apple and Micron announced an expanded partnership worth eight and a half billion dollars in commitments. Micron will make advanced memory, the low power kind that goes into phones, for Apple's own in-house 5G modems.
+LEO: Made where, though? That's always the catch with these announcements.
+MAYA: Manassas, Virginia. Micron is putting more than a billion dollars into expanding that plant, which brings its total Virginia investment to over three and a half billion. And according to Reuters, this would be the first US production of that advanced memory type. The catch, since you asked, is timing. Production doesn't start until twenty twenty eight.
+LEO: Twenty twenty eight. My current phone will be in a drawer by then. Probably two phones.
+MAYA: Probably. And the companies didn't say over how many years that eight and a half billion gets spent, or what the prices and volumes are. But the signal matters. Almost the whole memory industry has been pouring its effort into AI data centers, and one analyst at Emarketer told Reuters this deal reinforces that plain old consumer electronics still matter to Micron.
+LEO: And Apple gets to say "made in America" again. Didn't they just do that with the Mac mini?
+MAYA: They did. Apple started shipping US-assembled Mac minis out of Houston this week, and it's under real White House pressure to build more here. Apple has pledged six hundred billion dollars to US supply chains. Micron stock jumped almost eight percent on the news. Apple slipped about one percent.
+LEO: Funny how the one writing the check is the one that dips. <short pause> Alright, the cable story. Because "we're not here to save video" sounds like something you'd say in a breakup.
+MAYA: <laugh> It kind of is one. Chris Winfrey, the CEO of Charter, which runs Spectrum, was speaking at a UBS media conference, and he was blunt. Spectrum's priority is broadband subscribers, not the traditional pay TV bundle. His exact words, as reported by The Desk, were "We're not here to save video," and that Charter is already doing "more than our fair share."
+LEO: Wait, but Spectrum spent the last couple of years stuffing streaming apps into its TV packages. Disney Plus, Hulu, HBO Max, all of it.
+MAYA: Right, and that's the interesting part. Winfrey said nearly sixty percent of TV customers have activated at least one of those included apps, most of them four or five. But he also said Charter will only keep offering them as long as they actually help keep customers. If they don't, they could go.
+LEO: Huh. The bundle of the future might be... less bundle.
+MAYA: Could be. He also laid out a target of two billion dollars in operating cost cuts over eighteen months. Projects that don't tie directly to broadband growth or efficiency get stopped, fewer management layers, fewer suppliers. For anyone who works anywhere near the cable and video business, that's a pretty clear statement of where the money's going next.
+LEO: Internet is the product, TV is the side dish.
+MAYA: That's it in one line. Next, cars. EU member states voted on Tuesday to approve Tesla's driver assistance system across the bloc. It's the system Americans know as Full Self-Driving, Supervised, but in Europe it'll be called "Tesla Assisted Driving."
+LEO: Wait, they made them rename it?
+MAYA: Germany's transport ministry objected that the old name overstated what it can do. Tesla also accepted a cap on how far the car can go over the speed limit, and the Dutch regulator keeps stressing that this is not self-driving. The driver is legally responsible at all times. It still needs the European Commission to formally adopt the decision before it rolls out, and a European road safety group had urged countries to vote no.
+LEO: Quick one for the iPhone crowd too, right? I saw something about a privacy bug.
+MAYA: Yes. Researchers found that the iOS twenty seven point three update broke a privacy feature called iCloud Private Relay, the one that hides your IP address while you browse. Through a newer web technology, it can leak that address again. AppleInsider reports a fix is expected in the next point update.
+LEO: Got it, update when it shows up. Now, I'm contractually required to ask, what's happening in AI?
+MAYA: Two stories, and one of them is genuinely wild. OpenAI published a set of papers, written by an unnamed internal model, claiming a proof of Beal's conjecture. That's a famous number theory problem from nineteen ninety three, a big cousin of Fermat's Last Theorem, and it carries a one million dollar prize.
+LEO: No way. An AI solved a million dollar math problem?
+MAYA: Claimed to. And here's where you have to read the fine print. The computer-checkable version of the proof reportedly passes automated checks, but OpenAI's own notes say that version differs from the proof in the main paper. No independent mathematicians have finished reviewing it. And the prize rules require journal publication and two years of acceptance, so nobody's cashing a check before late twenty twenty eight.
+LEO: And didn't OpenAI pull some math papers a couple of months ago?
+MAYA: It did. Three manuscripts were withdrawn in October after a sign error broke a key argument. The skeptical crowd is saying wait for the experts, which is fair. The second AI story is darker. Anthropic, OpenAI and Meta jointly exposed a Moscow-based operation that used AI tools as a kind of back office to recruit job seekers in countries like Zimbabwe and Ecuador, promising noncombat work, when, according to Anthropic's report, the recruits were really meant for the Russian military.
+LEO: Oof. How far did it get?
+MAYA: About one hundred ninety people entered the pipeline in September. At least fifteen were recorded arriving in Russia. The companies banned the accounts and shared what they found with each other, which is the part worth noting. Rival AI labs coordinating on abuse is still fairly rare.
+===
+LEO: Over to Wall Street, which, after a rough few days, finally remembered how to go up.
+MAYA: It did. On Wednesday the S and P five hundred rose one point one seven percent to six thousand nine hundred seventy four. The Nasdaq gained one point four eight percent, to about twenty three thousand four hundred forty eight. The Dow added zero point four three percent, or about two hundred points, to just under forty seven thousand nine hundred twenty. Small caps, the Russell two thousand, rose about zero point eight percent.
+LEO: And let me guess who led it. Chips?
+MAYA: Chips. The Philadelphia semiconductor index jumped around five to six percent. AMD was up about nine percent, CoreWeave about fourteen, and Micron almost eight on that Apple deal. Part of it was hope for more US and China cooperation on chip exports, after Beijing's account of the Trump-Xi dinner said the president offered to export more chips to China.
+LEO: Let me be the wet blanket here. One good day after a brutal stretch. Is this a turnaround or just a bounce?
+MAYA: That's exactly the debate. Before Wednesday, the Dow and Nasdaq had each lost more than six percent so far in December, according to the Wall Street Journal, and the Dow briefly turned negative for the year on Tuesday. One Seeking Alpha analyst called this "more like a dead cat bounce" than a recovery. Others point to how hard chip stocks got hit and see room to recover. Nobody knows yet, and we're certainly not going to guess.
+LEO: Noted, no crystal ball. What else moved?
+MAYA: Homebuilder Lennar fell about eight percent after its results, and office furniture maker MillerKnoll dropped about eighteen. And this morning, futures are up again. Nasdaq one hundred futures were up about one point seven percent early, S and P futures up about one and a quarter, Dow futures up about half a percent. Nvidia was up about five percent before the bell.
+LEO: And the boring stuff that's not actually boring. Bonds.
+MAYA: The ten year Treasury yield rose about six basis points to roughly four point nine percent. The thirty year is around five point three percent. Those are high levels, and the ten year feeds straight into mortgage rates.
+LEO: Which is why my mortgage broker friend has stopped returning my texts.
+MAYA: Ha, sorry to hear it. Oil had a big day. Brent crude jumped about three point six percent to around eighty six dollars a barrel, its biggest one day gain since early November, on a bigger than expected drop in US crude inventories and reports of tanker attacks in the Gulf. It was up again this morning, around eighty seven and a half.
+LEO: Bad news for the gas tank. What about gold and bitcoin?
+MAYA: Gold slipped to a two week low, around thirty six hundred fifty dollars an ounce, pressured by the stronger dollar and higher yields. Bitcoin fell about two percent to around forty four thousand dollars. Ethereum is around thirteen hundred fifty.
+LEO: And today's main event?
+MAYA: Micron and Nike both report after the closing bell. With Micron, everyone wants to hear about memory pricing and demand for the high bandwidth memory that goes into AI chips. With Nike, it's China sales and the outlook. And Commerce Secretary Howard Lutnick sits for a sworn, transcribed interview with the Senate Banking Committee today about Nvidia chip exports, so chip stocks may react to whatever comes out of that.
+===
+MAYA: Let's talk about the economy, and start with the American shopper, because Wednesday's retail sales report was a bit of a two-faced number.
+LEO: Two-faced how?
+MAYA: The headline was flat. Zero change in November, which is what economists expected. But under the hood, the so-called control group, which strips out cars, gas, building materials and restaurants, rose zero point seven percent. Economists had expected zero point four.
+LEO: So people spent more on actual stuff, and the headline just got dragged down by gas?
+MAYA: You got it. The national average gas price fell about eleven percent in November, according to the Energy Information Administration, so gas station receipts dropped. Everything else held up better than expected. October's headline was revised up to a gain of zero point three percent, though October's core number was revised down.
+LEO: Strong spending sounds great. Where's the catch?
+MAYA: The catch is how people are paying. PNC economist Brian LeBlanc said, quote, "We are seeing evidence that households are relying more on credit cards to support their spending." He said it's not about to fall off a cliff, but he called it a gradual deterioration over the past year.
+LEO: Swiping now, worrying in January. A classic holiday tradition.
+MAYA: <sigh> A very American one. And stronger spending matters for the Federal Reserve. The Fed raised its target range to four to four and a quarter percent on December ninth, and markets expect another hike in January. Wholesale inflation earlier this week was hotter than hoped at the core level, so a sturdy consumer doesn't exactly argue for the Fed to back off.
+LEO: Wait, a strong economy is bad news? I'll never get used to that.
+MAYA: It's bad news for anyone hoping for cheaper borrowing. Now, this is also a huge morning for central banks overseas. The European Central Bank and the Bank of England both decide this morning, and by the time you're listening, the decisions may already be out.
+LEO: What's expected?
+MAYA: For the ECB, a quarter point hike to two point seven five percent on its deposit rate. All seventy three economists in a Reuters poll expected it. For the Bank of England, a quarter point hike to four and a quarter percent is the most likely outcome, with markets pricing roughly a seventy five percent chance. But the vote could be split, and some forecasters expect them to hold.
+LEO: Even though UK inflation came in a bit cooler, right?
+MAYA: Right, three point six percent, a tenth below forecasts, which is why the Bank of England is the trickier call. Then the Bank of Japan decides Friday, and it's expected to raise its rate to one and a half percent, which would be Japan's highest since nineteen ninety five.
+LEO: Basically the whole world is hiking at the same time.
+MAYA: Much of the rich world, yes, and that's a big reason long term bond yields are elevated everywhere. Here at home, we get November housing starts and building permits this morning.
+LEO: And on trade?
+MAYA: Still watching the US and China. There was no extension of the trade truce after the Trump-Xi dinner, and the January tenth deadline still stands. The chip export question, which Lutnick gets grilled on today, is part of that same puzzle.
+===
+LEO: Shopping time. And I believe today is a deadline I've been ignoring.
+MAYA: It is. If you're mailing gifts the cheap way, today is it. USPS recommends Ground Advantage go out by today, December seventeenth. Priority Mail is tomorrow, the eighteenth, and Priority Mail Express is Saturday the nineteenth.
+LEO: And if I'm the kind of person who waits until the very last second? Asking for me.
+MAYA: <laugh> Then you pay for it. UPS Next Day Air on December twenty third gets it there on Christmas Eve. FedEx Ground's five-day option is also today, its three-day option and Home Delivery are the twenty first, Priority Overnight the twenty third, and FedEx SameDay all the way to the twenty fourth.
+LEO: Expensive procrastination. A lifestyle.
+MAYA: Next, a buy now, pay later story. Klarna agreed to pay sixteen million dollars to settle with the Federal Trade Commission. The FTC said Klarna misled customers into thinking every purchase through its app came with buyer protection and quick refunds, when that wasn't always true.
+LEO: What happened to people, in practice?
+MAYA: According to the AP, thousands of customers couldn't get timely refunds after returning items or disputing a charge with a merchant, and many lost hundreds or even thousands of dollars. The FTC said things like concert tickets, flights and hotels were excluded. Klarna said it has resolved the matter and improved how it explains its buyer protection. The settlement bars misleading claims going forward.
+LEO: Worth a mental note if you're splitting a big holiday purchase into four payments.
+MAYA: Definitely. Read what's actually protected. And one quick data point from Shopify. It says traffic to its merchants from AI shopping assistants was up two point six times from a year ago, and orders from those channels up more than three times, with those shoppers converting about sixty four percent better. Still a small slice of total shopping, but growing fast.
+LEO: And the big-box side?
+MAYA: Costco's most recent quarter showed net sales up almost thirteen percent, to about seventy four billion dollars, and its digital sales up almost twenty percent. That's a warehouse club, the most physical store there is, and online is still its fastest grower.
+LEO: Even the giant hot dog store is an e-commerce company now.
+===
+MAYA: Let's come home to Colorado, and start with housing, because the November numbers are striking.
+LEO: Striking good or striking bad?
+MAYA: Depends if you're buying or selling. The Denver Metro Association of Realtors says home sales across the metro fell twenty eight percent from a year earlier in November, to about two thousand sixty three. As Axios Denver points out, that is below even November of twenty oh eight, during the financial crisis. It's the lowest November in eighteen years.
+LEO: Wait, really? Lower than twenty oh eight?
+MAYA: Lower than twenty oh eight. The median sale price was five hundred sixty thousand dollars, the lowest in nearly three years. Condo and townhome prices fell almost seven percent, to a median of three hundred fifty thousand. And there were more than eleven thousand homes on the market at the end of the month, the most for any November since twenty twelve.
+LEO: For buyers, then, more choice, softer prices. But with the ten year near five percent, mortgage rates are still a wall.
+MAYA: That's the bind. Statewide, the Colorado Sun reports existing home sales fell twenty one percent from a year earlier, to the lowest November in more than a decade. And rents are easing too. Realtor dot com puts Denver's median asking rent at about seventeen hundred thirty three dollars and falling, while it ticked up nationally. Bloomberg, citing CoStar, says about seventy percent of Denver apartment complexes are offering some kind of discount.
+LEO: Seventy percent? That's a renter's market.
+MAYA: For now, at least. And there's a population piece behind it. BusinessDen, using State Demography Office estimates, reports that more people left Denver than moved in last year, a net loss of about fifty two hundred residents. That's the first net migration loss since nineteen ninety, and much deeper than the roughly nine hundred demographers had projected.
+LEO: Why? Is everyone moving to Boise?
+MAYA: <laugh> The main driver is actually fewer people arriving from other countries. For several years, arrivals from abroad were offsetting slower moves from other states. With international arrivals falling amid stricter federal immigration enforcement, that cushion went away.
+LEO: Fewer people, softer rents, fewer home sales. It all kind of fits together.
+MAYA: It does, and it lines up with the CU Leeds forecast we talked about earlier this week, projecting another year of job losses. Next, a development story. Broomfield City Council rejected a proposed downtown project, with BusinessDen reporting that some on council called the developers' conduct "disparaging." Meanwhile in Thornton, Kentro landed Home Depot as the anchor for a new shopping center.
+LEO: What about safety stuff? I keep seeing motorcycles splitting lanes on I twenty five.
+MAYA: That's the lane-filtering law, and the Colorado Sun reports sideswipe crashes involving motorcycles are up eighty six percent since the law took effect in August. It's early data, so supporters of the law will want more time, but it's a big jump.
+LEO: Yikes. Anything for parents of teens?
+MAYA: Yes. Starting in twenty twenty seven, Colorado will require driver education before teens can get a learner's permit, Denver7 reports. And one more on safety. CPR News reports only about a third of Colorado local governments are complying so far with the state's new wildfire building codes.
+LEO: Only a third. Given the last few fire seasons, that's not great.
+MAYA: Not great. And a reminder that Vitalant is still short on type O blood, at its lowest early December level in four years, with three donation centers around Denver.
+LEO: Free cookies, good cause. I'm in.
+===
+LEO: And that's the show. Quick recap?
+MAYA: Apple's eight and a half billion dollar deal for Micron memory made in Virginia, starting in twenty twenty eight.
+LEO: Charter's CEO saying Spectrum is "not here to save video," with broadband now the main event, and two billion in cost cuts.
+MAYA: And Denver metro home sales hitting their lowest November in eighteen years, as prices and rents soften and more people leave than arrive.
+LEO: Plus, if you're mailing presents the cheap way, today's the day. Go. Right now. After the outro.
+MAYA: <laugh> Enjoy that fifty degree sunshine today, Denver. I'm Maya.
+LEO: I'm Leo. Thanks for hanging out with us, and we'll see you tomorrow morning.
