@@ -1,4 +1,4 @@
-"""Build one VL Daily News episode from a two-host dialogue script.
+"""Build one Altitude Daily episode from a two-host dialogue script.
 
 Usage: python tools/build_episode.py scripts/YYYY-MM-DD.txt
    or: python tools/build_episode.py scripts/test-NAME.txt   (test: output goes to tests/, feed untouched)
@@ -283,13 +283,13 @@ def build_feed(meta):
     feed = f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
-<title>VL Daily News</title>
+<title>Altitude Daily</title>
 <link>{BASE}/</link>
 <language>en-us</language>
-<description>Private daily news briefing — AI-generated.</description>
-<itunes:author>VL</itunes:author>
-<itunes:summary>Private daily news briefing — AI-generated.</itunes:summary>
-<itunes:image href="{BASE}/cover-c.png"/>
+<description>Weekday morning news from Denver: tech, markets, the economy, e-commerce and Colorado. Private, AI-generated.</description>
+<itunes:author>Altitude Daily</itunes:author>
+<itunes:summary>Weekday morning news from Denver: tech, markets, the economy, e-commerce and Colorado. Private, AI-generated.</itunes:summary>
+<itunes:image href="{BASE}/cover-altitude.png"/>
 <itunes:explicit>false</itunes:explicit>
 <itunes:block>Yes</itunes:block>
 <itunes:category text="News"/>
