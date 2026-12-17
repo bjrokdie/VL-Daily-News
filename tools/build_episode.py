@@ -248,12 +248,14 @@ def main(script):
     os.makedirs(os.path.join(ROOT, "logs"), exist_ok=True)
     open(os.path.join(ROOT, "logs", f"{name}.log"), "w").write("\n".join(LOG) + "\n")
 
+KEEP_DAYS = 30  # episodes older than this many days are removed from episodes/ and the feed
+
 def prune(meta):
     files = sorted(f for f in os.listdir(os.path.join(ROOT, "episodes")) if f.endswith(".mp3"))
     if not files: return
     newest = dt.date.fromisoformat(files[-1][:10])
     for f in files:
-        if (newest - dt.date.fromisoformat(f[:10])).days >= 7:
+        if (newest - dt.date.fromisoformat(f[:10])).days >= KEEP_DAYS:
             os.remove(os.path.join(ROOT, "episodes", f)); meta.pop(f, None); log("pruned", f)
     for f in list(meta):
         if not os.path.exists(os.path.join(ROOT, "episodes", f)): meta.pop(f)
