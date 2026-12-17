@@ -286,14 +286,14 @@ def build_feed(meta):
 <title>Mile High News Daily</title>
 <link>{BASE}/</link>
 <language>en-us</language>
-<description>A lively 20-minute weekday morning news show from Denver. Two hosts break down the day in tech, markets, the economy, e-commerce and Colorado, with the Denver weather to start. Researched and written with AI from mainstream news sources, with AI-generated voices.</description>
+<description>Your morning commute companion: a lively 20-minute weekday news show from Denver. Two hosts break down the day in tech, markets, the economy, e-commerce and Colorado, with the Denver weather to start. Researched and written with AI from mainstream news sources, with AI-generated voices.</description>
 <itunes:author>Mile High News Daily</itunes:author>
 <itunes:owner>
 <itunes:name>Mile High News Daily</itunes:name>
 <itunes:email>violetliu.boylan@gmail.com</itunes:email>
 </itunes:owner>
-<itunes:summary>A lively 20-minute weekday morning news show from Denver. Two hosts break down the day in tech, markets, the economy, e-commerce and Colorado, with the Denver weather to start. Researched and written with AI from mainstream news sources, with AI-generated voices.</itunes:summary>
-<itunes:image href="{BASE}/cover-milehigh.png"/>
+<itunes:summary>Your morning commute companion: a lively 20-minute weekday news show from Denver. Two hosts break down the day in tech, markets, the economy, e-commerce and Colorado, with the Denver weather to start. Researched and written with AI from mainstream news sources, with AI-generated voices.</itunes:summary>
+<itunes:image href="{BASE}/cover-commute.png"/>
 <itunes:explicit>false</itunes:explicit>
 <itunes:category text="News"/>
 <lastBuildDate>{now}</lastBuildDate>
