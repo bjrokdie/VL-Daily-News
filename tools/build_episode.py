@@ -1,4 +1,4 @@
-"""Build one Altitude Daily episode from a two-host dialogue script.
+"""Build one Mile High News Daily episode from a two-host dialogue script.
 
 Usage: python tools/build_episode.py scripts/YYYY-MM-DD.txt
    or: python tools/build_episode.py scripts/test-NAME.txt   (test: output goes to tests/, feed untouched)
@@ -283,17 +283,17 @@ def build_feed(meta):
     feed = f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
-<title>Altitude Daily</title>
+<title>Mile High News Daily</title>
 <link>{BASE}/</link>
 <language>en-us</language>
 <description>A lively 20-minute weekday morning news show from Denver. Two hosts break down the day in tech, markets, the economy, e-commerce and Colorado, with the Denver weather to start. Researched and written with AI from mainstream news sources, with AI-generated voices.</description>
-<itunes:author>Altitude Daily</itunes:author>
+<itunes:author>Mile High News Daily</itunes:author>
 <itunes:owner>
-<itunes:name>Altitude Daily</itunes:name>
+<itunes:name>Mile High News Daily</itunes:name>
 <itunes:email>violetliu.boylan@gmail.com</itunes:email>
 </itunes:owner>
 <itunes:summary>A lively 20-minute weekday morning news show from Denver. Two hosts break down the day in tech, markets, the economy, e-commerce and Colorado, with the Denver weather to start. Researched and written with AI from mainstream news sources, with AI-generated voices.</itunes:summary>
-<itunes:image href="{BASE}/cover-altitude.png"/>
+<itunes:image href="{BASE}/cover-milehigh.png"/>
 <itunes:explicit>false</itunes:explicit>
 <itunes:category text="News"/>
 <lastBuildDate>{now}</lastBuildDate>
