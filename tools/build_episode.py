@@ -4,8 +4,14 @@ Usage: python tools/build_episode.py scripts/YYYY-MM-DD.txt
    or: python tools/build_episode.py scripts/test-NAME.txt   (test: output goes to tests/, feed untouched)
 
 Script format: blocks separated by a line containing only ===.
-Each line inside a block is "MAYA: text" or "LEO: text". Inline cues such as <laugh>
+Each line inside a block is "SPEAKER: text" (daily show: MAYA and LEO). Inline cues such as <laugh>
 or <short pause> are allowed. A companion scripts/YYYY-MM-DD.json holds {"desc": "..."}.
+
+Saturday deep dive: the companion JSON adds
+  {"kind": "weekend", "title": "Topic headline", "host": "MAYA",
+   "speakers": {"MAYA": {"name": "Maya", "voice": "Sulafat", "kokoro": "af_heart"},
+                "NORA": {"name": "Nora", "voice": "Gacrux", "kokoro": "bf_emma"}}}
+Exactly two speakers per episode (Gemini multi-speaker limit): one host plus one guest.
 
 Voices: Gemini TTS (two speakers per request, free tier) with automatic fallback
 to the offline Kokoro engine if Gemini is unavailable.
@@ -18,10 +24,27 @@ SR = 24000
 BASE = "https://bjrokdie.github.io/VL-Daily-News"
 KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 SPEAKERS = {"MAYA": ("Maya", "Sulafat"), "LEO": ("Leo", "Achird")}  # Sulafat = warm, Achird = friendly
+KOKORO = {"MAYA": [("af_heart", 0.8), ("af_nicole", 0.2)], "LEO": [("am_michael", 0.7), ("am_puck", 0.3)]}
 DIRECTION = ("Read this as a lively, upbeat morning show between two friends, Maya and Leo. "
              "Warm, energetic and fun, with real chemistry and genuine reactions; natural and spontaneous, "
              "like they're actually talking, not reading a script.")
 STYLE = "lively, warm and upbeat morning-show energy; natural and spontaneous, not scripted"
+WEEKEND = False
+
+def configure(side):
+    """Apply per-episode settings from the companion JSON (Saturday deep dive: host + guest voices)."""
+    global SPEAKERS, KOKORO, DIRECTION, STYLE, WEEKEND
+    if side.get("kind") != "weekend": return
+    WEEKEND = True
+    sp = side.get("speakers") or {}
+    if len(sp) != 2: raise SystemExit("weekend episode needs exactly two speakers in the JSON")
+    SPEAKERS = {k.upper(): (v["name"], v["voice"]) for k, v in sp.items()}
+    KOKORO = {k.upper(): [(v.get("kokoro", "af_heart"), 1.0)] for k, v in sp.items()}
+    names = " and ".join(v[0] for v in SPEAKERS.values())
+    DIRECTION = (f"Read this as a relaxed, thoughtful weekend conversation between {names}: a podcast host and "
+                 "a guest having a smart, curious, forward-looking discussion. Unhurried and warm, with natural pauses, "
+                 "real back-and-forth, moments of genuine humor and laughter; spontaneous, not read from a script.")
+    STYLE = "relaxed, thoughtful, curious weekend conversation; warm, unhurried, natural, with real humor"
 LOG = []
 
 def log(*a):
@@ -33,8 +56,8 @@ def parse(path):
     for raw in open(path, encoding="utf-8").read().split("\n===\n"):
         turns = []
         for line in raw.strip().splitlines():
-            m = re.match(r"\s*(MAYA|LEO)\s*:\s*(.+)", line, re.I)
-            if m: turns.append((m.group(1).upper(), m.group(2).strip()))
+            m = re.match(r"\s*([A-Za-z]+)\s*:\s*(.+)", line)
+            if m and m.group(1).upper() in SPEAKERS: turns.append((m.group(1).upper(), m.group(2).strip()))
             elif line.strip() and turns:  # continuation line
                 turns[-1] = (turns[-1][0], turns[-1][1] + " " + line.strip())
         if turns: blocks.append(turns)
@@ -142,8 +165,7 @@ def kokoro():
     for f in ("kokoro-v1.0.onnx", "voices-v1.0.bin"):
         if not os.path.exists(f"{d}/{f}"): urllib.request.urlretrieve(rel + f, f"{d}/{f}")
     k = Kokoro(f"{d}/kokoro-v1.0.onnx", f"{d}/voices-v1.0.bin"); g = k.get_voice_style
-    voices = {"MAYA": (0.8 * g("af_heart") + 0.2 * g("af_nicole")).astype(np.float32),
-              "LEO": (0.7 * g("am_michael") + 0.3 * g("am_puck")).astype(np.float32)}
+    voices = {s: sum(w * g(v) for v, w in mix).astype(np.float32) for s, mix in KOKORO.items()}
     _k = (k, voices); return _k
 
 ACR = re.compile(r"\b([A-Z]{2,5})(s|'s)?\b")
@@ -203,10 +225,13 @@ def sh(cmd): subprocess.run(cmd, shell=True, check=True)
 def main(script):
     name = os.path.splitext(os.path.basename(script))[0]
     test = name.startswith("test-")
+    side_p = os.path.splitext(script)[0] + ".json"
+    side = json.load(open(side_p)) if os.path.exists(side_p) else {}
+    configure(side)
     blocks = parse(script)
     log(f"{name}: {len(blocks)} blocks, {sum(len(b) for b in blocks)} turns")
     tmp = "/tmp/ep"; os.makedirs(tmp, exist_ok=True)
-    sh(f"python {ROOT}/tools/make_chime.py {tmp}/chime.wav && python {ROOT}/tools/make_bgm.py {tmp}/bgm.wav")
+    sh(f"python {ROOT}/tools/make_chime.py {tmp}/chime.wav && python {ROOT}/tools/make_bgm.py {tmp}/bgm.wav{' weekend' if WEEKEND else ''}")
     chime, _ = sf.read(f"{tmp}/chime.wav", dtype="float32")
     # merge a short opening into the next block and a short closing into the previous one (saves requests)
     if len(blocks) > 2 and words(blocks[0]) < SMALL: blocks = [blocks[0] + blocks[1]] + blocks[2:]
@@ -239,10 +264,12 @@ def main(script):
     if not test:
         meta_p = os.path.join(ROOT, "episodes", "meta.json")
         meta = json.load(open(meta_p)) if os.path.exists(meta_p) else {}
-        side = os.path.splitext(script)[0] + ".json"
-        desc = json.load(open(side)).get("desc", "") if os.path.exists(side) else ""
+        desc = side.get("desc", "")
         for f in [f for f in meta if f.startswith(name)]: meta.pop(f)
         meta[os.path.basename(mp3)] = {"desc": desc, "engine": sorted(engine_used)}
+        if WEEKEND:
+            meta[os.path.basename(mp3)].update(kind="weekend", title=side.get("title", ""), host=side.get("host", ""),
+                                               guest=[v[0] for k, v in SPEAKERS.items() if k not in ("MAYA", "LEO")])
         prune(meta); json.dump(meta, open(meta_p, "w"), indent=1)
         build_feed(meta)
     os.makedirs(os.path.join(ROOT, "logs"), exist_ok=True)
@@ -269,8 +296,12 @@ def build_feed(meta):
         dur = int(float(subprocess.check_output(f"ffprobe -v error -show_entries format=duration -of csv=p=0 {p}", shell=True)))
         pub = email.utils.format_datetime(dt.datetime(d.year, d.month, d.day, 6, 0, tzinfo=dt.timezone(dt.timedelta(hours=-7))))
         desc = esc(meta[f].get("desc", ""))
+        if meta[f].get("kind") == "weekend":
+            title = f"Saturday Deep Dive — {d.strftime('%B')} {d.day}" + (f": {meta[f]['title']}" if meta[f].get("title") else "")
+        else:
+            title = f"Daily Briefing — {d.strftime('%A, %B')} {d.day}"
         items.append(f"""<item>
-<title>Daily Briefing — {d.strftime('%A, %B')} {d.day}</title>
+<title>{esc(title)}</title>
 <description>{desc}</description>
 <itunes:summary>{desc}</itunes:summary>
 <enclosure url="{BASE}/episodes/{f}" length="{os.path.getsize(p)}" type="audio/mpeg"/>
@@ -286,13 +317,13 @@ def build_feed(meta):
 <title>Mile High News Daily</title>
 <link>{BASE}/</link>
 <language>en-us</language>
-<description>Your drive-to-work news buddy: a lively 20-minute weekday news show from Denver. Two hosts break down the day in tech, markets, the economy, e-commerce and Colorado, with the Denver weather to start. Researched and written with AI from mainstream news sources, with AI-generated voices.</description>
+<description>Your drive-to-work news buddy: a lively 20-minute weekday news show from Denver. Two hosts break down the day in tech, markets, the economy, e-commerce and Colorado, with the Denver weather to start. On Saturdays, a deep-dive conversation on one big topic with a guest. Researched and written with AI from mainstream news sources, with AI-generated voices and AI guest characters.</description>
 <itunes:author>Mile High News Daily</itunes:author>
 <itunes:owner>
 <itunes:name>Mile High News Daily</itunes:name>
 <itunes:email>violetliu.boylan@gmail.com</itunes:email>
 </itunes:owner>
-<itunes:summary>Your drive-to-work news buddy: a lively 20-minute weekday news show from Denver. Two hosts break down the day in tech, markets, the economy, e-commerce and Colorado, with the Denver weather to start. Researched and written with AI from mainstream news sources, with AI-generated voices.</itunes:summary>
+<itunes:summary>Your drive-to-work news buddy: a lively 20-minute weekday news show from Denver. Two hosts break down the day in tech, markets, the economy, e-commerce and Colorado, with the Denver weather to start. On Saturdays, a deep-dive conversation on one big topic with a guest. Researched and written with AI from mainstream news sources, with AI-generated voices and AI guest characters.</itunes:summary>
 <itunes:image href="{BASE}/cover-buddy.png"/>
 <itunes:explicit>false</itunes:explicit>
 <itunes:category text="News"/>

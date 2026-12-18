@@ -23,6 +23,40 @@ def ohat():
 def piano(f,n):
     t=np.arange(n)/SR
     return (np.sin(2*np.pi*f*t)+0.5*np.sin(2*np.pi*2*f*t)*np.exp(-t*3)+0.25*np.sin(2*np.pi*3*f*t)*np.exp(-t*5))*np.exp(-t*3.5)
+if len(sys.argv)>2 and sys.argv[2]=="weekend":
+    # Saturday deep dive: slow, warm lo-fi bed (~78 bpm), soft kick, brushed hats, jazzy 7th chords on a mellow keys sound
+    bpm=78; b=60/bpm; BAR=4*b; bars=16; N=int(bars*BAR*SR)
+    bus={k:np.zeros(N) for k in('drums','bass','pad','lead')}
+    def add(k,sig,t):
+        s=int(t*SR); e=min(N,s+len(sig))
+        if s<N: bus[k][s:e]+=sig[:e-s]
+    def keys(f,n):
+        t=np.arange(n)/SR
+        return (np.sin(2*np.pi*f*t+0.6*np.sin(2*np.pi*f*t)*np.exp(-t*2))*np.exp(-t*1.1))*(1+0.08*np.sin(2*np.pi*4.5*t))
+    def brush():
+        n=int(0.18*SR); t=np.arange(n)/SR; return 0.07*hp(rng.standard_normal(n),5000)*np.exp(-t*18)
+    def rim():
+        n=int(0.12*SR); t=np.arange(n)/SR; return 0.12*hp(rng.standard_normal(n),1800)*np.exp(-t*45)
+    prog=[(50,[62,66,69,73]),(47,[62,66,69,71]),(52,[62,67,71,74]),(45,[61,64,67,69])]  # Dmaj7 Bm7 Em7 A7
+    for bar in range(bars):
+        root,ch=prog[bar%4]; t0=bar*BAR
+        add('drums',kick(0.5),t0); add('drums',kick(0.35),t0+2.5*b)
+        add('drums',rim(),t0+b); add('drums',rim(),t0+3*b)
+        for e in range(8): add('drums',brush()*(1.0 if e%2 else 0.6),t0+e*b/2+(0.04 if e%2 else 0))
+        for e,l in((0,1.4),(2.5,1.2)):
+            n=int(l*SR); add('bass',0.45*(sine(midi(root-12),n)+0.2*sine(midi(root),n))*adsr(n,0.02,0.2,0.7,0.3),t0+e*b)
+        n=int(BAR*SR*1.1)
+        for j,x in enumerate(ch): add('lead',0.22*keys(midi(x),n)*adsr(n,0.01,0.5,0.6,0.6),t0+j*0.03)
+        if bar%2: n=int(1.2*SR); add('lead',0.12*keys(midi(ch[-1]+12),n),t0+2.5*b)
+        n=int(BAR*SR); pad=sum(lp(saw(midi(x),n,(-0.004,0.004)),900) for x in ch[:3])/3
+        add('pad',0.12*pad*adsr(n,0.8,0.4,0.8,0.8),t0)
+    m=0.7*bus['drums']+0.9*bus['bass']+0.8*bus['pad']+0.9*bus['lead']
+    m=lp(m,5000)  # soft, slightly dusty top end
+    wide=0.6*bus['pad']+0.4*bus['lead']; d=int(0.015*SR)
+    st=np.stack([m,m-wide+np.concatenate([np.zeros(d),wide[:-d]])],1)
+    st=np.tanh(st/(np.max(np.abs(st))*0.8))*0.8
+    f=int(0.05*SR); st[:f]*=np.linspace(0,1,f)[:,None]; st[-f:]*=np.linspace(1,0,f)[:,None]
+    sf.write(sys.argv[1],st,SR); sys.exit()
 bpm=124; b=60/bpm; BAR=4*b; bars=32; N=int(bars*BAR*SR)
 bus={k:np.zeros(N) for k in('drums','bass','pad','lead')}
 def add(k,sig,t):
