@@ -1,0 +1,144 @@
+MAYA: Hey, good morning, Denver! It's Friday, December eighteenth, and this is Mile High News Daily. I'm Maya.
+LEO: And I'm Leo, and I have to say, Friday energy is real today. Maya, tell me the weekend looks good.
+MAYA: The weekend looks GREAT. Today is sunny with a high in the upper forties, after a chilly start in the low twenties. Tonight clouds roll in and it stays mild, lows only in the low to mid thirties, with a southwest breeze gusting to about twenty.
+LEO: And then?
+MAYA: Then Saturday and Sunday both climb to near sixty. Saturday's mostly cloudy with gusts up to twenty five, Sunday's partly cloudy. Basically patio weather a week before Christmas.
+LEO: I'm calling that a win. But I hear a "but" coming.
+MAYA: There's a "but." Monday night a cold front arrives with a forty percent chance of snow, and Tuesday looks snowy and MUCH colder, highs only around thirty. So if you're driving for the holidays early next week, plan around Tuesday.
+LEO: Noted. Sixty on Sunday, snow on Tuesday. Peak Colorado. <laugh>
+MAYA: Here's what's coming up. Wall Street had one of its best days of the year, led by a huge chip rally, and then Micron and Nike both stumbled after the bell.
+LEO: A big cable company just filed for bankruptcy, and Netflix grabbed two whole men's World Cups.
+MAYA: Plus three central banks in two days, and Colorado lines up incentives for hundreds of high-paying jobs.
+===
+MAYA: Let's kick off with tech, and I want to start with a cable story, because it's a big one. Optimum, the cable company that used to be called Altice USA, filed for Chapter Eleven bankruptcy on Thursday.
+LEO: Wait, a cable company I've actually heard of? Going bankrupt?
+MAYA: Yes, though it's a planned, prepackaged kind of bankruptcy. The company's funded debt drops from about twenty five point three billion dollars to seven point four billion. That's cutting roughly seventy one percent of the debt.
+LEO: Oof. And who eats that loss?
+MAYA: The lenders. In exchange, holders of that debt get about ninety five and a half percent of the reorganized company. Existing shareholders keep about four and a half percent. More than seventy percent of the affected debt holders signed on, and shareholders controlling over sixty five percent approved it too.
+LEO: If I'm an Optimum customer, is my internet going to cut out during the playoffs?
+MAYA: The company says no. Cable, broadband and mobile service keep running, and it promises no changes to plans, pricing, billing or customer support. Its New York City operations, its mobile business and its business fiber unit, Lightpath, are not part of the case at all. A confirmation hearing is expected by late January, and the company hopes to come out around the middle of next year.
+LEO: Here's my skeptic question though. Is this an Optimum problem or a cable industry problem?
+MAYA: Honestly, a bit of both. Optimum had an unusually heavy debt load. But it's landing in a week when Charter's CEO said they're "not here to save video." Pay TV keeps shrinking, and broadband is facing tougher competition from fiber and fixed wireless.
+LEO: Speaking of TV moving away from cable, let's talk Netflix.
+MAYA: Right, FIFA confirmed Thursday that Netflix won the US English and Spanish language rights to the twenty thirty and twenty thirty four men's World Cups. Media reports put the deal at up to four billion dollars, though that number hasn't been officially confirmed.
+LEO: Four billion. For soccer. On Netflix.
+MAYA: All one hundred four matches of each tournament, on every subscription tier, in both languages. That builds on the women's World Cup deal Netflix already had for twenty twenty seven and twenty thirty one.
+LEO: But here's the catch, right? The World Cup has always been on regular TV. Now you need a subscription.
+MAYA: That's exactly the debate. Fox, which carried the men's tournament in English for the last three World Cups, put out a pretty pointed statement saying that hiding the game behind an exclusive paywall "significantly reduces accessibility." A House Democrat also urged Netflix to commit to some free access.
+LEO: And Netflix's answer?
+MAYA: Netflix says it'll offer free access for in-person watch parties through community groups and businesses. So, think pubs and rec centers.
+LEO: I mean, I'm going to be at a pub anyway. <laugh>
+MAYA: One more quick non-AI story that'll touch a lot of people. Google confirmed it now requires you to sign in to a Google account to see search results past page three on desktop. That's roughly the first thirty results.
+LEO: Hold on. I have to LOG IN to see page four?
+MAYA: On desktop, yes. Google says it's to fight spam and abuse, including automated scraping. Tests on Android phones didn't show the prompt yet, and one Google executive suggested some early prompts might have been a bug or a test.
+LEO: To be fair, who even goes to page four? That's where links go to retire.
+MAYA: Researchers and the search marketing world, actually, and their tracking tools are already breaking.
+LEO: Alright, now the AI part, because Wall Street certainly cared about it yesterday.
+MAYA: Bloomberg reported Anthropic is in early talks to raise about seventeen billion dollars in financing to buy Nvidia chips, with Goldman Sachs, Apollo and Blackstone discussing how to structure it. Terms could still change, and the companies declined to comment.
+LEO: Basically a giant loan to buy giant chips.
+MAYA: Pretty much. And it would kick off a five hundred billion dollar Nvidia partnership with six asset managers, where Nvidia backs up to a quarter of the deals. Nvidia stock closed up almost twelve percent on Thursday.
+LEO: Here's where I get nervous. Nvidia helps finance the people who buy Nvidia chips? Isn't that a little circular?
+MAYA: That's the exact question investors are asking, and it's why "circular financing" has become a buzzword. Supporters say it unlocks demand that's real. Skeptics say it can make demand look stronger than it is.
+LEO: And the Washington side?
+MAYA: Commerce Secretary Howard Lutnick testified before the Senate Banking Committee about Nvidia chips ending up in China. He said Commerce will require chip location verification in a rule due within weeks. And senators plan to ask Nvidia's board chair and other executives to testify too.
+LEO: The chips get a GPS. Kind of. That's the tech rundown.
+===
+LEO: Let's get to the markets, because yesterday was, and I'm using a technical term here, bonkers.
+MAYA: It really was. The S and P five hundred jumped three point one nine percent to close at seven thousand one hundred ninety six. The Dow rose more than one thousand fifty points, about two point two percent, to just under forty nine thousand. And the Nasdaq soared four point one four percent.
+LEO: Four percent in a DAY? Last time we talked, the Nasdaq was negative for the year.
+MAYA: That's how fast this has swung. It was the biggest one-day gain for all three indexes since late November. The Philadelphia semiconductor index jumped eight point six percent.
+LEO: Who led the charge, besides Nvidia?
+MAYA: Broadcom rose almost eight percent, Alphabet about five percent, Microsoft four percent and Amazon more than three and a half. Moderna surged early in the day on promising results from its cancer vaccine trial with Merck in bladder cancer. On the flip side, homebuilder Lennar fell after weak sales, profit and guidance.
+LEO: Now here's my "what goes up" moment. What happened after the bell?
+MAYA: Micron reported. Revenue for its quarter was about sixty three point six billion dollars, up three hundred sixty six percent from a year ago, and that beat estimates. It guided to about sixty eight billion next quarter.
+LEO: Three hundred sixty six percent? And the stock went...
+MAYA: Down. About five percent in premarket trading this morning. The company pointed to export controls, weak demand from China and data center regulation weighing on demand for some of its memory chips.
+LEO: Wall Street is the only place you can grow revenue almost five times over and get punished for it.
+MAYA: <laugh> Expectations were sky high after the run-up. And Nike also reported after the bell. More on that in a bit, but its stock was down about three percent early.
+LEO: And what are futures doing?
+MAYA: Taking a breather. As of early this morning, S and P futures were down about a quarter of a percent and Nasdaq futures about half a percent. Today is also what traders call triple witching, when stock options, index options and futures contracts all expire together, so expect some extra choppiness.
+LEO: Witching. Very festive. Even with all that, are we up for the week?
+MAYA: The S and P and Nasdaq were on track for weekly gains, which is quite a turnaround after big losses Monday and Tuesday.
+LEO: Bonds?
+MAYA: Yields rose. The ten year Treasury yield climbed to about four point nine seven percent, and the thirty year is near five point three six percent.
+LEO: Which, for anyone shopping for a house, is not the direction you want.
+MAYA: Right, mortgage rates tend to follow that ten year. Meanwhile, oil jumped about four percent. Brent settled near eighty nine dollars and sixty six cents a barrel, and US crude near eighty one fifty, tied to a string of attacks on tankers. Gold rose more than two percent to around three thousand seven hundred twenty five dollars an ounce, and bitcoin bounced almost five percent to roughly forty six thousand dollars.
+LEO: So stocks, oil, gold AND bitcoin all up on the same day. Everybody got a present.
+MAYA: Everybody except bond holders. As always, none of this is investment advice. Big swings in both directions are a reminder of how jumpy this market is right now.
+===
+MAYA: Let's turn to the economy, and it's central bank week around the world.
+LEO: Three of them, right? Give me the scoreboard.
+MAYA: The European Central Bank raised all three of its key interest rates by a quarter point on Thursday, following the Fed's hike last week. The Bank of England surprised a lot of people by holding at four percent, but it was razor close, five votes to four, with four members wanting a hike.
+LEO: Five to four. That's a nail-biter.
+MAYA: And then overnight, the Bank of Japan raised its key rate from one point two five to one point five percent. That's the highest in about thirty one years. The vote was seven to two.
+LEO: Thirty one years. Wild. Why now?
+MAYA: Japan's consumer prices rose two point five percent over the year to November, up from two point three in October, with energy up seven point seven percent. The Bank of Japan said price pressure from businesses is "clearly spreading" to consumers.
+LEO: Sounds like the whole world is fighting inflation again at the same time.
+MAYA: Pretty much, and energy prices are a big part of that story. Now, here at home we got a bunch of data Thursday. First-time jobless claims fell by fourteen thousand to one hundred eighty one thousand. That's the lowest since nineteen sixty nine.
+LEO: Wait, really? Nineteen sixty nine? That sounds amazing.
+MAYA: It does, but there's an important asterisk. Cyberattacks on several states' unemployment systems may have kept some people from filing. So that number might look better than reality.
+LEO: Ah. The low number could partly be a broken website.
+MAYA: Could be. Housing starts came in at an annual pace of about one point one nine million, below expectations, and single-family starts were the lowest since May of twenty twenty. Import prices rose eight tenths of a percent when economists expected a small drop. And the Philadelphia Fed's factory index slipped to two point three, well below forecasts.
+LEO: Let me guess. Rising import prices make the inflation hawks nervous.
+MAYA: Exactly the worry. Combined with November's inflation numbers, which dipped but stayed elevated, traders are leaning toward another Fed rate hike in January. Markets are even pricing in more than one hike next year.
+LEO: And this is where I ask, "what does that mean for my credit card?"
+MAYA: Higher Fed rates generally push up variable rates like credit cards and home equity lines. Mortgages follow longer-term bond yields more, which also rose this week.
+LEO: Anything else on the calendar today?
+MAYA: The final University of Michigan consumer sentiment reading for December comes out this morning, which will show how people are feeling heading into the holidays.
+LEO: Considering stocks just ripped and gas prices are climbing, that one could go either way.
+===
+LEO: Okay, shopping time. And Maya, I have NOT finished my gift list.
+MAYA: Then this one's urgent for you. Walmart moved its standard shipping cutoff for Christmas delivery to December twenty first at twelve thirty p.m. local time. That's Monday. The last two years it was the twenty third.
+LEO: Two days earlier? Why?
+MAYA: Walmart didn't spell out the reasoning, but if you miss it, there are backups. Same-day pickup and delivery runs until noon on Christmas Eve, and its express delivery, which can be as fast as thirty minutes where available, goes until four p.m. on the twenty fourth.
+LEO: Thirty minute delivery on Christmas Eve. That's my whole strategy now. <laugh>
+MAYA: And on the return side, Amazon's holiday return window runs to January thirty first for most items bought from November first through the end of December. Apple products are due back by January fifteenth.
+LEO: Now, the bigger Amazon story is in New York, right?
+MAYA: Yes. The New York City Council voted forty one to eight Thursday to pass the Delivery Protection Act. It would make Amazon either hire delivery drivers directly or let its third-party delivery companies set their own operating rules, like routes and quotas.
+LEO: What's the argument for it?
+MAYA: Supporters point to injury rates for delivery workers about three times the national private-sector average, and a big jump in crashes around delivery facilities. They argue that when the company setting the quotas isn't the employer, safety suffers.
+LEO: And Amazon's side, I'm guessing, is not thrilled.
+MAYA: Not at all. Amazon says the rules would add about five dollars per delivery, slow service across the city, and put more than forty small delivery businesses and over five thousand local jobs at risk. Mayor Zohran Mamdani is expected to sign it.
+LEO: This feels like one of those things other cities will be watching.
+MAYA: Definitely. And back to Nike for a second, because there's an online angle. Nike's revenue fell eleven percent to about eleven billion dollars in its latest quarter, missing estimates. Sales fell in every major region, and Greater China dropped twenty nine percent.
+LEO: Twenty nine. Ouch.
+MAYA: And its digital sales fell thirteen percent, as Nike keeps leaning back toward wholesale partners and stores. CEO Elliott Hill said the progress will take time to show up in the results.
+LEO: Got to say, a shoe company with a falling online business in December is a little surprising.
+MAYA: It's part of a deliberate shift, but investors clearly want to see the turnaround sooner. One more quick one: more than a dozen Australian retailers disclosed customer data leaks this week tied to a hack of Yotpo, a product review platform many online stores use.
+LEO: Even the reviews widget is a security risk now. Good to know.
+===
+MAYA: Now let's come home to Colorado and Denver, starting with jobs.
+LEO: Good jobs, I hope.
+MAYA: Very well-paid ones, if they land here. Colorado's Economic Development Commission on Thursday approved up to nineteen point six million dollars in job growth tax credits across seven projects. Those credits only pay out if the companies actually hit their hiring targets over eight years.
+LEO: Who are these companies?
+MAYA: They have code names, which is standard. Five of the projects belong to one company in energy and defense that moved from California two years ago. Combined, those projects could add almost eight hundred jobs paying around one hundred forty thousand dollars a year on average.
+LEO: One hundred forty thousand? Average?
+MAYA: Average. Two of the projects are research facilities that together could bring a two point four billion dollar investment. The company is looking at El Paso County, Larimer County and other Front Range spots, but also New Mexico and a few other states. And the state added two point two million dollars in CHIPS tax credits on top.
+LEO: Meaning it's not a done deal yet.
+MAYA: Correct, it's an offer to compete. Two other projects stand out. A Utah-based maker of power equipment, mostly for data centers, could add one hundred twenty three jobs in Adams County. And an aerospace company that designs and flies spacecraft could add one hundred jobs and expand its Colorado headquarters.
+LEO: Spacecraft and data center gear. Very Colorado.
+MAYA: Next, downtown Denver. A landlord is making some eye-popping bets on empty offices. Jake Malman of Malman Real Estate has bought four downtown buildings since October, about five hundred thirty thousand square feet in total.
+LEO: At what kind of price?
+MAYA: One of them, the historic building at eight twenty one Seventeenth Street known as the Vault, sold for six and a half million dollars. The previous owners paid seventeen point six million in twenty seventeen and then spent another twenty two million renovating it.
+LEO: No way. They put in almost forty million and sold it for six and a half?
+MAYA: That's the math. And Malman is passing those savings on. The Vault used to be marketed at about thirty five dollars a square foot, and now it's asking thirteen. Across his buildings, some space is going for as little as five dollars a foot, and he's signed more than one hundred thousand square feet of leases.
+LEO: Five bucks a foot downtown. That's a startup's dream.
+MAYA: That's the hope, that cheap space pulls small businesses back downtown. And it ties into some city news. Today is the last day for Adeeb Khan, the head of Denver Economic Development and Opportunity. He's leaving to become CEO of Sky Blue Builders. His deputy, Tony Anderson, steps in as interim director while the city searches for a permanent replacement.
+LEO: That's a big seat to fill with downtown still recovering.
+MAYA: It is. And for small businesses, here's a cost to note. Denver's minimum wage goes up to nineteen dollars and eighty four cents an hour on January first.
+LEO: Alright, I have to do the sports one, because people are going to be talking about it all weekend.
+MAYA: Go for it.
+LEO: The Nuggets traded Aaron Gordon, a fan favorite from the twenty twenty three title team, to the Clippers, along with Zeke Nnaji and two draft picks. Denver gets Rui Hachimura, Kris Dunn and Derrick Jones Junior.
+MAYA: Why make the move?
+LEO: Gordon is thirty one and has started slowly, averaging ten points a game after injuries last season. The deal gives the front office financial flexibility under the league's strict payroll limits. Denver came in fourteen and ten, seventh in the West.
+MAYA: A tough goodbye for a lot of fans. <sigh>
+LEO: Yeah. Thanks for the dunks, AG.
+MAYA: And one more political note. Congresswoman Lauren Boebert is heading out of Congress after losing her reelection race in the Fourth District to Democrat Eileen Laubacher. Boebert told CPR she has no regrets after six years in the House.
+===
+LEO: That's the show! Let's do a lightning recap.
+MAYA: Wall Street had one of its best days of the year, with the S and P up more than three percent on a chip rally, though Micron and Nike are slipping this morning.
+LEO: Optimum filed for bankruptcy to cut nearly eighteen billion dollars of debt, and Netflix will stream the twenty thirty and twenty thirty four men's World Cups in the US.
+MAYA: And the Bank of Japan raised rates to a thirty one year high, while Colorado offered incentives for hundreds of high-paying jobs.
+LEO: Weather check: upper forties today, near sixty this weekend, then watch for snow on Tuesday.
+MAYA: Enjoy that sunshine. Have a wonderful weekend, everybody, and we'll be back with you on Monday.
+LEO: See you Monday, Denver! Go finish that shopping. I know I have to.
