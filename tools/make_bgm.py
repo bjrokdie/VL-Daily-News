@@ -24,8 +24,8 @@ def piano(f,n):
     t=np.arange(n)/SR
     return (np.sin(2*np.pi*f*t)+0.5*np.sin(2*np.pi*2*f*t)*np.exp(-t*3)+0.25*np.sin(2*np.pi*3*f*t)*np.exp(-t*5))*np.exp(-t*3.5)
 if len(sys.argv)>2 and sys.argv[2]=="weekend":
-    # Saturday deep dive: slow, warm lo-fi bed (~78 bpm), soft kick, brushed hats, jazzy 7th chords on a mellow keys sound
-    bpm=78; b=60/bpm; BAR=4*b; bars=16; N=int(bars*BAR*SR)
+    # Saturday deep dive: relaxed, warm lo-fi bed (~96 bpm), soft kick, brushed hats, jazzy 7th chords on a mellow keys sound
+    bpm=int(sys.argv[3]) if len(sys.argv)>3 else 96; b=60/bpm; BAR=4*b; bars=16; N=int(bars*BAR*SR)
     bus={k:np.zeros(N) for k in('drums','bass','pad','lead')}
     def add(k,sig,t):
         s=int(t*SR); e=min(N,s+len(sig))
