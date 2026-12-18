@@ -1,0 +1,5 @@
+test-weekend: 2 blocks, 4 turns
+planned Gemini requests: 2
+gemini ok via interactions/gemini-3.8-flash-tts: 10.8s
+gemini ok via interactions/gemini-3.8-flash-tts: 9.9s
+wrote /home/runner/work/VL-Daily-News/VL-Daily-News/tests/test-weekend.mp3: 0.5 min, engines: ['gemini']
