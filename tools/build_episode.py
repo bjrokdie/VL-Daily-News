@@ -233,7 +233,7 @@ def factcheck_summary(script, test):
         fc = json.load(open(p))
         log(f"fact-check: {fc.get('checked', '?')} claims checked by {fc.get('checker', '?')}; "
             f"{fc.get('supported', '?')} supported, {len(fc.get('corrected', []))} corrected, "
-            f"{len(fc.get('removed', []))} removed")
+            f"{len(fc.get('removed', []))} removed, {fc.get('rewritten_copied', 0)} copied lines rewritten")
     except Exception as e:
         log(f"fact-check: file unreadable ({e})")
 
