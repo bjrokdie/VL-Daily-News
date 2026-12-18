@@ -222,12 +222,28 @@ def synth(turns, depth=0):
 # ---------------------------------------------------------------- assemble
 def sh(cmd): subprocess.run(cmd, shell=True, check=True)
 
+def factcheck_summary(script, test):
+    """Log the result of the independent fact check (scripts/NAME.factcheck.json, written by the
+    daily task before it pushes the script). The build never blocks on it; the log line is the audit trail."""
+    p = os.path.splitext(script)[0] + ".factcheck.json"
+    if not os.path.exists(p):
+        if not test: log("fact-check: MISSING (no scripts/*.factcheck.json was pushed with this script)")
+        return
+    try:
+        fc = json.load(open(p))
+        log(f"fact-check: {fc.get('checked', '?')} claims checked by {fc.get('checker', '?')}; "
+            f"{fc.get('supported', '?')} supported, {len(fc.get('corrected', []))} corrected, "
+            f"{len(fc.get('removed', []))} removed")
+    except Exception as e:
+        log(f"fact-check: file unreadable ({e})")
+
 def main(script):
     name = os.path.splitext(os.path.basename(script))[0]
     test = name.startswith("test-")
     side_p = os.path.splitext(script)[0] + ".json"
     side = json.load(open(side_p)) if os.path.exists(side_p) else {}
     configure(side)
+    factcheck_summary(script, test)
     blocks = parse(script)
     log(f"{name}: {len(blocks)} blocks, {sum(len(b) for b in blocks)} turns")
     tmp = "/tmp/ep"; os.makedirs(tmp, exist_ok=True)
