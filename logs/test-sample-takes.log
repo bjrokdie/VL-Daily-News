@@ -1,0 +1,7 @@
+fact-check: 24 claims checked by self (sample made in chat); 20 supported, 1 corrected, 3 removed, 0 copied lines rewritten
+test-sample-takes: 5 blocks, 37 turns
+planned Gemini requests: 3
+gemini ok via interactions/gemini-3.8-flash-tts: 139.4s
+gemini ok via interactions/gemini-3.8-flash-tts: 97.9s
+gemini ok via interactions/gemini-3.8-flash-tts: 111.5s
+wrote /home/runner/work/VL-Daily-News/VL-Daily-News/tests/test-sample-takes.mp3: 6.0 min, engines: ['gemini']
