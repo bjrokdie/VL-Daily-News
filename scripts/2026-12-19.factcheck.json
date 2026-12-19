@@ -1,0 +1,23 @@
+{"checker": "independent agent", "checked": 51, "supported": 49, "corrected": [],
+ "removed": [
+  {"claim": "The US has never had a free-TV protection rule for sports", "reason": "UNVERIFIED (FCC anti-siphoning rules existed in the 1970s); rephrased to 'no rule like that for sports today'"},
+  {"claim": "Warm December weekend in Denver", "reason": "UNVERIFIED forecast; removed"}],
+ "rewritten_copied": 0,
+ "sources": [
+  "https://www.aljazeera.com/sports/2026/12/18/fifa-world-cup-2030-2034-netflix-broadcasting-rights-united-states-fox",
+  "https://inside.fifa.com/en/news/netflix-2030-and-2034-editions-of-the-fifa-world-cup",
+  "https://www.forbes.com/sites/clementelisi/2026/12/11/netflix-wins-world-cup-broadcast-rights-what-it-means-for-viewers/",
+  "https://sports.yahoo.com/soccer/breaking-news/article/netflix-reportedly-lands-2030-and-2034-world-cup-broadcast-rights-in-major-blow-to-fox-sports-165937272.html",
+  "https://sports.yahoo.com/sports-business/articles/future-now-breaking-down-netflixs-182504492.html",
+  "https://www.tvtechnology.com/business/netflixs-world-cup-deal-ignites-battle-over-the-future-of-free-tv",
+  "https://www.forrester.com/blogs/netflixs-world-cup-bet-has-a-paywall-problem/",
+  "https://frontofficesports.com/article/democrats-netflix-world-cup-ryan-mamdani/",
+  "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/more-than-62-million-u-s-viewers-watched-2026-world-cup-final",
+  "https://ny1.com/nyc/all-boroughs/ap-online/2024/01/15/dolphins-chiefs-playoff-game-on-peacock-sets-streaming-record-with-average-of-23-million-viewers",
+  "https://www.advanced-television.com/2026/01/02/netflix-lions-vs-vikings-most-streamed-nfl-game-in-us-history/",
+  "https://www.tipranks.com/news/the-fly/users-report-netflix-livestream-crashes-during-tyson-jake-paul-fight-nyt-says",
+  "https://www.mediapost.com/publications/article/417308/streaming-climbs-to-485-viewing-share-but-new.html",
+  "https://lightreading.com/video-streaming/50m-subs-might-be-the-floor-for-us-pay-tv",
+  "https://www.newscaststudio.com/2026/11/12/netflix-leads-u-s-svod-rankings-for-second-year-as-hbo-max-overtakes-paramount/",
+  "https://au.variety.com/2026/tv/news/netflix-q4-2025-financial-earnings-subscribers-32133",
+  "https://www.axios.com/local/denver/2026/07/20/rapids-celebrate-skyline-park-world-cup"]}

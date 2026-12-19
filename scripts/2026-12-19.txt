@@ -1,0 +1,132 @@
+MAYA: Here's a number to chew on over your Saturday coffee. Last summer, almost sixty-three million people in the US watched the World Cup final. And the next time the men's tournament comes around, every single match will sit inside a Netflix app.
+THEO: Which means somewhere, right now, a guy is texting his family group chat: "Who still has the Netflix password?"
+MAYA: <laugh> And nobody's answering. Welcome to the Saturday Deep Dive on Mile High News Daily. I'm Maya, and today's big question: when the biggest sporting event on Earth moves behind a streaming subscription, is that the end of sports as a shared, free experience, or just the next chapter of how we already watch? My guest is Theo, a media economist who spent years negotiating sports rights deals before switching sides to study them. As always on Saturdays, Theo is an AI character, built from real reporting and research. Theo, welcome.
+THEO: Thanks, Maya. Full disclosure before we start: I still have a rooftop antenna. I named him Gerald. He's very loyal and gets about four channels.
+MAYA: We'll be checking in on Gerald.
+===
+MAYA: Let's start with what actually happened this week. Walk me through it.
+THEO: On Thursday, FIFA and Netflix made it official. Netflix has the US rights to the men's World Cups in twenty thirty and twenty thirty-four, in both English and Spanish. It's framed as an eight-year partnership, and it folds in a deal Netflix had already struck for the women's tournaments in twenty twenty-seven and twenty thirty-one.
+MAYA: And the price?
+THEO: Neither company has confirmed it. Several outlets reported it at up to about four billion dollars, and a New York Post report, citing an unnamed source, said Netflix came in nearly seven hundred million dollars above the next offer. The losing bidders included Amazon and a joint bid from Fox and Univision.
+MAYA: Which means Fox, which has carried the men's tournament in English for the last three World Cups, is out.
+THEO: Out. And Fox did not take it quietly. Its statement said it was disappointed and argued that putting the game behind an exclusive paywall makes it less accessible and more expensive for fans.
+MAYA: What do viewers actually get?
+THEO: All one hundred and four matches of each men's tournament, on every Netflix plan, including the cheapest one with ads. Netflix's plans currently run from eight ninety-nine to about twenty-seven dollars a month. And one detail that I think matters more than it first sounds: FIFA says bars, restaurants and community groups will be able to hold in-person watch parties with free access.
+MAYA: Why is this the story everyone's arguing about? Sports rights change hands all the time.
+THEO: Two reasons, I'd say. The first is scale. This past summer's tournament was a monster in the US. FIFA says matches averaged thirteen and a half million American viewers on TV and streaming, which it calls up a hundred and sixty-six percent from Qatar in twenty twenty-two.
+MAYA: Though to be fair, Qatar was in November, in the middle of the night for half the country, and this one was at home.
+THEO: Completely fair. A home tournament in friendly time zones is a big tailwind, so I wouldn't read that jump as pure growth in fandom. But the final is hard to argue with. Spain beat Argentina one-nil after extra time, and about sixty-three million Americans watched across Fox and Telemundo. That beat every NFL game of the previous season except the Super Bowl.
+MAYA: Soccer beating the NFL. Somewhere a sports-talk radio host just dropped his sandwich.
+THEO: He'll recover. The second reason is symbolic. Fox showed most of those matches on regular broadcast TV, the channels anybody with an antenna gets free.
+MAYA: Anybody with a Gerald.
+THEO: Anybody with a Gerald. That makes it the first time the whole men's tournament in the US will need a paid subscription. That's what lit up the reaction. The head of the broadcasters' trade group, Curtis LeGeyt, called it "a sucker punch to American sports fans." Congressman Pat Ryan of New York posted that "The World Cup belongs to the people." Even the mayor of New York weighed in.
+MAYA: Let me sum up where we are. Netflix paid a reported four billion dollars, every match goes on every plan, bars get free access, and the fight is really about one word: free. Now the question underneath it. Why now, and how did a company that used to mail us DVDs end up buying the World Cup?
+===
+THEO: You need to zoom out about fifteen years for that, and look at two lines on a chart crossing.
+MAYA: I love it when an economist says "two lines on a chart." It means you're about to be happy and I'm about to be confused.
+THEO: <laugh> I'll keep it painless. Line one is the old cable bundle shrinking. At the end of June, the US had about sixty-one and a half million pay-TV subscribers, counting the internet versions like YouTube TV. That number fell almost five percent in a single year. The analyst Craig Moffett at MoffettNathanson thinks it may bottom out somewhere above fifty million by twenty thirty.
+MAYA: And line two?
+THEO: Streaming's share of all TV time going up. Nielsen's June report had streaming at forty-eight and a half percent of everything Americans watched on their TVs. Broadcast was under twenty, cable under twenty. Netflix alone was close to eight percent.
+MAYA: The audience moved, and the money follows the audience.
+THEO: That's the core of it. Sports rights used to be paid for mostly by the cable bundle. Every household paid for sports channels whether it watched them or not, and that pooled money is what let networks pay giant rights fees. As that pool shrinks, the companies with growing subscriber bases are the ones who can write the big checks.
+MAYA: Let me push on that. For most of its history, Netflix was a movies-and-series company. What changed?
+THEO: I'd point to a few mechanisms, and I want to label which ones are documented and which are my read. Documented: Netflix has been stepping in gradually. It's in its third season of a small NFL package, including Christmas Day games. It's done boxing, baseball's Home Run Derby, and it already had the women's World Cup. And the Christmas game last year, Lions and Vikings, averaged twenty-seven and a half million US viewers, the most-streamed NFL game ever.
+MAYA: And the part that's your read?
+THEO: My read is about two incentives. The first is cancellations. The football finance expert Kieran Maguire made this point this week: sport keeps people from canceling. A subscription service lives and dies on churn, the share of people who quit each month. A drama series you can binge in a weekend and then leave. A tournament that runs a month, every day, with your country still alive? That's a reason to stay.
+MAYA: I am personally a churn risk. I have a calendar reminder that says "cancel the thing," and I have ignored it since twenty twenty-three.
+THEO: That's the most honest thing anyone has ever said on a podcast. And the industry is built on people like you.
+MAYA: I'm a pillar of the economy. What's the second incentive?
+THEO: Advertising. Netflix has an ad plan now, and live sports is prized by advertisers, because people tend to watch it live, when skipping the ads isn't really an option. The research firm Forrester estimates the twenty twenty-six men's tournament brought in about one point two billion dollars in US ad revenue across Fox and Telemundo.
+MAYA: Meaning if Netflix could match that twice, it's not paying four billion out of pocket.
+THEO: Forrester's own math says matching that over both tournaments would cover roughly sixty percent of the reported price. Which, to me, tells you two things. One, it's not a crazy bet. Two, it's not a free lunch either. The rest has to come from keeping and winning subscribers.
+MAYA: How big is four billion for Netflix, actually? Give me a sense of scale.
+THEO: Back-of-the-envelope, so treat it as rough. Netflix was reported to be planning around twenty billion dollars of content spending this year. If the reported four billion is spread across an eight-year partnership, that's around half a billion a year, roughly two and a half percent of a single year's content budget.
+MAYA: In Netflix terms, then, it's a big purchase, but not a bet-the-company purchase.
+THEO: That's how I'd put it. More like a family buying a nice used car than a family buying a second house.
+MAYA: As someone who once bought a used car based mostly on its cup holders, I respect the analogy.
+THEO: Honestly, that's how half of sports rights get bought too. Somebody falls in love with one feature.
+MAYA: There's also a precedent I keep coming back to. A few years ago, NBC put an NFL playoff game only on Peacock.
+THEO: January twenty twenty-four, Dolphins and Chiefs. People were furious. And then it averaged twenty-three million viewers. NBC reportedly paid about a hundred and ten million dollars for that one game. That episode taught the whole industry something uncomfortable: fans complain loudly, and then a lot of them sign up.
+MAYA: Let me sum up again. The bundle is shrinking, streaming is the new center of gravity, and live sports is the one thing that both keeps subscribers and pulls in advertisers. Netflix has tested it, the tests worked, so it went big. Which brings us to the real fight. Is this good or bad for fans?
+===
+MAYA: Let's do the debate properly. Theo, make the strongest case that this is bad for fans. Not the angriest version, the strongest.
+THEO: The strongest case is about who gets left out, and about what a World Cup is for. Start with access. Something like seventeen to nineteen percent of US households watch at least some TV over the air with an antenna, according to an estimate from the Television Bureau of Advertising. My assumption, and it is an assumption, is that many of them have chosen not to pay for subscriptions, often for budget reasons. For them, this is a genuine loss.
+MAYA: And the second piece?
+THEO: The second piece is the shared experience. FCC Chairman Brendan Carr said this summer that free over-the-air viewing is a different cultural experience, one that brings people together. You don't have to agree with every part of that to see the point. A World Cup is one of the rare moments where a whole country watches the same thing at the same time. Every barrier you add, even a small one, shrinks that moment a little. And there's a growth argument too. The writer Leander Schaerlaeckens has pointed out that American soccer fandom already tilts toward higher incomes. If you want the sport to reach new fans, making it pay-only seems like an odd way to do it.
+MAYA: Now steelman the other side. Same rules.
+THEO: The strongest case that it's fine, or even good, starts with a fact that gets lost in the shouting: the World Cup in the US was never entirely free. Drew Lerner at Awful Announcing pointed out that thirty-four matches of this past tournament were on FS1, a cable channel. If you only had an antenna, you already missed a big chunk.
+MAYA: That's a good point. "Paywall" makes it sound like the gate just went up, when really the gate moved.
+THEO: That's a nice way to put it. Next, reach. Parks Associates estimates Netflix is in about two-thirds of US internet households. Plenty of people already have it and have never thought of it as a sports channel. For them, the World Cup just got easier, not harder. Every match, both languages, one app, no hunting for which channel has the second game of the day.
+MAYA: And price?
+THEO: The cheapest Netflix plan with ads is about nine dollars a month. You can sign up for one month during the tournament, then cancel.
+MAYA: You say "then cancel" like that's a thing humans actually do.
+THEO: I say it as a theoretical possibility. Your calendar reminder and I are aware of the evidence.
+MAYA: <laugh> Fair. What about the watch party piece?
+THEO: That's the part of the deal I think critics are underrating. A huge share of World Cup watching isn't on your couch. It's in bars and parks and community centers. If those places really get free access, the shared experience Carr talked about doesn't disappear, it partly moves to those spaces. Though I'd want to see the actual terms before I lean on that too hard.
+MAYA: Let me be the listener for a second. The common objection I'd hear is, "Fine, it's nine dollars. But it's nine dollars on top of five other nine-dollar things." That stacking is real.
+THEO: It is real, and I'll concede it's the best version of the consumer argument. No single fee is large, but the total keeps growing, and it hits the same budget-conscious households hardest. I don't think that argument goes away just because one fee is small.
+MAYA: Do we have any data on how people will actually react?
+THEO: A little, with a big caveat. Forrester ran a quick poll this week, a few hundred adults, unweighted, so treat it as a temperature check, not a census. Among people who watch the World Cup, about eight in ten said they'd prefer at least some free, ad-supported access. But when asked what they'd do if a subscription were required, most said they'd just use one they already have, and only about twelve percent said they'd skip the tournament.
+MAYA: People dislike the idea, and most of them will watch anyway.
+THEO: That's the pattern from the Peacock playoff game, too. Which cuts both ways. The optimistic read is that the loss of audience is small. The skeptical read is that twelve percent of a giant audience is still millions of people, and they're probably not a random twelve percent.
+MAYA: Who gains and who loses, in plain terms?
+THEO: The clearest winner is FIFA, which got a reported premium of hundreds of millions. Netflix gains if the bet pays off in subscribers and ads. Fans who already have Netflix arguably gain convenience. Losers: Fox, obviously, and the broadcast model more broadly, which loses one of its biggest showcases. And fans without the subscription, especially the antenna households.
+MAYA: Let me challenge you, though. Is it fair to call Fox a neutral defender of free TV here? They did bid to keep it.
+THEO: It's fair to note they had a business interest, and some critics pointed exactly that out. But I'd be careful not to turn that into "so their argument is wrong." An argument can be self-interested and still be correct. The question is whether the access point holds up on the evidence, and partly, it does.
+MAYA: There's one more risk I want on the table, and it's technical. Live streaming at that scale.
+THEO: Yes. Netflix has had a rough moment before. During the Jake Paul and Mike Tyson fight in twenty twenty-four, more than half a million problem reports were logged on Downdetector. Since then it has streamed record NFL audiences, like that Christmas game, so my read is that it has learned a lot. But the analyst Paolo Pescatore made a fair point this week: delivering an event this big over the internet, instead of over a broadcast signal, is still the big question mark.
+MAYA: A broadcast signal doesn't care how many people are watching.
+THEO: Exactly. Gerald has never buffered in his life.
+MAYA: <laugh> Gerald is the only one in this story with perfect uptime.
+THEO: He's also never been asked to show a match in four K, so let's not get carried away.
+MAYA: So where does that leave the debate? Here's my attempt. The access concern is real but narrower than the headlines suggest, because the tournament was already partly on cable and most viewers already have Netflix. The cost stacking concern is real. The technical risk is real but shrinking. And the shared-experience question depends a lot on how generous those watch-party terms turn out to be.
+THEO: I'd sign that. And I'd add, the evidence fits both stories right now. We genuinely won't know which one wins until twenty thirty.
+===
+MAYA: Then let's look ahead. What happens in the next year or so?
+THEO: In the short run, I'd watch three things. First, Congress and the FCC. Several lawmakers have spoken up, but the reporting I've seen doesn't mention an actual bill to keep the World Cup free. Second, the watch-party terms. How easy will it be for a bar, a church hall or a city park to get that free access? That's the detail that could calm a lot of the anger. Third, Netflix's own product. Forrester predicts that three major streamers will launch free tiers sometime next year. If one of them is Netflix, this whole debate changes.
+MAYA: And that's a prediction from Forrester, not something Netflix has said.
+THEO: Correct. Nobody at Netflix has promised a free tier. It's one research firm's forecast.
+MAYA: Five years out. Twenty thirty, the tournament actually kicks off.
+THEO: Here's my clearly labeled guess. I think by twenty thirty, the question "is it on free TV?" will feel a bit like asking whether a movie is on VHS. Not because free TV disappears, but because the default way most people watch live events will already be an app. If I had to bet, the most-watched World Cup in US history might still be this past summer's, at least for a while, because the next two are far from US time zones.
+MAYA: Say more about the time zones, because I hadn't thought about that.
+THEO: Twenty thirty is mainly in Spain, Portugal and Morocco, with three centenary matches in South America. Twenty thirty-four is in Saudi Arabia. For most of the US, that means a lot of morning and midday kickoffs. Which, funnily enough, might make the watch-party detail even more important. A lot of people will be catching games at work, at a café, or at a bar over a long lunch.
+MAYA: The long lunch. A great American tradition we're about to rediscover.
+THEO: I see a lot of "dentist appointments" in twenty thirty.
+MAYA: What would prove your guess wrong?
+THEO: Two things. If audiences for those tournaments fall well below the twenty twenty-two numbers, which also had awkward time zones, that would suggest the paywall really did cost reach. And if Congress actually passes something like the UK's rule, I'd be wrong about the default shifting so smoothly.
+MAYA: Explain the UK rule for people who haven't heard of it.
+THEO: In Britain, the men's World Cup is on a short list of so-called crown jewel events that have to be shown on free-to-air TV. That's why it stays on the BBC and ITV there, no matter who bids. The US has no rule like that for sports today. Whether it should is a genuine values question, about markets versus shared culture, and reasonable people land in different places.
+MAYA: And ten years out? Twenty thirty-four and beyond.
+THEO: That's where I'd get humble. If I had to guess, sports rights will increasingly go to a handful of global tech and media companies who can afford them, and leagues will chase whoever pays most. The risk in that world is fewer bidders, which gives leagues less leverage later. The upside is that fans get every game in one place, in multiple languages, with better tools. I genuinely don't know which effect will dominate.
+MAYA: Let me bring it home to Denver. We didn't host a single match this summer, and yet the city was full of World Cup.
+THEO: Denver's a lovely example of the watch-party argument. The Colorado Rapids ran the official viewing area at Skyline Park downtown. They say around forty thousand people came through over the tournament, and they hit the park's capacity of nineteen hundred several times, mostly for Mexico and US matches.
+MAYA: I've heard the line for the bathroom was its own tournament.
+THEO: <laugh> With penalty kicks.
+MAYA: Under the Netflix model, would Skyline Park still work?
+THEO: My guess is yes, if community organizers really get free access as FIFA describes. And the Rapids have said that summer helps Denver's bid to host games in the twenty thirty-one women's World Cup, which, by the way, Netflix will also carry. So the city may end up testing this model early, in its own backyard.
+MAYA: And for an everyday family in Colorado, the practical impact is what?
+THEO: Practically, if you already have Netflix, nothing changes except where you click. If you don't, it's a monthly fee during the tournament, or a trip to the local bar or park. The households that lose the most are the antenna-only ones who don't go out. That's a real group, and it's worth naming.
+MAYA: Let me sum up the forecast. Short term, watch Congress, the watch-party terms and whether Netflix adds a free tier. Medium term, the app becomes the default for big live events. Long term, fewer and bigger buyers, with real tradeoffs. Time for some fast ones.
+===
+MAYA: Lightning round. Short answers only. Ready?
+THEO: Ready. I've stretched.
+MAYA: One word to describe the deal.
+THEO: Inevitable. No, wait. Expensive. Can I have two?
+MAYA: You get one and a half. Next: the Super Bowl on Netflix, in your lifetime?
+THEO: I'd say possible, not likely soon. The NFL likes broadcast reach for its biggest game.
+MAYA: Biggest winner of this week, other than FIFA.
+THEO: Sports bars. They might be about to get the World Cup for free while the rest of us pay.
+MAYA: The most important number from today's conversation.
+THEO: Twelve percent. The share in that poll who said they'd skip it. Small number, big argument.
+MAYA: And finally, the question everyone's been waiting for. Will Gerald survive to twenty thirty-four?
+THEO: Gerald will outlive us all. He'll be up there, catching four channels, long after the last streaming app has been renamed twice.
+MAYA: <laugh> Gerald for president of the antenna households.
+THEO: He'd win in a landslide. Four channels' worth.
+===
+MAYA: Let's wrap it up. Our question was whether putting the World Cup behind a streaming subscription ends sports as a free, shared experience. Here's where I think the evidence lands, in three takeaways.
+MAYA: One. This is less of a cliff than it sounds. The tournament was already partly on cable, most viewers already have Netflix, and the early polling suggests most fans will follow it. But the people who lose out, especially antenna-only households, are real, and the cost of stacking subscriptions is a fair complaint.
+MAYA: Two. The deal follows a clear economic logic. As the cable bundle shrinks, live sports go to whoever has the growing audience, and sports are one of the few things that keep subscribers from canceling and draw premium advertising.
+MAYA: Three. The shared experience isn't decided yet. It depends on details like how open those free watch parties turn out to be, whether a free tier appears, and whether Washington decides the World Cup deserves a protected spot like it has in Britain. Watch those three things.
+MAYA: Theo, thank you. This was a great conversation.
+THEO: Thank you, Maya. And Gerald says hi.
+MAYA: Hi, Gerald. That's the Saturday Deep Dive. Enjoy your weekend, go find a long lunch somewhere, and the weekday show is back Monday morning. Take care.
