@@ -17,6 +17,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: build-episode
@@ -81,6 +82,16 @@ jobs:
           path: /tmp/ep/*-voice.flac
           retention-days: 30
           if-no-files-found: ignore
+
+      - name: Alert if the voices changed
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -f /tmp/ep/alert.md ]; then
+            gh issue create --title "$(cat /tmp/ep/alert-title.txt)" --body-file /tmp/ep/alert.md --assignee "${{ github.repository_owner }}" \
+              || gh issue create --title "$(cat /tmp/ep/alert-title.txt)" --body-file /tmp/ep/alert.md
+          fi
 
       - name: Commit and push
         if: always()

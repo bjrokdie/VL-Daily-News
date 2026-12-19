@@ -119,6 +119,8 @@ METHODS = [("interactions", "gemini-3.8-flash-tts", req_interactions),
            ("generateContent", "gemini-2.5-flash-preview-tts", req_generate_content)]
 _working = None
 _dead = False
+VOICE_CHANGED = []  # blocks read by anything other than the show's normal voice model (older model or Kokoro)
+PROBLEMS = []       # every TTS error, even ones a retry recovered from
 _last_call = 0.0
 
 def gemini_block(turns):
@@ -144,10 +146,11 @@ def gemini_block(turns):
                 audio = pcm_from_b64(b64)
                 log(f"gemini ok via {name}/{model}: {len(audio)/SR:.1f}s")
                 _working = meth
+                if meth is not METHODS[0] and f"{name}/{model}" not in VOICE_CHANGED: VOICE_CHANGED.append(f"{name}/{model}")
                 return audio
             except urllib.error.HTTPError as e:
                 msg = e.read().decode(errors="replace")[:400]
-                log(f"gemini {name}/{model} HTTP {e.code}: {msg}")
+                log(f"gemini {name}/{model} HTTP {e.code}: {msg}"); PROBLEMS.append(f"{name}/{model} HTTP {e.code}")
                 if e.code == 429 and attempt < 2: time.sleep(45); continue
                 if e.code == 429: _dead = True; log("gemini quota exhausted; using Kokoro for the rest"); return None
                 if e.code in (401, 403): _dead = True; log("gemini key rejected"); return None
@@ -156,7 +159,7 @@ def gemini_block(turns):
                 if primary: log(f"WARNING: normal voice model unavailable; falling back to an older model (voices will sound different)")
                 break  # 400/404: this method/model is not available, try the next one
             except Exception as e:
-                log(f"gemini {name}/{model} error: {e}")
+                log(f"gemini {name}/{model} error: {e}"); PROBLEMS.append(f"{name}/{model} error: {str(e)[:80]}")
                 if attempt < 1: continue
                 break
     return None
@@ -290,6 +293,7 @@ def main(script):
             a = synth(chunk)
             if a is None:
                 log(f"block {i}: falling back to Kokoro"); a = kokoro_block(chunk); engine_used.add("kokoro")
+                if "kokoro (offline)" not in VOICE_CHANGED: VOICE_CHANGED.append("kokoro (offline)")
             else: engine_used.add("gemini")
             pieces += [level(a), np.zeros(int(0.25 * SR), np.float32)]
         a = np.concatenate(pieces[:-1])
@@ -312,18 +316,36 @@ def main(script):
     dur = float(subprocess.check_output(f"ffprobe -v error -show_entries format=duration -of csv=p=0 {mp3}", shell=True))
     log(f"wrote {mp3}: {dur/60:.1f} min, engines: {sorted(engine_used)}")
     if not test:
-        meta_p = os.path.join(ROOT, "episodes", "meta.json")
-        meta = json.load(open(meta_p)) if os.path.exists(meta_p) else {}
-        desc = side.get("desc", "")
-        for f in [f for f in meta if f.startswith(name)]: meta.pop(f)
-        meta[os.path.basename(mp3)] = {"desc": desc, "engine": sorted(engine_used)}
+        entry = {"desc": side.get("desc", ""), "engine": sorted(engine_used)}
         if WEEKEND:
-            meta[os.path.basename(mp3)].update(kind="weekend", title=side.get("title", ""), host=side.get("host", ""),
-                                               guest=[v[0] for k, v in SPEAKERS.items() if k not in ("MAYA", "LEO")])
-        prune(meta); json.dump(meta, open(meta_p, "w"), indent=1)
-        build_feed(meta)
+            entry.update(kind="weekend", title=side.get("title", ""), host=side.get("host", ""),
+                         guest=[v[0] for k, v in SPEAKERS.items() if k not in ("MAYA", "LEO")])
+        publish(name, mp3, entry)
+    write_alert(name, test)
     os.makedirs(os.path.join(ROOT, "logs"), exist_ok=True)
     open(os.path.join(ROOT, "logs", f"{name}.log"), "w").write("\n".join(LOG) + "\n")
+
+def publish(name, mp3, entry):
+    meta_p = os.path.join(ROOT, "episodes", "meta.json")
+    meta = json.load(open(meta_p)) if os.path.exists(meta_p) else {}
+    for f in [f for f in meta if f.startswith(name)]: meta.pop(f)
+    meta[os.path.basename(mp3)] = entry
+    prune(meta); json.dump(meta, open(meta_p, "w"), indent=1)
+    build_feed(meta)
+
+def write_alert(name, test):
+    """Voices that sound different are something listeners notice, so when any part of the episode was read by
+    something other than the normal voice model, write /tmp/ep/alert.md; the workflow turns it into a GitHub
+    issue, which GitHub emails to the repo owner. (Errors that a retry recovered from don't alert.)"""
+    if not VOICE_CHANGED: return
+    from collections import Counter
+    lines = [f"Episode **{name}**" + (" (test)" if test else "") + " was published with **different voices**.", "",
+             f"- The normal voice model failed, so it used: {', '.join(VOICE_CHANGED)}.",
+             "- Errors before the fallback: " + ("; ".join(f"{k} ×{n}" for k, n in Counter(PROBLEMS).items()) or "none logged"),
+             "- To redo it with the normal voices, rebuild it once the daily voice limit resets."]
+    os.makedirs("/tmp/ep", exist_ok=True)
+    open("/tmp/ep/alert-title.txt", "w").write(f"{name}: voices changed")
+    open("/tmp/ep/alert.md", "w").write("\n".join(lines) + "\n")
 
 KEEP_DAYS = 30  # episodes older than this many days are removed from episodes/ and the feed
 
