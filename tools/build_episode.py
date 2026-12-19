@@ -41,10 +41,11 @@ def configure(side):
     SPEAKERS = {k.upper(): (v["name"], v["voice"]) for k, v in sp.items()}
     KOKORO = {k.upper(): [(v.get("kokoro", "af_heart"), 1.0)] for k, v in sp.items()}
     names = " and ".join(v[0] for v in SPEAKERS.values())
-    DIRECTION = (f"Read this as a relaxed, thoughtful weekend conversation between {names}: a podcast host and "
-                 "a guest having a smart, curious, forward-looking discussion. Unhurried and warm, with natural pauses, "
-                 "real back-and-forth, moments of genuine humor and laughter; spontaneous, not read from a script.")
-    STYLE = "relaxed, thoughtful, curious weekend conversation; warm, unhurried, natural, with real humor"
+    # Same lively, friends-chatting energy as the weekday show; only the format differs (one topic, in depth).
+    DIRECTION = (f"Read this as a lively, upbeat conversation between two friends, {names}, digging into one big topic. "
+                 "Warm, energetic and fun, with real chemistry and genuine reactions, quick back-and-forth, interruptions "
+                 "and laughter; natural and spontaneous, like they're actually talking, not reading a script.")
+    STYLE = "lively, warm and upbeat; two friends really talking, quick reactions and real laughter, not scripted"
 LOG = []
 
 def log(*a):
