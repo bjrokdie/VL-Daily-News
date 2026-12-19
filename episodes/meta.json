@@ -46,17 +46,5 @@
   "engine": [
    "gemini"
   ]
- },
- "2026-12-19-v2.mp3": {
-  "desc": "When every match of the 2030 and 2034 men's World Cups moves to Netflix in the US, does sport stop being a free, shared experience, or is this just how we already watch? Maya talks with Theo, an AI guest character playing a media economist and former sports-rights negotiator, about the reported four-billion-dollar deal, the shrinking cable bundle, the strongest arguments for and against the paywall, free watch parties, and what Denver's Skyline Park summer suggests about the future.",
-  "engine": [
-   "gemini"
-  ],
-  "kind": "weekend",
-  "title": "Netflix buys the World Cup: is free TV sport over?",
-  "host": "MAYA",
-  "guest": [
-   "Theo"
-  ]
  }
 }
