@@ -10,6 +10,10 @@ on:
       script:
         description: "Script path, e.g. scripts/2026-12-09.txt"
         required: true
+      remix_run_id:
+        description: "Optional: id of an earlier Build run whose saved voice track to re-mix (no voice credits used)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -21,7 +25,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:
@@ -45,13 +49,38 @@ jobs:
             echo "scripts=$(git diff --name-only HEAD~1 HEAD -- 'scripts/*.txt' | tr '\n' ' ')" >> "$GITHUB_OUTPUT"
           fi
 
+      - name: Get saved voice track (remix only)
+        if: ${{ github.event.inputs.remix_run_id != '' }}
+        uses: actions/download-artifact@v4
+        with:
+          pattern: voice-*
+          merge-multiple: true
+          path: /tmp/saved-voice
+          run-id: ${{ github.event.inputs.remix_run_id }}
+          github-token: ${{ github.token }}
+
       - name: Build
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           for s in ${{ steps.find.outputs.scripts }}; do
-            [ -f "$s" ] && python tools/build_episode.py "$s"
+            [ -f "$s" ] || continue
+            n=$(basename "$s" .txt)
+            if [ -f "/tmp/saved-voice/$n-voice.flac" ]; then
+              REMIX_VOICE="/tmp/saved-voice/$n-voice.flac" python tools/build_episode.py "$s"
+            else
+              python tools/build_episode.py "$s"
+            fi
           done
+
+      - name: Save voice track
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: voice-${{ github.run_id }}
+          path: /tmp/ep/*-voice.flac
+          retention-days: 30
+          if-no-files-found: ignore
 
       - name: Commit and push
         if: always()

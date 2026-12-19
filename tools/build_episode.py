@@ -112,8 +112,9 @@ def req_interactions(model, turns):
             "generation_config": {"speech_config": {"speakers": [{"speaker": n, "voice": v} for n, v in SPEAKERS.values()]}}}
     return http(url, body)
 
+# The first entry is the show's normal voice. generateContent/gemini-3.8-flash-tts was removed: it always
+# answers HTTP 400 (it wants per-part speaker metadata), so it only burned a request before the fallback.
 METHODS = [("interactions", "gemini-3.8-flash-tts", req_interactions),
-           ("generateContent", "gemini-3.8-flash-tts", req_generate_content),
            ("generateContent", "gemini-3.1-flash-tts-preview", req_generate_content),
            ("generateContent", "gemini-2.5-flash-preview-tts", req_generate_content)]
 _working = None
@@ -128,7 +129,11 @@ def gemini_block(turns):
     order = ([_working] if _working else []) + [m for m in METHODS if m is not _working]
     for meth in order:
         name, model, fn = meth
-        for attempt in range(3):
+        primary = meth is METHODS[0]
+        # The normal voice gets real patience on "high demand" (5xx) errors, ~12 minutes, before we
+        # settle for an older model that sounds different. 5xx failures don't count against the quota.
+        tries = 7 if primary else 3
+        for attempt in range(tries):
             wait = 21 - (time.time() - _last_call)  # free tier: ~3 requests/minute
             if wait > 0: time.sleep(wait)
             _last_call = time.time()
@@ -146,7 +151,9 @@ def gemini_block(turns):
                 if e.code == 429 and attempt < 2: time.sleep(45); continue
                 if e.code == 429: _dead = True; log("gemini quota exhausted; using Kokoro for the rest"); return None
                 if e.code in (401, 403): _dead = True; log("gemini key rejected"); return None
-                if e.code >= 500 and attempt < 2: time.sleep(10); continue
+                if e.code >= 500 and attempt < tries - 1:
+                    time.sleep(min(180, 30 * (attempt + 1)) if primary else 10); continue
+                if primary: log(f"WARNING: normal voice model unavailable; falling back to an older model (voices will sound different)")
                 break  # 400/404: this method/model is not available, try the next one
             except Exception as e:
                 log(f"gemini {name}/{model} error: {e}")
@@ -220,6 +227,21 @@ def synth(turns, depth=0):
     return a
 
 # ---------------------------------------------------------------- assemble
+VOICE_RMS_DB = -20.0  # every chunk is brought to the same speech loudness, so no block comes out quiet
+
+def level(a):
+    """Even out loudness between chunks: scale by the RMS of the speech (not by the single loudest peak,
+    which left quieter chunks buried under the music), then softly limit any peaks above 0.9."""
+    n = len(a) // 480 * 480
+    if n == 0: return a
+    fr = np.sqrt((a[:n].reshape(-1, 480) ** 2).mean(1) + 1e-12)
+    act = fr[fr > fr.max() * 0.03]  # frames with speech (ignore the pauses)
+    rms = float(np.sqrt((act ** 2).mean())) if len(act) else float(fr.mean())
+    a = a * (10 ** (VOICE_RMS_DB / 20) / max(rms, 1e-6))
+    over = np.abs(a) > 0.9
+    a[over] = np.sign(a[over]) * (0.9 + 0.09 * np.tanh((np.abs(a[over]) - 0.9) / 0.09))
+    return a.astype(np.float32)
+
 def sh(cmd): subprocess.run(cmd, shell=True, check=True)
 
 def factcheck_summary(script, test):
@@ -255,6 +277,13 @@ def main(script):
     n_req = sum(len(split_turns(b, MAX_WORDS)) for b in blocks)
     log(f"planned Gemini requests: {n_req}")
     engine_used = set(); voice = []
+    remix = os.environ.get("REMIX_VOICE", "").strip()
+    if remix:  # re-mix a saved voice track: no TTS requests at all
+        v, vsr = sf.read(remix, dtype="float32")
+        if v.ndim > 1: v = v.mean(1)
+        if vsr != SR: raise SystemExit(f"saved voice track is {vsr} Hz, expected {SR}")
+        log(f"remix: reusing saved voice track {remix} ({len(v)/SR/60:.1f} min), no TTS requests"); voice = [v]
+        engine_used.add("saved voice"); blocks = []
     for i, turns in enumerate(blocks):
         pieces = []
         for chunk in split_turns(turns, MAX_WORDS):
@@ -262,11 +291,13 @@ def main(script):
             if a is None:
                 log(f"block {i}: falling back to Kokoro"); a = kokoro_block(chunk); engine_used.add("kokoro")
             else: engine_used.add("gemini")
-            pieces += [a / max(1e-6, np.max(np.abs(a))) * 0.9, np.zeros(int(0.25 * SR), np.float32)]
+            pieces += [level(a), np.zeros(int(0.25 * SR), np.float32)]
         a = np.concatenate(pieces[:-1])
         if i: voice += [np.zeros(int(0.4 * SR), np.float32), chime * 0.8, np.zeros(int(0.3 * SR), np.float32)]
         voice.append(a)
     sf.write(f"{tmp}/voice.wav", np.concatenate(voice), SR)
+    # keep the voice track (uploaded as a workflow artifact) so the mix can be redone without new TTS requests
+    sf.write(os.path.join(tmp, f"{name}-voice.flac"), np.concatenate(voice), SR)
     outdir = os.path.join(ROOT, "tests" if test else "episodes"); os.makedirs(outdir, exist_ok=True)
     mp3 = os.path.join(outdir, f"{name}.mp3")
     if not test:  # a remake of an existing day gets a new file name, so podcast apps treat it as a new episode
@@ -274,7 +305,10 @@ def main(script):
         if old:
             mp3 = os.path.join(outdir, f"{name}-v{len(old) + 1}.mp3")
             for f in old: os.remove(os.path.join(outdir, f)); log("replaced", f)
-    sh(f"bash {ROOT}/tools/mix.sh {tmp}/voice.wav {tmp}/bgm.wav {mp3}")
+    # Saturday's groove has drums and a melody, which fight with speech far more than the weekday bed,
+    # so it sits lower and ducks harder under the voices.
+    mixenv = "MUSIC_VOL=0.10 DUCK_THRESH=0.02 DUCK_RATIO=6 " if WEEKEND else ""
+    sh(f"{mixenv}bash {ROOT}/tools/mix.sh {tmp}/voice.wav {tmp}/bgm.wav {mp3}")
     dur = float(subprocess.check_output(f"ffprobe -v error -show_entries format=duration -of csv=p=0 {mp3}", shell=True))
     log(f"wrote {mp3}: {dur/60:.1f} min, engines: {sorted(engine_used)}")
     if not test:
