@@ -1,0 +1,24 @@
+fact-check: 51 claims checked by independent agent; 49 supported, 0 corrected, 2 removed, 0 copied lines rewritten
+2026-12-19: 7 blocks, 126 turns
+planned Gemini requests: 8
+gemini interactions/gemini-3.8-flash-tts HTTP 503: {"error":{"message":"gemini-3.8-flash-tts is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.","code":"service_unavailable"}}
+gemini interactions/gemini-3.8-flash-tts HTTP 503: {"error":{"message":"gemini-3.8-flash-tts is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.","code":"service_unavailable"}}
+gemini interactions/gemini-3.8-flash-tts HTTP 503: {"error":{"message":"gemini-3.8-flash-tts is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.","code":"service_unavailable"}}
+gemini generateContent/gemini-3.8-flash-tts HTTP 400: {
+  "error": {
+    "code": 400,
+    "message": "Multi-speaker generation requests must specify speech_metadata.speaker for each text part in the contents.",
+    "status": "INVALID_ARGUMENT"
+  }
+}
+
+gemini ok via generateContent/gemini-3.1-flash-tts-preview: 271.3s
+gemini ok via generateContent/gemini-3.1-flash-tts-preview: 272.2s
+gemini ok via generateContent/gemini-3.1-flash-tts-preview: 51.3s
+gemini ok via generateContent/gemini-3.1-flash-tts-preview: 263.9s
+gemini ok via generateContent/gemini-3.1-flash-tts-preview: 141.9s
+gemini ok via generateContent/gemini-3.1-flash-tts-preview: 252.6s
+gemini ok via generateContent/gemini-3.1-flash-tts-preview: 45.1s
+gemini ok via generateContent/gemini-3.1-flash-tts-preview: 153.1s
+wrote /home/runner/work/VL-Daily-News/VL-Daily-News/episodes/2026-12-19.mp3: 24.5 min, engines: ['gemini']
+feed rebuilt with 9 episodes
