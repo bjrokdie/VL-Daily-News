@@ -98,7 +98,7 @@ jobs:
         run: |
           git config user.name "vl-daily-news-bot"
           git config user.email "actions@users.noreply.github.com"
-          for d in episodes feed.xml logs tests; do [ -e "$d" ] && git add -A "$d"; done
+          for d in episodes feed.xml logs tests held; do [ -e "$d" ] && git add -A "$d"; done
           git diff --cached --quiet && exit 0
           git commit -m "Build $(echo ${{ steps.find.outputs.scripts }} | xargs -n1 basename | tr '\n' ' ')"
           for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

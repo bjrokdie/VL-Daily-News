@@ -1,0 +1,35 @@
+name: Release held episode
+
+# An episode is held (built, but kept out of the feed) when its voices came from a fallback model.
+# Run this to publish it as it is.
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Episode date, e.g. 2026-12-22"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-episode
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q numpy soundfile
+      - run: python tools/release_held.py "${{ github.event.inputs.date }}"
+      - name: Commit and push
+        run: |
+          git config user.name "vl-daily-news-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A episodes feed.xml held
+          git commit -m "Release held episode ${{ github.event.inputs.date }}"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

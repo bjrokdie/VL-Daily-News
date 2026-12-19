@@ -302,9 +302,12 @@ def main(script):
     sf.write(f"{tmp}/voice.wav", np.concatenate(voice), SR)
     # keep the voice track (uploaded as a workflow artifact) so the mix can be redone without new TTS requests
     sf.write(os.path.join(tmp, f"{name}-voice.flac"), np.concatenate(voice), SR)
-    outdir = os.path.join(ROOT, "tests" if test else "episodes"); os.makedirs(outdir, exist_ok=True)
+    # Voices that sound different are something listeners notice, so such an episode is HELD: built into held/,
+    # kept out of the feed, and the owner is alerted. Publish it with the "Release held episode" workflow.
+    hold = bool(VOICE_CHANGED) and not test and os.environ.get("PUBLISH_ANYWAY", "") != "1"
+    outdir = os.path.join(ROOT, "tests" if test else ("held" if hold else "episodes")); os.makedirs(outdir, exist_ok=True)
     mp3 = os.path.join(outdir, f"{name}.mp3")
-    if not test:  # a remake of an existing day gets a new file name, so podcast apps treat it as a new episode
+    if not test and not hold:  # a remake of an existing day gets a new file name, so podcast apps treat it as a new episode
         old = sorted(f for f in os.listdir(outdir) if f.startswith(name) and f.endswith(".mp3"))
         if old:
             mp3 = os.path.join(outdir, f"{name}-v{len(old) + 1}.mp3")
@@ -320,8 +323,12 @@ def main(script):
         if WEEKEND:
             entry.update(kind="weekend", title=side.get("title", ""), host=side.get("host", ""),
                          guest=[v[0] for k, v in SPEAKERS.items() if k not in ("MAYA", "LEO")])
-        publish(name, mp3, entry)
-    write_alert(name, test)
+        if hold:
+            json.dump(entry, open(os.path.join(outdir, f"{name}.json"), "w"), indent=1)
+            log(f"HELD: voices came from {', '.join(VOICE_CHANGED)} instead of the normal voice; not published")
+        else:
+            publish(name, mp3, entry)
+    write_alert(name, test, hold)
     os.makedirs(os.path.join(ROOT, "logs"), exist_ok=True)
     open(os.path.join(ROOT, "logs", f"{name}.log"), "w").write("\n".join(LOG) + "\n")
 
@@ -333,18 +340,22 @@ def publish(name, mp3, entry):
     prune(meta); json.dump(meta, open(meta_p, "w"), indent=1)
     build_feed(meta)
 
-def write_alert(name, test):
+def write_alert(name, test, hold=False):
     """Voices that sound different are something listeners notice, so when any part of the episode was read by
     something other than the normal voice model, write /tmp/ep/alert.md; the workflow turns it into a GitHub
     issue, which GitHub emails to the repo owner. (Errors that a retry recovered from don't alert.)"""
     if not VOICE_CHANGED: return
     from collections import Counter
-    lines = [f"Episode **{name}**" + (" (test)" if test else "") + " was published with **different voices**.", "",
+    lines = [f"Episode **{name}**" + (" (test)" if test else "") + (" was **held, not published**: its voices changed."
+             if hold else " was published with **different voices**."), "",
              f"- The normal voice model failed, so it used: {', '.join(VOICE_CHANGED)}.",
              "- Errors before the fallback: " + ("; ".join(f"{k} ×{n}" for k, n in Counter(PROBLEMS).items()) or "none logged"),
              "- To redo it with the normal voices, rebuild it once the daily voice limit resets."]
+    if hold:
+        lines += [f"- To publish it as it is, run the **Release held episode** workflow (Actions tab) with `{name}`. "
+                  f"You can listen first: held/{name}.mp3 in the repo."]
     os.makedirs("/tmp/ep", exist_ok=True)
-    open("/tmp/ep/alert-title.txt", "w").write(f"{name}: voices changed")
+    open("/tmp/ep/alert-title.txt", "w").write(f"Held: {name} — voices changed" if hold else f"{name}: voices changed")
     open("/tmp/ep/alert.md", "w").write("\n".join(lines) + "\n")
 
 KEEP_DAYS = 30  # episodes older than this many days are removed from episodes/ and the feed
