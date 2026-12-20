@@ -1,0 +1,133 @@
+MAYA: Hey, good morning, Denver! It's Sunday, December twentieth, and this is Mile High News Daily, with a weekend catch-up on everything since Friday morning. I'm Maya.
+LEO: And I'm Leo. Maya, I wore shorts to get the mail yesterday. In December. Tell me I can do it again.
+MAYA: Today, yes. Highs in the low to mid sixties around the metro. But enjoy it carefully, because there's a Fire Weather Watch for metro Denver, Boulder County and the eastern plains.
+LEO: Fire weather? It's almost Christmas.
+MAYA: I know. Dry air, humidity in the teens, and gusts of thirty to fifty miles an hour, with the worst wind on Monday. Out in the foothills, isolated gusts could hit eighty or ninety.
+LEO: That's not wind, that's a leaf blower with ambition.
+MAYA: <laugh> Then Monday evening an Arctic front crashes in. Tuesday, Denver gets anywhere from a trace to two inches of snow, maybe two to four on the south and west sides, three to eight in the mountains. Highs Tuesday only in the upper twenties to low thirties, and Wednesday morning starts in the single digits or teens.
+LEO: Sixty to single digits in about forty eight hours. Very on brand.
+MAYA: One practical note: if you're driving I-70 for the holidays, Tuesday into early Wednesday looks like the roughest stretch. The good news? Christmas Day is back to the low fifties.
+LEO: Here's what's coming up. The FCC hit pause on Verizon pulling the plug on old copper phone lines, and a whistleblower says an AI tool is confusing air traffic controllers.
+MAYA: Stocks had their best week in a while, and oil is climbing again. Plus, New York's governor vetoed a ban on "surveillance pricing," and Denver's Broncos stadium plan cleared a money hurdle.
+===
+MAYA: Let's start with tech, and with a story that had a deadline of literally today. Verizon wants to retire its old copper landlines in nine states plus the DC area, and that request was set to be approved automatically on December twentieth.
+LEO: Automatically? Like, if nobody says anything, it just happens?
+MAYA: That's how this process works. But on Friday, the FCC pulled it off the automatic track and said it needs more time to review. And it was careful to say this is not a decision on the merits.
+LEO: Which states are we talking?
+MAYA: California, Connecticut, Illinois, Maryland, Massachusetts, Michigan, New York, Pennsylvania and West Virginia, plus DC. Verizon says about seven hundred fifty thousand homes and businesses in those areas still use the old-style phone service.
+LEO: Seven hundred fifty thousand. That's more than I would have guessed. Who still has a copper landline in twenty twenty six?
+MAYA: Your grandma, a lot of rural folks, alarm systems, elevator phones, fax machines in doctor's offices…
+LEO: The fax machine. The cockroach of office technology. It'll outlive us all. <laugh>
+MAYA: Verizon's pitch is that customers move to phone service running over its cell or fiber networks, for about twenty to thirty dollars a month, with a two-year price lock. And it says it won't pull copper where the replacement doesn't work well enough.
+LEO: But the worry is the "doesn't work well enough" part, right?
+MAYA: Exactly. Massachusetts Governor Maura Healey asked the FCC to block it, pointing to spotty cell coverage and missing broadband in places like rural western Massachusetts.
+LEO: Here's my skeptic take, though. Copper is ancient. Maintaining it costs a fortune. At some point you've got to let it go.
+MAYA: And that's a fair point. My read is that this is a pause, not a no. Back in September, the FCC paused the same request for nine other states, then approved it about two months later. So I'd expect the same pattern here, maybe with more promises attached.
+LEO: Got it. Fewer dial tones, more fine print.
+MAYA: Now, sticking with things that are supposed to just work. Friday evening, LAX had a ground stop after a partial radar outage at the regional approach control center down in San Diego.
+LEO: The week before Christmas. Of course.
+MAYA: The stop ran from six eleven to seven twenty nine that evening, about an hour and eighteen minutes, and it didn't hit every flight. Some planes were still taking off and landing during it.
+LEO: An hour and change isn't a catastrophe. But it's another reminder of how fragile the air traffic system feels right now.
+MAYA: And that's a nice bridge to our AI story, because it's also about air traffic. NPR reported a whistleblower complaint about an AI tool the FAA just rolled out.
+LEO: Oh no. Please tell me the robot isn't flying the plane.
+MAYA: Nobody's flying anything with it. It's called SMART, built by a company called Air Space Intelligence, and it suggests more efficient flight routes. It started in the Washington DC airspace in September and went nationwide on November tenth.
+LEO: And the whistleblower is?
+MAYA: Michael Rejent, who's worked in air traffic at the FAA for more than a decade and is now a traffic management specialist at its command center in Virginia. In a letter to Congress, he says the rushed rollout has left controllers confused and frustrated about what to do with the tool's suggested routes.
+LEO: Confused how?
+MAYA: The suggestions pass through several layers before reaching the people actually handling planes, so it's not always clear who owns the decision. He cites four cases where controllers had to ask for clarification or override it, including two departures out of Fort Lauderdale that would've been routed into airspace with a weather advisory.
+LEO: Okay, that one's a little scary.
+MAYA: It got caught, which is the point of having humans in the loop. But the letter warns the risk of a serious incident goes up. FAA Administrator Bryan Bedford has backed the system strongly, and he's said, quote, "No one's complained about safety."
+LEO: I'll be honest, I have mixed feelings. The air traffic system badly needs modernizing. You can't just keep running it on hope and paper strips.
+MAYA: Totally. And here's how I see it: the question isn't AI or no AI. It's whether the people using the tool trust it and understand it. A recommendation nobody's sure how to handle can add work instead of saving it. Also worth noting, this is a twelve-year contract worth eight hundred seventy five million dollars, so this tool isn't going anywhere.
+LEO: What would you watch, then?
+MAYA: Whether Congress asks for a hearing, and whether the FAA changes how those route suggestions get handed down. If controllers keep overriding it, that's data too.
+===
+LEO: Let's talk money. Maya, I checked my retirement account Friday night for the first time in a month, and I didn't wince.
+MAYA: <laugh> That's growth. Friday was the third winning day in a row. The S and P five hundred rose one and a half percent to seven thousand three hundred one. The Dow gained about six hundred points, or one point two percent, to forty nine thousand five hundred seventy five. And the Nasdaq climbed one point nine percent.
+LEO: And for the whole week?
+MAYA: The S and P was up three point three percent, its first weekly gain in three weeks. The Nasdaq jumped five and a half percent, and it climbed back out of what traders call correction territory. For the year, the S and P is now up about six point seven percent.
+LEO: Not bad for a year that felt like a rollercoaster with no seatbelts.
+MAYA: Now, not everyone joined the party. Micron fell more than six percent Friday, even though it beat profit and revenue estimates. Its CEO pointed to weakening demand for a type of storage memory called NAND, citing things like export licensing and softer consumer demand.
+LEO: Wait, they beat estimates and still dropped six percent? That's like getting an A minus and being grounded.
+MAYA: Kind of. The stock had more than tripled this year, so the bar was sky high. Nike also slid after weaker results, and it now expects revenue to fall for the full fiscal year.
+LEO: Who had a good day?
+MAYA: Cruise lines. Carnival said people are booking trips further out, with reservations stretching into twenty twenty eight, and it raised its dividend by a third. Rivals Royal Caribbean and Norwegian rose with it.
+LEO: People are booking cruises two years out. I can't plan dinner two days out.
+MAYA: And then there's the big AI name. Anthropic shares jumped more than twelve percent Friday, and the company closed above two trillion dollars in market value for the first time. It only went public on November nineteenth, and it joins the Nasdaq one hundred when trading opens Monday.
+LEO: Why does the index part matter?
+MAYA: Because a lot of funds track that index automatically, so they have to own the shares once a company is added. That's a mechanical buyer, not an opinion. Some of Friday's move was also part of a broader bounce in tech stocks that had been beaten up over AI worries.
+LEO: My skeptic hat says two trillion for a company that's been public a month is a lot of hope priced in.
+MAYA: And bulls would say it reflects how fast the business is growing. We're not picking a side on that one. What I'd note is how much the whole market now swings on a handful of AI names, which cuts both ways.
+LEO: Bonds and oil?
+MAYA: The ten-year Treasury yield was hovering just under five percent, around four point nine eight Friday morning. Oil is the one to watch. Brent crude settled at about ninety dollars a barrel, up five and a half percent for the week. Iran hit at least eight oil tankers on Thursday, the most in a single day since the war began in late February.
+LEO: Oof. That's the kind of thing that shows up at the gas pump.
+MAYA: It can. Though analysts noted that, so far, actual oil supply hasn't been seriously disrupted; it's the fear of disruption doing the work. Gold, meanwhile, fell almost two percent Friday to around three thousand seven hundred fourteen dollars an ounce.
+LEO: And this week?
+MAYA: Short and sleepy, in theory. Markets close early Thursday, Christmas Eve, and they're shut on Christmas Day. But Wednesday packs a punch: the Fed's favorite inflation gauge for November, plus the final read on third-quarter growth, which is expected to confirm four point three percent.
+===
+LEO: Which takes us right into the economy. Maya, the Fed is in hiking mode. Remind me how we got here.
+MAYA: Last week, the Fed voted unanimously to raise rates by a quarter point, its second increase this year. And officials' median projection pencils in two more hikes next year.
+LEO: Two more. Great. My mortgage dreams are filing for a leave of absence.
+MAYA: <laugh> And it may not stop at two. Cleveland Fed President Beth Hammack said Thursday that rates will likely need to go up "a few more times" in twenty twenty seven. Her words: "Bringing inflation down is my top priority."
+LEO: What's she worried about, specifically?
+MAYA: Something she calls an inflationary mindset. Basically, if prices stay high long enough, people and businesses start expecting it, and they build it into wages and prices. She says that hasn't taken hold yet, but the risk grows the longer this drags on.
+LEO: Here's the counterpoint I hear a lot, though. A big chunk of this inflation is oil and the war. Raising rates doesn't make tankers safer.
+MAYA: That's a real debate among economists. Rates can't fix a supply shock. But the Fed's argument is that it's trying to stop that shock from spreading into everything else. And there's a small bright spot: a University of Michigan survey Friday showed consumer sentiment improved from a month earlier, and people's one-year inflation expectations eased.
+LEO: A little less gloomy, but still not great.
+MAYA: Right, it's still below where it was before the war pushed up oil and prices. So if Wednesday's inflation report comes in soft, the forecast is flat for November, that would help the case that the hikes are working.
+LEO: Now, there was a big trade headline Friday, too.
+MAYA: Yes. President Trump met South Korean President Lee Jae-myung at Mar-a-Lago, and he tied the future of US troops in South Korea to the trade gap. He suggested that if a deal can't be reached, the troops might have to leave.
+LEO: How big is the trade gap, actually?
+MAYA: Trump cited ninety billion dollars. Census figures show a goods deficit of about eighty one point seven billion in the first ten months of this year, up from fifty six and a half billion for all of last year. A lot of that increase comes from semiconductor imports.
+LEO: The chips again. Everything this year comes back to chips.
+MAYA: It really does. And a quick fact check on one number: Trump put the troop presence at about forty five thousand, but the actual figure is about twenty eight thousand five hundred. South Korea pays roughly one point one billion dollars toward those costs this year.
+LEO: And Seoul's reaction?
+MAYA: Officials there described it as pressure about trade, not a change in security policy. They offered to follow through on existing investments, expand chip investment in the US, and buy more American oil and gas. No troops were cut, and no new deal was announced.
+LEO: What's the takeaway for someone here in Denver?
+MAYA: There are a couple of views. Supporters see this as hardball that gets better terms for American workers. Critics worry that mixing security and trade adds uncertainty for businesses and allies. We won't settle that one. What I'd watch is whether it turns into new tariffs or chip investment announcements, because those are what actually show up in prices and jobs.
+===
+LEO: E-commerce time, and this one's been getting passed around online. New York's governor vetoed a ban on what's called "surveillance pricing."
+MAYA: Let's define it, because the name sounds like a spy movie. Surveillance pricing is when a company uses what it knows about you, your browsing, your location, your history, to show you a different price than the next person for the exact same thing.
+LEO: Like, if my phone knows I'm desperate for a ride at two in the morning, the price goes up?
+MAYA: That's the fear. The bill, called the One Fair Price Act, would have stopped businesses from using your personal data to charge you a different price for the same product or service. Governor Kathy Hochul vetoed it Saturday.
+LEO: Why? It sounds pretty popular.
+MAYA: Her argument is that it was written too broadly, and could wipe out personalized deals people actually like, loyalty rewards, coupons, teacher and veteran discounts. In her veto message she wrote, "Not all personalization is predatory." The state's main business group praised the veto.
+LEO: Okay, I'll argue her side for a second. I LOVE my coffee app's free drink on my birthday. That's personalized pricing, technically.
+MAYA: <laugh> It is. And the other side says that's exactly the loophole: a "discount" for one person can be a markup for everyone else. The bill's sponsors and New York's attorney general say they'll bring a new version back in January. And New York City passed its own ban earlier this month, which the veto doesn't touch.
+LEO: Which means for New Yorkers, it's not over.
+MAYA: Not at all. My read: this fight is coming to every state, Colorado included, because the tech to price person by person keeps getting cheaper. The real question is where you draw the line between a perk and a penalty.
+LEO: Meanwhile, the old-fashioned kind of shopping. Yesterday was Super Saturday, the last Saturday before Christmas.
+MAYA: And the National Retail Federation expected a record one hundred seventy three point eight million people to shop, up from about one hundred fifty nine million last year. About a quarter planned to shop online only, nearly three in ten in stores only, and almost half planned to do both.
+LEO: I was in the "both" group. I bought a gift online while standing in a store line. Peak multitasking.
+MAYA: The NRF says it's less of a mad scramble this year, since Christmas falls almost a week after Super Saturday, and plenty of people were already about halfway done by early December. Overall, the group expects holiday spending above one trillion dollars for November and December.
+LEO: One trillion. And yet I still have no idea what to get my brother.
+===
+MAYA: Let's head home to Colorado. First, a quick follow-up on the wind, because it matters for more than your patio umbrella. Xcel Energy is preparing for possible targeted power shutoffs on Monday in Boulder and parts of Jefferson County because of the fire risk.
+LEO: Possible, not definite?
+MAYA: Right, no decision yet. But if you're in those areas, charge your phone and maybe your laptop tonight. Monday is the day to watch.
+LEO: Noted. Now, the Broncos. Their new stadium plan moved forward this week.
+MAYA: It did. On Thursday, the Denver Urban Renewal Authority quickly approved a plan to use what's called tax increment financing for Burnham Yard, the old railyard where the team wants to build a stadium and a whole new neighborhood.
+LEO: Explain tax increment financing like I'm a guy who just bought a gift in a checkout line.
+MAYA: Ha. When a property gets developed, it brings in more local tax money than it did before. With this deal, part of that extra tax money, over twenty five years, would go back to the Broncos to repay them for certain public-type costs, things like a light rail station, roads, parks, water and sewer, and environmental cleanup. And the team has to pay for that work up front.
+LEO: How much are we talking?
+MAYA: That's the open question. Councilmember Shontel Lewis said the team is asking for five hundred seventy five million dollars in this kind of financing over time. City and team officials have pushed back on that number, and the final amount isn't clear yet.
+LEO: Here's the thing people in Denver always argue about. Should public money, even future tax money, help a billionaire-owned team?
+MAYA: And there are good points on both sides. Supporters say a railyard full of contamination doesn't fix itself, and this pays for infrastructure the public keeps. Skeptics say that future tax money could go to other city needs. What I'd watch: the Denver Planning Board takes it up in January, then it may go to City Council, and the team is negotiating a community benefits agreement.
+LEO: Not a done deal, then.
+MAYA: Not yet. Next, Governor Jared Polis is getting ready to hand the keys to Governor-elect Phil Weiser, and he sat down for an exit interview with Colorado Politics.
+LEO: What's he proudest of?
+MAYA: Education, mostly. Colorado went from twenty seventh to third nationally in preschool enrollment, and the high school graduation rate rose from about eighty point four to eighty five point six percent during his time. But he admits housing affordability is not solved.
+LEO: Anyone who's looked at a Denver rent listing could've told him that.
+MAYA: <short pause> His summary of politics was pretty short: "You say what you're going to do, and then you do it."
+LEO: Simple advice. Harder in practice.
+MAYA: And one jobs note. Colorado's annual Talent Pipeline Report is out, and it lists one hundred seventy seven "top jobs," meaning occupations with strong growth, lots of openings and good pay. Twenty eight of them are in health care.
+LEO: Meaning the robots haven't taken over the hospital yet.
+MAYA: Not yet. If you're thinking about a career change in the new year, health care keeps coming up as a safe bet in these reports.
+===
+LEO: That's the weekend catch-up. Maya, give me the three big ones.
+MAYA: One: the FCC paused Verizon's copper landline shutdown in nine states plus DC. My takeaway: it's a delay, not a defeat, so if you rely on a landline, keep an eye on your mail.
+LEO: Two: stocks had their best week in a while, with Anthropic topping two trillion dollars and joining the Nasdaq one hundred tomorrow. My takeaway: a short holiday week, but Wednesday's inflation report could move things.
+MAYA: Three: New York's surveillance pricing ban got vetoed, but the fight isn't over. My takeaway: expect this debate to land in Colorado sooner or later.
+LEO: And keep your phone charged Monday, and maybe pack a scraper for Tuesday.
+MAYA: Sixty degrees today, single digits by Wednesday morning. Enjoy the sunshine while it lasts. Thanks for listening to Mile High News Daily. I'm Maya.
+LEO: And I'm Leo. We'll see you tomorrow morning. Stay warm, and stay safe out there!

@@ -1,0 +1,32 @@
+{"checker": "independent agent", "checked": 57, "supported": 55,
+ "corrected": [
+  {"claim": "Michael Rejent described as a controller now at the FAA command center", "fix": "Described as having worked in air traffic at the FAA for over a decade, now a traffic management specialist at its command center in Virginia", "source": "https://www.opb.org/article/2026/12/18/whistleblower-warns-faas-hasty-rollout-of-ai-tool-puts-flying-public-at-risk/"},
+  {"claim": "NRF Super Saturday: 'close to a third' stores only; almost half 'did' both", "fix": "'nearly three in ten' stores only (29%); almost half 'planned to do' both (46%)", "source": "https://chaindrugreview.com/nrf-projects-record-173-8-million-shoppers-on-super-saturday/"}
+ ],
+ "removed": [],
+ "rewritten_copied": 0,
+ "sources": [
+  "https://denver7.com/weather/denver-weather/mild-sunday-weather-will-give-way-to-wind-and-snow-this-week-for-colorado",
+  "https://www.cbsnews.com/colorado/news/damaging-winds-arctic-cold-and-snow-could-disrupt-christmas-travel-across-colorado/",
+  "https://www.yahoo.com/news/us/articles/fcc-pauses-verizons-copper-landline-233209715.html",
+  "https://www.wamc.org/news/2026-12-20/fcc-halts-verizon-landline-retirement-for-9-states",
+  "https://www.yahoo.com/news/us/articles/pause-fcc-lets-verizon-remove-223117605.html",
+  "https://abc7.com/post/lax-ground-stop-partial-radar-outage-prompts-faa-issue-los-angeles-international-airport/20177229/",
+  "https://www.opb.org/article/2026/12/18/whistleblower-warns-faas-hasty-rollout-of-ai-tool-puts-flying-public-at-risk/",
+  "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/",
+  "https://www.adn.com/business-economy/2026/12/18/stocks-rise-toward-finish-of-their-first-winning-week-in-last-3/",
+  "https://finviz.com/news/435352/dow-adds-600-points-as-stocks-secure-weekly-wins",
+  "https://finance.yahoo.com/technology/ai/articles/anthropic-jumps-12-closes-above-230814410.html",
+  "https://stockanalysis.com/news/anthropic-closes-above-2-trillion-market-cap/",
+  "https://www.thenationalnews.com/business/energy/2026/12/19/oil-prices-post-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/",
+  "https://tradingeconomics.com/articles/12182026183700.htm",
+  "https://finance.yahoo.com/economy/policy/articles/fed-hammack-says-few-more-124836544.html",
+  "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs",
+  "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+  "https://longisland.news12.com/2026/12/19/gov-kathy-hochul-plans-to-veto-new-yorks-one-fair-price-act/hYY3tZVhtbiFhsQVFxOIU",
+  "https://particle.news/story/hochul-vetoes-state-ban-on-surveillance-pricing",
+  "https://chaindrugreview.com/nrf-projects-record-173-8-million-shoppers-on-super-saturday/",
+  "https://denverite.com/2026/12/17/broncos-tax-funding-moves-forward/",
+  "https://www.coloradopolitics.com/2026/12/19/gov-jared-polis-reflects-on-victories-setbacks-and-his-legacy/",
+  "https://coloradobiz.com/colorado-identifies-177-high-demand-jobs-in-annual-workforce-report/"
+ ]}
