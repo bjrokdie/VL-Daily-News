@@ -1,0 +1,11 @@
+fact-check: 57 claims checked by independent agent; 55 supported, 2 corrected, 0 removed, 0 copied lines rewritten
+test-weekday-sample: 7 blocks, 127 turns
+planned Gemini requests: 7
+gemini ok via interactions/gemini-3.8-flash-tts: 99.0s
+gemini ok via interactions/gemini-3.8-flash-tts: 233.2s
+gemini ok via interactions/gemini-3.8-flash-tts: 32.7s
+gemini ok via interactions/gemini-3.8-flash-tts: 204.7s
+gemini ok via interactions/gemini-3.8-flash-tts: 197.4s
+gemini ok via interactions/gemini-3.8-flash-tts: 138.6s
+gemini ok via interactions/gemini-3.8-flash-tts: 224.8s
+wrote /home/runner/work/VL-Daily-News/VL-Daily-News/tests/test-weekday-sample.mp3: 19.1 min, engines: ['gemini']
