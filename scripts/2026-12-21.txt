@@ -1,0 +1,125 @@
+MAYA: Hey, good morning, Denver! It's Monday, December twenty first, and this is Mile High News Daily. I'm Maya.
+LEO: And I'm Leo. It's the Monday catch-up, so we're covering everything since Friday morning's show. Plus, fun fact, it's officially the first day of winter.
+MAYA: Which Denver is celebrating with... a high in the sixties. Forecasters say we could get close to the record for the date, which is sixty seven.
+LEO: Classic. Winter starts and we break out the shorts.
+MAYA: Don't get too comfy. There's a Red Flag Warning for the metro from ten this morning until six tonight. Southwest winds fifteen to thirty miles an hour, gusts up to fifty, and humidity down in the teens. So nothing that throws a spark outdoors today, please.
+LEO: And then the whiplash?
+MAYA: Then the whiplash. A cold front rolls in tonight, the mountains are under a winter weather advisory, and the metro looks like about an inch of snow, mostly Tuesday morning. The mountains get more. Wednesday, highs only in the twenties, and Christmas Eve morning could have wind chills near zero.
+LEO: Sixties to twenties in two days. Pack the sunscreen AND the scraper. Coming up: the Senate just passed a stack of chip export bills after a wild week for Nvidia...
+MAYA: ...regulators hit pause on a plan to shut off old copper landlines for about three quarters of a million homes and businesses...
+LEO: ...and here at home, Xcel is cutting power to nearly twelve thousand customers in the foothills this morning because of that wind. Let's go.
+===
+MAYA: Tech first, and we start in Washington, where the Senate did something it rarely does: agreed on something, overnight, with nobody objecting.
+LEO: Bipartisan at two in the morning. A true Christmas miracle.
+MAYA: <laugh> Pretty much. Three bills passed without objection in an overnight session into Sunday. One, the Chip Security Act, would require advanced chips headed overseas to have some kind of location verification, so the US can tell if they end up somewhere they shouldn't. Then there's the AI Overwatch Act: it makes it harder to sell the most powerful AI chips into China and a handful of other places, and it lets Congress weigh in on those calls. And the third, the MATCH Act, pushes US allies to line up their own restrictions on chipmaking equipment.
+LEO: And this is all because of the Nvidia mess, right? Because I've been seeing that everywhere online.
+MAYA: That's the backdrop. Nvidia's most advanced chips turned up in China despite US restrictions, and that sparked a widening congressional investigation. CEO Jensen Huang was questioned in hearings earlier this month, and the reporting since has gotten personal and messy, including a relationship with an executive at a company that bought billions of dollars of Nvidia chips. Lawmakers have raised concerns about chips being diverted. To be clear, that's what's been alleged and reported. The investigation is still going.
+LEO: It's been all over my feeds, and honestly it reads like a soap opera. But the serious question is how chips that powerful just... wander off.
+MAYA: Which is exactly the question the Chip Security Act is trying to answer. Senator Elizabeth Warren called passing these bills "a critical step forward," and Republican Pete Ricketts was on the same side. Now it's the House's turn, and a vote is expected as soon as today, right before Congress leaves for the holidays.
+LEO: And if they don't get to it?
+MAYA: Then it's back to square one in January, with a new Congress. So the clock really matters this week. And it's not just a US story. The Netherlands and the European Union have pushed back hard on the MATCH Act, because it leans on allies, and the big Dutch chip-equipment maker ASML would feel it.
+LEO: What's your read, then? Because Nvidia and Micron were actually up in early trading this morning, which feels backwards.
+MAYA: My read is that markets would rather have clear rules than a scandal that never ends. Rules on paper are something you can plan around. Here's what I'd watch: whether the House passes these as written, and whether Beijing answers with its own moves. A tit-for-tat on chips is the real risk.
+LEO: I'll push back a little. Location tracking on chips sounds great in a press release, but smugglers are creative. I'm skeptical it stops anything big.
+MAYA: Fair. It raises the cost of cheating more than it ends it. Shifting gears, from chips to something way more old school: your landline.
+LEO: People still have those?
+MAYA: About seven hundred fifty thousand homes and businesses on Verizon's legacy phone service do, in the areas we're talking about. Verizon asked the FCC for permission to retire its old copper landline network in a bunch of places, including California, New York, Pennsylvania, Illinois, Michigan, Massachusetts and Washington, DC. That request was going to be approved automatically on Sunday. On Friday, the FCC pulled the automatic approval and said it needs more time to review.
+LEO: Wait, it's dead?
+MAYA: Not dead, paused. The FCC was clear this isn't a final call. And there's a pattern here: the agency paused a similar Verizon plan for nine other states back in September, then approved it about two months later.
+LEO: What do people actually get if the copper goes away?
+MAYA: Verizon says it would move them to service over its cellular and fiber networks, at twenty to thirty dollars a month, with a two-year price lock, and it says it won't pull the copper where the replacement doesn't work well enough. The pushback is mostly rural folks who say their cell signal is too unreliable to depend on. The governor of Massachusetts urged the FCC to block it for exactly that reason.
+LEO: That's the part that gets me. For a lot of older folks, that landline is the one thing that works when the power's out.
+MAYA: Right, and that ties into a bigger shift. Same company, different piece: Frontier, which Verizon now owns, says it'll end pay TV service in California after March eighth, and it's pointing customers to streaming options like YouTube TV.
+LEO: So the copper phone goes, the cable box goes, and everything rides on the internet connection.
+MAYA: That's the trend in one sentence. The way I see it, the old networks are expensive to keep alive, so carriers want out. The question regulators are wrestling with is who gets left behind. It is not a Colorado decision, but it is the playbook other states will see.
+LEO: Last tech story, and this one's a little bit of a horror movie. 1Password.
+MAYA: The password manager. They've now explained how their November breach happened, and it started with a fake job interview. A so-called recruiter reached out to one of their developers on LinkedIn about a job at a European fintech company. The developer downloaded a "coding challenge" onto a personal computer. It had malicious code in it.
+LEO: Oof. The take-home test was the trap.
+MAYA: Exactly the trap. From there, the attackers hopped over to the developer's work Linux machine, grabbed access tokens, got into private code, and even pushed bad code into production before 1Password caught it and rolled it back. They took names, email addresses, account IDs and some account recovery tokens from the US service.
+LEO: Hold on, the vaults. That's the whole point of a password manager.
+MAYA: 1Password says no encrypted vaults were stolen, and it found no sign anyone got into them. Its response: it's dropping Linux computers from its company fleet.
+LEO: The Linux crowd online is NOT happy about that, by the way. A lot of people are saying, don't blame the operating system, blame the missing security tools on that one machine.
+MAYA: And honestly, I'm with them on the lesson. My take is the scary part isn't Linux, it's how ordinary the bait was. A recruiter message, a coding test, the stuff every job hunter sees. If you get a breach email from any company this week, assume the phishing follow-up is coming, and never hand over a recovery code because an email asked nicely.
+===
+LEO: Alright, money time. Maya, how did Wall Street close out last week?
+MAYA: On a heater. Friday was a third straight up day. The S and P five hundred rose one and a half percent to seven thousand three hundred one. The Dow gained about six hundred points, or one point two percent, to just under forty nine thousand six hundred. And the Nasdaq jumped one point nine percent.
+LEO: And for the whole week?
+MAYA: The S and P was up three point three percent, the Nasdaq five and a half percent, the Dow one point two. That's after a really rough start to the month. The S and P is now up six point seven percent for the year.
+LEO: Six point seven. Honestly lower than I'd have guessed with all the AI hype.
+MAYA: It's been a bumpy year. Reuters points out the S and P is still more than six percent below its October record, and it's on track for a fourth straight monthly decline, which would be the first time that's happened at year end since nineteen forty one.
+LEO: Nineteen forty one! Now that's a stat.
+MAYA: One odd one Friday: Micron, the memory chipmaker, fell about six percent even after a record quarter, as its outlook didn't live up to the most bullish hopes. Cybersecurity names like CrowdStrike jumped close to six percent. And the ten year Treasury yield sat just under five percent, at four point nine eight.
+LEO: Which is why mortgages are still ugly.
+MAYA: Exactly why. Now this morning, futures are a little higher: S and P futures up about a third of a percent, Nasdaq futures up around six tenths, the Dow roughly flat. Alphabet is up more than three percent early after launching a new Gemini model on Friday.
+LEO: And today's the big Anthropic day, right? People are treating it like a holiday.
+MAYA: <laugh> It's a market holiday for index funds, anyway. Anthropic joins the Nasdaq one hundred before the open today. Its shares closed Friday at a record one hundred fifty five dollars, up almost thirteen percent that day, putting its value around two point one trillion dollars. It went public in November at eighty three dollars.
+LEO: So when it joins the index, every fund that tracks the Nasdaq one hundred has to buy it.
+MAYA: Right, and JPMorgan estimates that's roughly nineteen billion dollars of buying. Here's my read, and it's not a call on the stock: big index additions often see a lot of that buying priced in ahead of time. So whatever happens today, don't read too much into one session.
+LEO: Crypto?
+MAYA: Bitcoin's sliding, around forty five thousand three hundred this morning, down a bit over two percent. Gold is around three thousand six hundred sixty.
+LEO: And this is a short week, right?
+MAYA: Very short. Markets are closed Friday for Christmas, so trading thins out. Which brings up the famous Santa Claus rally: the stretch from this Thursday through early January. Since nineteen fifty, the S and P has gained about one point two percent on average in that window, according to the Stock Trader's Almanac.
+LEO: My take? After the year we've had, I'm not counting on Santa. He's been pretty unreliable.
+MAYA: Lots of seasonal patterns have flopped this year, so that's fair. The way I see it, Wednesday's inflation report matters way more than the calendar. Which is a perfect handoff.
+===
+LEO: The economy. Maya, I'm told Wednesday is the big one?
+MAYA: Wednesday's the big one. We get November's PCE report, the inflation gauge the Fed watches most closely, plus an updated look at third quarter GDP, and a consumer confidence reading this week. Economists polled by Reuters expect core PCE, which strips out food and energy, to be up three point three percent from a year earlier.
+LEO: And the Fed target is two.
+MAYA: Two percent, so we're well above it. That's why the Fed raised rates this month, a quarter point, to a range of four to four and a quarter percent. It was its second hike of the year, and markets are now pricing in about two more hikes in twenty twenty seven.
+LEO: Wait, so rates are going UP still? Everyone I know was hoping for cuts.
+MAYA: Up, at least for now. If Wednesday's number comes in hot, those bets on more hikes get stronger.
+LEO: Real-life question. What does that do to my car loan, my credit card, all that?
+MAYA: Credit card rates move pretty quickly with the Fed. Mortgage rates track that ten year yield we mentioned, which is near five percent. So borrowing stays expensive. My read: this is the stickiest part of the story. Inflation stuck in the threes is what keeps the Fed leaning toward hikes.
+LEO: And then there's oil, which is not helping.
+MAYA: Not at all. Brent crude, the global benchmark, was around ninety dollars a barrel this morning after jumping more than six percent last week. It's up about forty nine percent this year.
+LEO: Forty nine percent? Wow.
+MAYA: The driver is the Middle East. Iran has been widening its attacks on tankers and other ships near Iraq and the Strait of Hormuz, and over the weekend the Iran-backed Houthi rebels in Yemen struck a Saudi port on the Red Sea, according to the Saudi-led coalition. So far, producers have kept oil flowing near prewar levels, which is the one piece of good news.
+LEO: More fear than actual shortage, then?
+MAYA: Mostly, so far. One analyst put it nicely: the risk premium can come back into oil as fast as it leaves. And speculators piled in: big funds roughly tripled their bullish oil positions in mid-December.
+LEO: And for Colorado, that's gas prices right before holiday road trips.
+MAYA: That's the line from oil to your wallet. Here's what I'd watch: whether these attacks actually start cutting supply. If they do, energy costs feed straight into that inflation number, and the Fed has even less room.
+LEO: My counterpoint: oil has spiked and dropped a bunch of times this year. I'm not panicking at the pump yet.
+MAYA: That's reasonable. Both things can be true: no shortage yet, but a lot less cushion if something breaks.
+===
+MAYA: Shopping! We're officially in the final stretch. Leo, did you do Super Saturday?
+LEO: I did "stare at my cart and close the app" Saturday.
+MAYA: <laugh> Relatable. Super Saturday, the last Saturday before Christmas, was this past weekend, and the retail traffic tracker Sensormatic expected it to be the second-busiest shopping day of the season after Black Friday. Amazon was offering up to forty five percent off some last-minute gifts.
+LEO: But stuff costs more, right? I feel like I'm paying more for the same haul.
+MAYA: You are, in some categories. Overall inflation was three point seven percent in November, according to AP, but toys were up about eight point seven percent and jewelry about twelve and a half. One retail analyst, Marshal Cohen, put it perfectly: "There's a difference between shopping and buying."
+LEO: That's me! I shop. I do not buy.
+MAYA: That's the risk for retailers: big crowds, smaller baskets. Second story, and this one set off a LOT of argument online. New York's governor, Kathy Hochul, vetoed a statewide ban on what's called surveillance pricing.
+LEO: Explain that, because it sounds sinister.
+MAYA: It's when a company uses your personal data to guess how much you're willing to pay and charges you accordingly. So two people could see different prices for the same thing. The bill would have banned that. Hochul said she wants to protect people from exploitative practices, but that "honest businesses" should still be able to offer real savings.
+LEO: Meaning personalized discounts.
+MAYA: Right. She wanted a narrower bill: covering products but not things like Uber rides, and still allowing personalized discounts. Those talks fell apart. Twist: New York City passed its own ban on December twelfth, set to start in December twenty twenty seven, and with the state bill gone, the city version stays in place. Connecticut and New Jersey already signed their own versions this summer.
+LEO: People online are furious about this one. The general mood is, if the price depends on who's looking, how do I know I'm getting the real price?
+MAYA: And that's the heart of it. My take: the "discount" defense isn't crazy, since loyalty coupons are personalized pricing too. But the trust problem is real. If shoppers start assuming every price is a guess about them, that hurts the honest sellers most. Here's what I'd watch: more states copying Connecticut and New Jersey next session, and that could include Colorado.
+LEO: Quick practical tip for this week: if you shop with the same store's app logged in and logged out, compare. Just for fun.
+MAYA: Science! Love it.
+===
+LEO: Let's come home. Colorado and Denver. And we started with the wind, so let's finish with it.
+MAYA: Xcel Energy is doing a planned power shutoff today to keep power lines from sparking wildfires in this wind. About eleven thousand eight hundred customers, mostly in Boulder County with some in Jefferson County. It was set to start around seven this morning, with the most dangerous window running through about two this afternoon.
+LEO: How long will people be dark?
+MAYA: Xcel hasn't said when power comes back, and mountain communities could be out longer, since crews have to inspect the lines before turning things back on, and strong winds can ground the helicopters and drones they use. Also, Xcel has extra-sensitive settings on lines along the foothills and eastern plains through midweek, so even people outside the shutoff zone could lose power if something trips.
+LEO: And this comes up every year now. Last December was a mess, wasn't it?
+MAYA: Last December's shutoff hit at least a hundred sixty thousand customers, some for several days, and the governor criticized how Xcel communicated. This year's is far smaller and more targeted. And the background here is the Marshall fire, almost five years ago now. Xcel denied responsibility but agreed to pay more than six hundred forty million dollars last year to settle claims.
+LEO: I always hear two reactions to these. One is, thank you for being careful. The other is, wait, the plan is just... turning off the power every windy day?
+MAYA: And both reactions make sense. My read: shutoffs are the emergency brake while the long-term fixes get built. State regulators approved a nearly two billion dollar Xcel plan that includes burying power lines and upgrading equipment, and that takes years. Until then, expect more days like today. If you're in the zone, check Xcel's outage map, and if you rely on medical equipment, have a backup plan.
+LEO: Next up, some business news from Westminster.
+MAYA: Trimble, the big Westminster-based tech company that makes positioning and software tools for builders and engineers, sold its transportation and logistics business for two point two billion dollars to private equity buyers. Trimble says it's going to put its money and people into serving the construction market.
+LEO: Is that good or bad for jobs here?
+MAYA: The reporting doesn't spell out what changes for local staff, so I don't want to guess. My take is it's a focusing move. Trimble is betting that construction tech is where it grows, and a narrower company is usually easier for investors to value. What I'd watch is whether it makes more acquisitions in construction software, and whether those jobs land in Colorado.
+LEO: And then a jobs list that's more useful than most New Year's resolutions.
+MAYA: <laugh> The state's annual Talent Pipeline Report is out from the Colorado Workforce Development Council, and it lists one hundred seventy seven top jobs: roles with above-average growth, lots of openings every year, and good pay. Twenty eight of them are in health care alone.
+LEO: Twenty eight! So if you're thinking about a career switch...
+MAYA: Health care's the obvious lane. The way I see it, that number tells you where Colorado's pressure is: an aging population and a lot of open clinical roles. It's also a nice reminder that the jobs conversation isn't only about tech. Plenty of these are hands-on roles.
+LEO: My counterpoint: lists like this are great, but the training pipeline is the hard part. You can't become a nurse over winter break.
+MAYA: Totally. State officials use the report to shape legislation and workforce training programs. So if you're a student or a parent, it's worth a look.
+===
+LEO: That's the catch-up. Maya, quick recap?
+MAYA: One: the Senate passed three chip export bills overnight Sunday after the Nvidia controversy, and the House could vote as soon as today. My takeaway: clear rules beat an endless scandal.
+LEO: Two: the FCC paused Verizon's plan to retire old copper landlines for about three quarters of a million homes and businesses. My takeaway: before the old line goes, the new one has to actually work, especially in a storm.
+MAYA: And three: Xcel is cutting power to nearly twelve thousand customers in Boulder and Jefferson counties during today's high winds. Takeaway: expect more of these until the lines get hardened.
+LEO: And keep that winter gear by the door, because tonight the sixties turn into snow.
+MAYA: Stay safe in the wind, everybody, and enjoy the short week. I'm Maya.
+LEO: I'm Leo. This has been Mile High News Daily. See you tomorrow!
