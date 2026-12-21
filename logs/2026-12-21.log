@@ -1,0 +1,13 @@
+fact-check: 74 claims checked by independent agent; 66 supported, 0 corrected, 5 removed, 3 copied lines rewritten
+2026-12-21: 7 blocks, 119 turns
+planned Gemini requests: 7
+gemini ok via interactions/gemini-3.8-flash-tts: 82.7s
+gemini ok via interactions/gemini-3.8-flash-tts: 252.9s
+gemini ok via interactions/gemini-3.8-flash-tts: 110.5s
+gemini interactions/gemini-3.8-flash-tts HTTP 503: {"error":{"message":"gemini-3.8-flash-tts is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.","code":"service_unavailable"}}
+gemini ok via interactions/gemini-3.8-flash-tts: 182.1s
+gemini ok via interactions/gemini-3.8-flash-tts: 151.7s
+gemini ok via interactions/gemini-3.8-flash-tts: 149.4s
+gemini ok via interactions/gemini-3.8-flash-tts: 253.3s
+wrote /home/runner/work/VL-Daily-News/VL-Daily-News/episodes/2026-12-21.mp3: 20.0 min, engines: ['gemini']
+feed rebuilt with 9 episodes
