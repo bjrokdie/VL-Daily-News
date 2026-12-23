@@ -1,0 +1,32 @@
+{"checker": "independent agent", "checked": 60, "supported": 53,
+ "corrected": [
+  {"claim": "Wednesday high in the mid twenties", "fix": "Changed to 'a high only in the twenties' (NWS Dec 21 issuance said near 29; KDVR Dec 22 said mid-20s)", "source": "https://forecast.weather.gov/MapClick.php?textField1=39.7392&textField2=-104.9903"},
+  {"claim": "Thermometer says twenty five", "fix": "Changed to 'twenty something'", "source": "https://forecast.weather.gov/MapClick.php?textField1=39.7392&textField2=-104.9903"},
+  {"claim": "Anthropic stock took its worst beating since going public", "fix": "Changed to 'sank for a second straight day'", "source": "https://ceoeconomy.com/article/nyse-market-close-2026-12-22"}
+ ],
+ "removed": [],
+ "rewritten_copied": 4,
+ "sources": [
+  "https://www.yahoo.com/news/weather-news/articles/denver-weather-pinpoint-weather-alert-224242706.html",
+  "https://forecast.weather.gov/MapClick.php?textField1=39.7392&textField2=-104.9903",
+  "https://stocktwits.com/news-articles/markets/equity/anthropic-unveils-two-ai-models-amid-rising-criticism-over-claude-restrictions/cNdQlOsRaE1",
+  "https://www.thestar.com.my/tech/tech-news/2026/12/23/anthropic-unveils-ai-models-after-claude-restrictions-spark-criticism",
+  "https://theedgemalaysia.com/node/830621",
+  "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war",
+  "https://www.thestar.com.my/sport/football/2026/12/19/soccer-us-lawmakers-press-fifa-for-details-on-netflix-world-cup-deal",
+  "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london",
+  "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html",
+  "https://ceoeconomy.com/article/nyse-market-close-2026-12-22",
+  "https://tradingeconomics.com/united-states/stock-market/news/512127",
+  "https://www.inquirer.com/news/nation-world/house-unanimous-vote-export-control-advanced-computer-chips-nvidia-huang-lutnick-trump-20261221.html",
+  "https://stockanalysis.com/news/conference-board-consumer-confidence-december-2026/",
+  "https://thebostonreport.com/2026/12/22/november-pce-q3-gdp-preview/",
+  "https://admiralmarkets.com/analytics/traders-blog/us-pce-and-gdp-preview-23-december-2026",
+  "https://www.foxla.com/news/holiday-shipping-deadlines-2026",
+  "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record",
+  "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record",
+  "https://www.citybiz.co/article/950022/bae-systems-expands-colorado-operations-plans-to-hire-2000-employees-in-2027/",
+  "https://defence-industry.eu/bae-systems-buys-broomfield-office-building-and-plans-to-hire-about-2000-people-in-colorado/",
+  "https://www.denvergazette.com/2026/12/22/front-range-rail-board-forgoes-144-million-early-tax-start/",
+  "https://www.coloradopolitics.com/2026/12/22/polis-highlights-progress-on-three-colorado-housing-laws/"
+ ]}

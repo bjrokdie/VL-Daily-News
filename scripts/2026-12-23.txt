@@ -1,0 +1,121 @@
+MAYA: Hey, good morning, Denver! It's Wednesday, December twenty third, and this is Mile High News Daily. I'm Maya.
+LEO: And I'm Leo, currently wearing two pairs of socks, and I regret nothing.
+MAYA: Smart man, because today is the coldest day of the week. We're looking at a high only in the twenties, with gusty northwest winds blowing all day long. That puts the wind chill in the single digits and teens, morning to evening.
+LEO: The thermometer says twenty something, but my face is going to say ten.
+MAYA: Pretty much. The overnight lows dipped into the upper single digits to low teens around the city, and it's below zero in parts of the high country this morning. The good news is that it flips fast. Christmas Eve warms into the lower to middle forties with sunshine, and Christmas Day looks sunny and dry with a high right around fifty.
+LEO: A fifty degree Christmas. Very on brand for us. If you're scraping a windshield this morning, give yourself a few extra minutes.
+MAYA: Here's what's coming up. Anthropic's stock sank for a second straight day, right as people online are loudly arguing about the limits it put on its newest AI model.
+LEO: Plus, Americans just got a lot gloomier about the economy, and the Fed's favorite inflation gauge lands this morning.
+MAYA: And a big defense company plans to hire about two thousand people right here in the Denver suburbs. Let's get into it.
+===
+MAYA: Tech first, and the story lighting up Reddit and Hacker News this week is Anthropic. On Monday it launched two new models, Claude Opus five point six and Sonnet five point six, at the same prices as before.
+LEO: New models, same price. Sounds like a win. Where's the drama?
+MAYA: The drama started Friday. The company said its top model will now refuse outside users who want help with certain high risk work: large scale training of new AI models, optimizing them, and most cryptography research. Anthropic's argument is that bad actors could use that help to build unguarded AI systems or crack the encryption that protects the internet.
+LEO: And people online did not take that quietly.
+MAYA: Not at all. Dozens of AI researchers and industry leaders spent the weekend slamming the move, and some accused the company of protecting its turf, basically keeping rivals from using its model to build competing ones. Emily Dalton Smith, who leads Anthropic's safeguards product team, pushed back and told Bloomberg that unguarded access "could put many people at risk."
+LEO: And Wall Street had its own reaction.
+MAYA: It did. The stock joined the Nasdaq one hundred on Monday and fell as much as about eleven percent that day, snapping a six day winning streak of more than thirty percent. Then on Tuesday it dropped another seven point one seven percent, closing at about one hundred thirty seven dollars and eighty five cents.
+LEO: Oof. But there's a bigger backstory with the encryption piece, right? This didn't come out of nowhere.
+MAYA: Right, TechCrunch laid out the timeline. Early this month, the National Security Agency warned that AI could start solving hard math problems that matter for digital security. A few days later, OpenAI and Anthropic said their models had found previously unknown weaknesses in elliptic curve encryption, which is what a lot of websites and Bitcoin rely on. Then both companies limited high powered code breaking tools to a small group of insiders and the government. And nearly three hundred cryptographers signed an open letter asking them to reverse course.
+LEO: You've got the government on one side, academic researchers on the other, and AI companies stuck in the middle holding the keys.
+MAYA: That's how I see it. My read is that this is the moment AI labs stop being just software vendors and start acting like gatekeepers, deciding which research is allowed. Whether that's responsible or anti competitive depends a lot on who you ask.
+LEO: And here's my skeptic hat. When one company restricts its most powerful tool, and a rival like OpenAI, the same week, says it will let some partner companies use its own unreleased models, it's hard not to see a business angle in all of it.
+MAYA: That's fair, and it's exactly what people online are split on. What I'd watch next is whether those restrictions become an industry norm, or whether customers start walking to competitors with looser rules.
+LEO: Let's move off AI, because there's a streaming fight brewing over soccer. You remember Netflix grabbing the US rights to the twenty thirty and twenty thirty four men's World Cups?
+MAYA: How could I forget. It already has the women's World Cups in twenty twenty seven and twenty thirty one too.
+LEO: Well, three members of Congress, Sydney Kamlager-Dove, Maria Elvira Salazar and Troy Carter, have written to FIFA asking for the details. Their big question: will fans be able to watch matches without paying for a subscription? They're especially worried about Spanish speaking households and families without reliable broadband or money for another monthly bill. They want an answer by December twenty eighth.
+MAYA: And the price tag on this deal?
+LEO: Bloomberg and the New York Post reported somewhere between three point seven five and four billion dollars. FIFA's answer so far is that bars and community groups will be able to host free public viewings through Netflix. Netflix declined to comment.
+MAYA: Here's why this matters beyond soccer. For decades, the biggest sporting events were basically guaranteed to be on free over the air TV. That expectation is crumbling. More and more marquee games are drifting behind streaming walls, and now the World Cup is joining them. For cable and broadcast companies, losing a tentpole like the World Cup is one more reason for people to cut the cord.
+LEO: My take? Watch parties are a nice gesture, but if you're a grandparent who just wants to watch on the couch, "go to a bar" isn't really an answer.
+MAYA: <laugh> Fair. Though I'd bet Netflix finds some free tier or partner deal before twenty thirty. The political pressure is only going to grow.
+LEO: One more quick one, and this is about cars that drive themselves. Uber says its partner WeRide, a Chinese self driving company, will start mapping and testing vehicles in London within the next few weeks.
+MAYA: London is getting crowded with robots. Who else is there?
+LEO: Waymo, Wayve, Baidu and Pony dot AI are already testing on London streets. The UK government is moving toward handing out its first commercial robotaxi permits. And Uber now has more than thirty self driving partners.
+MAYA: What strikes me is Uber's strategy. Instead of building its own robot cars, it wants to be the app you open no matter whose car shows up. It's basically trying to be the marketplace for driverless rides.
+LEO: Which is smart, until one of those partners decides it doesn't need Uber anymore.
+MAYA: Exactly the tension to watch. And London matters because it's a messy, old, narrow street city. If robotaxis can handle that, the "it only works in sunny Phoenix" argument gets a lot weaker.
+LEO: Snowy Denver remains the final boss, though.
+===
+LEO: Over to markets, where Tuesday was a rough day for chip stocks.
+MAYA: Rough is right. The S and P five hundred slipped zero point four two percent to seven thousand three hundred eighteen, ending a four day winning streak. The Nasdaq fell about one point one percent, and the Dow was basically flat, off just nineteen points to forty nine thousand seven hundred eighty one.
+LEO: The Dow shrugged, and the Nasdaq took the hit. Why?
+MAYA: Semiconductors. The Philadelphia chip index tumbled four point five seven percent, its second losing day in a row. AMD fell almost six percent, and so did chip equipment maker Lam Research. Market watchers tied the selloff to Congress approving new limits on selling chips and chip making gear to China.
+LEO: Wait, didn't the House pass that bill on Monday? Why is the market only freaking out now?
+MAYA: Good question. Part of it is that investors digest a bill like that over a couple of days, figuring out which companies lose the most sales. China is a huge customer for chip equipment, so the toolmakers got hit especially hard. And Anthropic's slide, which we just talked about, didn't help the mood around AI stocks either.
+LEO: Anything actually go up?
+MAYA: Energy. Chevron rose almost two percent and Exxon Mobil was up about one point eight percent. Costco also gained about one point seven percent, which is a nice reminder that people still buy toilet paper in a bear mood.
+LEO: <laugh> The ultimate defensive stock. Bulk paper towels.
+MAYA: In the bond market, the ten year Treasury yield held at five point zero two percent, and the two year slipped to four point eight five percent. The volatility index, Wall Street's so called fear gauge, ticked up to about seventeen.
+LEO: Five percent on the ten year still feels wild. That's what drives mortgage rates, right?
+MAYA: It's one of the biggest influences, yes. When the ten year sits around five percent, mortgage rates stay stubbornly high, which is part of why home sales around here have been so slow.
+LEO: So what's my takeaway as a regular person with a retirement account?
+MAYA: I won't tell anyone what to buy or sell. But the way I see it, this market has been leaning hard on a handful of chip and AI names. When those names wobble, the whole index wobbles. Tuesday was a small example of how concentrated the risk has gotten.
+LEO: I'll offer the other side. Plenty of investors see dips like this as normal year end noise, especially after a run of gains. Both camps are out there.
+MAYA: True. And the next test comes before the opening bell this morning, with that big inflation report. That leads us right into the economy.
+===
+LEO: Okay, economy. Let's start with how people are feeling, because I'm guessing it's not great.
+MAYA: Not great at all. The Conference Board's consumer confidence index plunged ten points in December, to ninety two point two. November was revised down to one hundred two point four.
+LEO: Ten points in one month is a big drop.
+MAYA: It is. And the part economists watch most, the expectations index, which tracks how people feel about the next six months, fell to seventy three point eight. Anything below eighty has historically been a warning sign for a possible recession ahead.
+LEO: What's bugging people?
+MAYA: When people wrote in, they mostly talked about high prices and rising costs, plus war and conflict overseas. The job picture looks shakier too. The share of people saying jobs are plentiful dropped to about twenty six percent, and those saying jobs are hard to get rose to about twenty percent. People also expect prices to rise about five point four percent over the next year.
+LEO: Five point four percent. That's a big number to carry around in your head.
+MAYA: It is, although it actually eased for the third month in a row. The Conference Board pointed to stock market losses, signals from the Fed about higher interest rates, stubborn inflation and a feeling that hiring is cooling.
+LEO: Now, here's my thing with these surveys. People say they're miserable, and then they go out and spend anyway. We'll talk about the holiday shopping numbers in a minute, and they're not exactly gloomy.
+MAYA: That's the classic disconnect, and it's real. My read is that the mood matters most when it finally changes behavior. Confidence numbers can drop for months before spending follows. But when expectations fall this fast, businesses pay attention, and they start getting cautious about hiring.
+LEO: Alright, and this morning we get the big inflation report.
+MAYA: At six thirty Denver time, we get November's personal consumption expenditures report. That's the Fed's preferred measure of inflation. In October, overall PCE inflation ran at three point eight percent from a year earlier, and core, which strips out food and energy, was three point three percent. Forecasters expect core to come in around three point three to three point four percent this time.
+LEO: And the Fed's target is two percent, so we're nowhere close.
+MAYA: Nowhere close. We also get the third estimate of third quarter GDP. The last estimate showed the economy growing at a strong four point three percent annual rate. Plus durable goods orders and new home sales.
+LEO: Remind me where the Fed is right now.
+MAYA: The Fed raised its key rate earlier this month to a range of four to four and a quarter percent. Its next meeting is January twenty sixth and twenty seventh, and in mid December, traders were putting the odds of another hike in January at roughly eighty to eighty five percent.
+LEO: Now, the question I promised listeners: what does that mean for my mortgage?
+MAYA: If PCE comes in hot, a January hike looks even more likely, and borrowing costs, from credit cards to car loans, probably stay high or climb. If it's cooler than expected, the Fed gets a little breathing room. Here's what I'd watch: the core number month over month. Anything above about a quarter of a percent probably cements that January hike.
+LEO: Strange world. Most of my adult life, everybody was waiting for rate CUTS.
+MAYA: <sigh> Tell me about it. This is a very different economy from the one we got used to.
+===
+MAYA: Let's talk shopping, because we are officially in panic mode. If you still need to ship a gift for Christmas Eve, today is basically your last call.
+LEO: Wait, today today?
+MAYA: Today today. UPS Next Day Air and FedEx's overnight services have a cutoff of today for delivery on the twenty fourth. FedEx SameDay still works tomorrow, but it's not cheap. And the Postal Service's Priority Mail Express deadline already passed back on December nineteenth.
+LEO: If you missed it, it's a gift card and a heartfelt note. Got it.
+MAYA: <laugh> Or buy online and pick it up in a store, which a lot of retailers push hard in these last few days. Now, the bigger picture. Adobe tracks online spending, and its numbers say this season has been strong. Cyber Monday hit a record fifteen point six billion dollars, up nine and a half percent from last year. That beat Adobe's own forecast of fifteen point one billion and made it the biggest online shopping day ever.
+LEO: Even with consumer confidence falling off a cliff?
+MAYA: That's the puzzle. The full Cyber Week, Thanksgiving through Cyber Monday, brought in forty eight point six billion dollars, up almost ten percent. Back in September, Adobe forecast the full holiday season, November and December, at a record two hundred seventy five point one billion dollars online.
+LEO: And buy now, pay later?
+MAYA: Hit an all time high on Cyber Monday, at one point one billion dollars.
+LEO: There it is. That's the part that makes me a little nervous. Record spending is great, but a lot of it is on installment plans.
+MAYA: That's a fair worry, and here's my take. Part of these big numbers is simply higher prices. When everything costs more, the same gifts add up to a bigger total. Record sales don't necessarily mean people are buying more stuff. It may mean they're paying more for the same stuff, and spreading it out over a few months.
+LEO: Then the January credit card bill is the real Christmas story.
+MAYA: Pretty much. Adobe also expects December discounts to peak at only ten to fifteen percent off, much smaller than the Cyber Monday deals. So if you're waiting for a last minute bargain, don't hold your breath.
+===
+LEO: Let's bring it home to Colorado, and we've got a big jobs story.
+MAYA: We do. BAE Systems, the defense and aerospace contractor, plans to hire about two thousand people across Colorado next year. It just bought a hundred forty four thousand square foot office building in Broomfield, on about eight acres, with room for more than nine hundred additional employees.
+LEO: Two thousand jobs. That's a lot of people.
+MAYA: And it's not just Broomfield. BAE is also adding fifty thousand square feet to its Westminster office, room for about two hundred more. Other Colorado offices pick up the remaining hires. Renovations kick off early in twenty twenty seven, with employees arriving in twenty twenty eight.
+LEO: What kind of work are we talking?
+MAYA: Space. It's BAE's Space and Mission Systems unit, and the company says that business is simply outgrowing its current offices. BAE already has sites in Broomfield, Westminster and Boulder, so this deepens that corridor along US thirty six.
+LEO: Here's my practical question. Two thousand new jobs, a lot of them probably well paid engineers. Does that help or hurt housing up there?
+MAYA: Honestly, a bit of both. It's great for the local economy and for people already in that field. But it also adds demand in a part of the metro where housing is already tight. My read is it's good news overall, but it makes the housing question even more urgent.
+LEO: Speaking of trains and taxes, there's an update on the Front Range passenger rail.
+MAYA: Yes, the line meant to connect Denver with Fort Collins and eventually more Front Range cities. Voters approved a sales tax to help pay for it. The district had floated starting that tax on January first, six months early, which would have brought in an estimated one hundred forty four million dollars extra.
+LEO: And people noticed.
+MAYA: They did. A former RTD board member, Natalie Menten, filed a formal objection, arguing that the voter guide, the Blue Book, said collections would begin in July. On Tuesday, the board voted unanimously to start the tax on July first after all, and give up that extra money.
+LEO: The tax starts when voters were told it would. Seems like the right call.
+MAYA: I'd agree, and here's why it matters. A big transit project needs trust to survive years of construction. Starting the tax early, even if it was legal, would have handed critics an easy argument. The district's goal is shared Denver to Fort Collins service by twenty twenty nine, so this is a long road, and public goodwill is part of the fuel.
+LEO: <laugh> Public goodwill as fuel. I like that.
+MAYA: One more, on housing. The state gave an update on three housing laws passed in twenty twenty four. Thanks to the one on accessory dwelling units, more than four hundred twenty four thousand lots across Colorado now allow a backyard cottage or basement apartment for the first time, or have an easier permit process.
+LEO: Four hundred twenty four thousand. That's a lot of potential granny flats.
+MAYA: It is, though potential is the key word. Allowing an ADU doesn't mean anyone builds one, since construction costs are steep. About eighty percent of the covered cities and counties are compliant or working toward it. And under the transit housing law, five communities are already fully compliant, more than a year early.
+LEO: Why should someone renting in Denver care?
+MAYA: Because Colorado ranks forty first in the country for affordability. More legal places to build won't fix that overnight, but it's one of the few levers that actually adds supply over time. What I'd watch is the next round: how many permits actually turn into homes.
+LEO: And whether the holdout cities keep fighting it.
+MAYA: Right. Some suburbs have pushed back hard, so that fight isn't over.
+===
+LEO: That's the show! Quick recap of the big three?
+MAYA: First, Anthropic's stock slid for a second straight day as a fight over its new model limits spilled across the internet. My takeaway: AI labs are becoming gatekeepers, and not everyone likes the gate.
+LEO: Second, consumer confidence plunged to ninety two point two, with the inflation report out this morning. My takeaway: people say they're gloomy, but the January credit card bills will tell the real story.
+MAYA: And third, BAE Systems plans to hire about two thousand people in Colorado next year. Great news for jobs, and one more reason the housing push matters.
+LEO: Stay warm today, and enjoy that fifty degree Christmas.
+MAYA: Merry Christmas Eve eve, everyone. Thanks for listening to Mile High News Daily.
+LEO: See you tomorrow!
