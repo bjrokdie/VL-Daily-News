@@ -1,0 +1,121 @@
+MAYA: Hey, good morning, Denver! It's Thursday, December twenty fourth, Christmas Eve, and this is Mile High News Daily.
+LEO: Christmas Eve! I can feel the wrapping paper panic from here. Maya, please tell me the weather is cooperating.
+MAYA: It really is. After yesterday's deep freeze, we're getting a sunny day with a high near forty six. It'll be breezy, though, with west southwest winds and gusts up to about twenty six miles an hour, so hang on to the bows.
+LEO: And tonight, for the reindeer?
+MAYA: Clouds build in tonight, low around twenty seven. Then Christmas Day itself looks lovely, partly sunny and a high near fifty three. There's a thirty percent chance of a little snow Christmas night, mostly before eleven, and Saturday turns sunny again, near forty nine. No weather alerts right now.
+LEO: A fifty three degree Christmas with a sprinkle of snow at bedtime. Honestly, that's the dream. What's on the show?
+MAYA: The president is dropping heavy hints that he might veto the AI chip bill Congress just passed unanimously, and SpaceX pulled off a rocket trick that has the whole internet replaying the video.
+LEO: Plus, the Dow is back above fifty thousand, holiday shoppers are spending more than anyone expected, and Douglas County just hit pause on fiber internet construction because people's yards got torn up.
+===
+MAYA: Let's start in tech, and with the story that keeps getting twistier. Earlier this week, Congress passed the Export Controls Modernization Act with zero votes against it. It tightens licensing for advanced AI chips, requires chips to be location verified, and leans on allies to restrict chipmaking equipment going to China.
+LEO: Yeah, we covered it heading to the president's desk. What changed?
+MAYA: The president himself. In an interview with the Wall Street Journal, and then in a text sent after two in the morning, he said the bill would "likely cause a large-scale trade war." He also said the US should protect only Nvidia's top Blackwell chips and future elite chips, and sell China the rest.
+LEO: A two A M text about semiconductors. That's a very specific kind of insomnia.
+MAYA: <laugh> People online definitely noticed the timestamp. But the substance matters. Axios reported he's hinting heavily at a veto. And according to Reuters, Chinese officials are weighing new rare earth export limits, possibly even a full ban, if the bill becomes law, though Reuters couldn't confirm Beijing has decided anything.
+LEO: Help me out here. Unanimous vote. Doesn't that mean Congress can just override him?
+MAYA: On paper, yes, there are more than enough votes. The catch is timing. This Congress is basically done, and a new one starts in January. So an override would mean lawmakers coming back early, which reporting says is unlikely, or starting the whole thing over next year.
+LEO: Ah, the veto isn't a final no, it's more like a reset button.
+MAYA: That's a good way to put it. Here's my read: this is a rare case where the White House and a united Congress are pulling in different directions on China, and the leverage is rare earths. China refines the vast majority of the magnets that go into everything from cars to fighter jets. That's the card the president seems worried about.
+LEO: And the counterpoint you hear a lot online is, if you only protect the very best chip, you're basically handing over last year's best chip. Which, in AI, is still really good.
+MAYA: Both views have real backers, and I won't pick a side. What I'd watch is the calendar. If he does nothing, the clock runs out right around New Year's.
+LEO: Staying in AI for one more minute, OpenAI's Sam Altman did something you don't see every day. He asked for more government.
+MAYA: He did. In a post on X, Altman proposed a brand new federal agency for AI safety. TechCrunch reported it would focus only on the most capable labs and on systems that could plausibly cause catastrophic harm. Those systems would face shared capability limits and would need to make a safety case before going further. His framing was blunt: models are now "smarter than people in some important ways."
+LEO: Hold on, though. Isn't it a little convenient for the biggest company to design the rules? Skeptics are going to say that's building a moat.
+MAYA: That's the obvious criticism, and it's fair to raise. The way I see it, the narrow scope cuts both ways. Limiting it to the frontier spares startups from heavy paperwork, but it also means the rules land mostly on a handful of giants who already have big compliance teams. And other AI leaders hadn't responded when the story ran.
+LEO: Here's my take. A proposal on social media is cheap. A real bill with a budget is not. Call me when somebody in Congress writes it down.
+MAYA: Fair. Now, the thing people actually couldn't stop watching this week.
+LEO: The chopsticks!
+MAYA: The chopsticks. SpaceX's sixteenth Starship test flight launched Monday from Texas. The giant Super Heavy booster flew back and got caught by the arms on the launch tower. Then the ship itself spent about twenty two hours in orbit, went around Earth fourteen times, came home, and got caught too.
+LEO: Both pieces. Caught. Like a giant metal game of catch.
+MAYA: According to ABC, no one had ever gotten a whole orbital rocket back like this before, top and bottom. Last month, flight fifteen caught the ship but lost the booster, so this was the full set.
+LEO: Why does a normal person care, though? I'm not launching anything this weekend.
+MAYA: Because reuse is the whole economics of space. If you can catch and refly both stages, the cost of putting things in orbit can drop dramatically. This flight also dropped off twenty four next generation Starlink satellites, and that network is a real competitor for home internet, especially in rural Colorado.
+LEO: Oh, so it connects back to broadband.
+MAYA: It does. NASA's administrator Jared Isaacman praised the "undeniable progress," and SpaceX is aiming for its next flight from Florida's Kennedy Space Center around the end of January. My read is the next milestone that matters isn't another catch, it's how fast they can turn a caught rocket around and fly it again.
+LEO: And speaking of watching things, tomorrow is a big streaming day. Netflix has Christmas football again.
+MAYA: Two games on Netflix tomorrow. Packers at Bears in the morning, and then, Denver, the Broncos host the Bills at Empower Field at two thirty our time. The late game, Rams at Seahawks, is on Fox.
+LEO: Wait, the Broncos are on Netflix? What if I don't have Netflix?
+MAYA: Locally, the Broncos game is also on nine NEWS, so you can catch it over the air. And if you do want Netflix, live games are included even on the cheapest plan, which starts at eight ninety nine a month.
+LEO: Phew, the grandparents are safe.
+MAYA: <laugh> But zoom out, because this is the bigger cable story. Fierce Network did a year in review this week, and it's rough for cable. Comcast lost sixty five thousand broadband customers in the first quarter, Charter lost a hundred and twenty thousand, Optimum filed for Chapter eleven, Comcast took a one billion dollar restructuring charge, and Charter announced two billion dollars in cost cuts.
+LEO: Oof. It's not just TV customers leaving anymore, it's internet too.
+MAYA: Right. They're getting squeezed by fiber, by fixed wireless from the phone companies, and by satellite. Here's what I'd watch: Christmas football on a streamer used to be a novelty. Now it's just Christmas. Every big live event that moves to streaming removes one more reason to keep a cable bundle, and broadband was supposed to be cable's safe harbor. That harbor is getting crowded.
+===
+LEO: Money time. Maya, the Dow did a thing.
+MAYA: It did. Wednesday was a strong day. The Dow rose three hundred twenty five points, about seven tenths of a percent, to close at fifty thousand one hundred six, back above that fifty thousand mark. The S and P five hundred gained about eight tenths of a percent to seven thousand three hundred seventy eight, and the Nasdaq added about one point one percent to just over twenty five thousand.
+LEO: Wait, didn't we spend yesterday talking about chips getting hammered?
+MAYA: We did, and that's the twist. On Tuesday, the Philadelphia chip index fell more than four and a half percent on the export bill worries. On Wednesday, chips bounced back, even with the veto talk in the air. Some reporting suggests the bill's direct hit on Nvidia and AMD may be limited, with more exposure for equipment makers.
+LEO: Translation: the market went, "a trade war might be coming," and then, "eh, but have you seen these chip prices?"
+MAYA: <laugh> Pretty much. Anthropic, the newest big AI stock, also bounced nearly eleven percent after a rough few sessions.
+LEO: What about oil? That's been the gas pump story all month.
+MAYA: Oil had a big drop. Brent crude fell about three and a half percent, to roughly ninety dollars and sixty five cents a barrel, after the president said no military action against Iran was planned for now.
+LEO: And bonds? Every time you say ten year yield, I think about my mortgage.
+MAYA: The ten year Treasury yield was about five point oh two percent. That's still high, and it's a big reason mortgage rates haven't come down much.
+LEO: Stocks are partying while rates sit above five percent. That feels like two different moods in the same room.
+MAYA: It does, and that tension is what I'd keep an eye on. My read is that investors are looking past hot inflation because growth is strong and the holidays are usually a calm, upbeat stretch for markets. Whether that holds into January, when the Fed meets, is the open question. And as always, that's context, not a prediction.
+LEO: Practical note for anyone with a brokerage app open over their eggnog?
+MAYA: Today is a short day. Stock markets close early at one p m Eastern, that's eleven in the morning here, and the bond market closes at two Eastern. Everything is closed tomorrow for Christmas.
+LEO: If you were planning a big trade between gifts, you've got until about brunch.
+===
+MAYA: Let's get to the economy, because Wednesday morning brought two big reports at once.
+LEO: The inflation one the Fed loves, right? The P C E.
+MAYA: That's the one. For November, overall prices rose just a tenth of a percent on the month, and three point eight percent over the past year, a touch higher than forecasters expected. The core number, which strips out food and energy, rose two tenths on the month and three point four percent over the year. That's up from three point three in October, and the highest core reading in about three years.
+LEO: Three point four sounds a lot like three point three. Why is everyone making a big deal?
+MAYA: Because it's going the wrong direction. The Fed's target is two percent, and core inflation has been drifting up, not down. The monthly number did cool a bit, which is the one hopeful sign in there.
+LEO: And the other report?
+MAYA: Third quarter growth, the GDP. The final estimate held at four point three percent annualized. That's a strong economy. Consumer spending also rose four tenths of a percent in November, faster than incomes, which rose three tenths.
+LEO: We're spending more than we're making. That's... very relatable in December.
+MAYA: <laugh> It is. The saving rate slipped to four point two percent. Now, what does it mean for your wallet? Markets now see roughly an eighty five percent chance the Fed raises rates again at its January meeting.
+LEO: Raises. Not cuts. For my mortgage, for my credit card, that's not the gift I asked for.
+MAYA: Exactly the right worry. A hike usually means credit card and car loan rates creep up too. Here's my take: strong growth plus sticky inflation is the classic recipe for higher rates, and the fact that spending is outpacing income tells me some households are stretching. That's what I'd watch in the spring, whether shoppers can keep this pace up.
+LEO: And trade news, too? I saw something about China.
+MAYA: Yes, and it's a calmer headline than the chip fight. Treasury Secretary Scott Bessent and trade representative Jamieson Greer announced the US and China are extending their trade truce by six months. It was due to run out on January tenth, and China confirmed the extension.
+LEO: Remind me what the truce actually does?
+MAYA: It goes back to the deal struck in Busan, South Korea, in October of last year. That deal put a ceiling on tariffs, and in return China kept shipping the critical minerals American factories depend on. An administration official said the chip bill wasn't a factor, and that the truce doesn't cover export controls at all.
+LEO: But come on, it's the same two countries arguing about the same minerals in the same week.
+MAYA: That's the skeptic's view, and I think it's worth holding onto. My read is that both sides want to keep the broad tariff peace while fighting over technology in a separate ring. The risk is that the rare earth threat from the chip fight spills into the truce. If you run a business that imports, a six month extension buys some breathing room for planning, but not certainty.
+===
+LEO: Okay, let's go shopping. Is everybody actually spending this year, or is it all doom on my feed?
+MAYA: The numbers say spending is surprisingly strong. AP pulled together a few trackers. Mastercard's SpendingPulse says sales from November first through this past Sunday were up five point seven percent from last year, beating its own forecast, and that leaves out cars and gas.
+LEO: Five point seven! But that's not adjusted for inflation, right?
+MAYA: Good catch, and Mastercard's chief economist Michelle Meyer estimated about half of that gain is just higher prices. Visa's number, which does adjust for inflation, came in at a much more modest one point seven percent.
+LEO: People are paying more, and buying a little more.
+MAYA: That's it. And here's the e-commerce part. Mastercard had online sales up thirteen point seven percent, versus just two point nine percent in stores. Visa also saw online growing roughly three times as fast as in person, though most holiday dollars, about seventy one percent, are still spent in person.
+LEO: What were people buying?
+MAYA: Electronics and software were the fastest growing category, up eighteen point four percent, with video games and AI tool subscriptions doing a lot of the lifting. And Adobe said online sales this past Saturday alone hit three point two billion dollars.
+LEO: My skeptic hat says, everybody I know online is complaining about prices. How does that square with record spending?
+MAYA: Both things can be true. Gas prices have dropped about eight percent over the last month, according to AAA, which frees up a little cash, and the job market is still solid. But people can grumble about prices and still buy the gift, especially for kids. The way I see it, this is a resilient shopper who's increasingly shopping from the couch.
+LEO: And here's what I'd watch: returns. If online is growing that fast, January is going to be a mountain of boxes going back.
+MAYA: Totally. And for retailers, a strong season built partly on inflation and partly on online sales means the winners are the ones with fast, cheap shipping. Stores are still most of the money, but the growth is online.
+===
+MAYA: Let's come home to Colorado and Denver. And Leo, I know you've been waiting for this one.
+LEO: The fiber fight! Douglas County, tell me everything.
+MAYA: On Tuesday, Douglas County commissioners voted two to one to pause new permits for fiber optic construction in unincorporated parts of the county, until February tenth. Work under permits already issued can keep going.
+LEO: Why would anyone pause faster internet?
+MAYA: Residents say they want the internet, they just don't want their yards dug up. The county says the biggest complaints, about damaged landscaping and traffic detours, came especially from Highlands Ranch, and a fiber hotline it opened in March has taken nearly twelve hundred calls.
+LEO: I've seen the neighborhood posts. Spray paint lines, little orange flags, holes in the sprinkler system...
+MAYA: <laugh> Neighborhood groups have been venting for months. Here's the interesting part legally. Colorado law gives telecom companies the right to use public rights of way, so the county can't just say no to providers. What it can do is set construction rules. Ideas on the table include working on one side of a street at a time, rules for the size and placement of those utility boxes, and notifying residents two weeks and again seventy two hours before digging.
+LEO: My take, honestly? This is a good problem to have. Five years ago people were begging for fiber. Now there are so many companies building it that they're tripping over each other.
+MAYA: I agree, and it ties right back to the cable story. More fiber competition is exactly why cable companies are losing customers. What I'd watch is whether other Front Range counties copy these rules. That could slow builds a bit but make them a lot less painful.
+LEO: Next, a big one for the city. Denver lost a pile of federal money?
+MAYA: Three hundred forty million dollars. The Army Corps of Engineers moved nearly all the federal money for Denver's South Platte River flood and restoration project, covering six and a half miles of the Platte and two tributaries. That money came from the twenty twenty one infrastructure law, and it's being redirected, along with money from other states, to an Everglades reservoir project in Florida.
+LEO: Who's upset?
+MAYA: Senators Michael Bennet and John Hickenlooper and Colorado's Democratic House members called the move unlawful and said they'll fight to get it back. Mayor Mike Johnston said Denver taxpayers had already put in millions. An Army spokesperson, Josh Voda, said the decision was about project priorities and where money could move construction forward, not politics.
+LEO: Two very different stories about the same check.
+MAYA: Exactly, and we'll leave it to listeners to weigh them. What's not in dispute is who it affects. The project targets flooding and pollution in north and west Denver neighborhoods, and it's seen as a catalyst for the River Mile redevelopment south of downtown. So watch whether the city tries to keep pieces of it going while the fight plays out.
+LEO: Something lighter, please. Groceries!
+MAYA: Groceries. Aldi is expanding into Colorado for the first time, and Aurora's city council gave early approval Monday to a tax rebate for its new distribution center along E four seventy and Gun Club Road. It's a six hundred thousand square foot building, roughly a hundred million dollar project, and Aldi promised two hundred seventeen full time jobs and two new Aurora stores.
+LEO: And the rebate itself?
+MAYA: A twenty five percent rebate on sales and use tax for construction materials, capped at just over six hundred twenty three thousand dollars over ten years. Mayor Mike Coffman was the lone no vote, and a final vote is still to come. Aldi is planning fifty stores in the Denver and Colorado Springs markets over its first two years.
+LEO: My read, as someone who has strong feelings about cheap snacks: that's real competition for King Soopers and Safeway, and that's good news for grocery bills.
+MAYA: I'd add that the distribution center is the tell. You don't build a building that size for a handful of stores. Aldi is clearly planning to be here for the long haul.
+LEO: And one last Denver note for tomorrow: Broncos and Bills, Empower Field, two thirty, on Netflix and nine NEWS, with a high near fifty three.
+MAYA: Christmas football in a light jacket. Can't beat it.
+===
+LEO: Okay, wrap it up for us, Maya. Three big ones.
+MAYA: First, the AI chip bill. The president is hinting at a veto and warning of a trade war, while China eyes rare earths. My takeaway: the calendar matters, so watch New Year's.
+LEO: Second, inflation. Core prices hit their highest in about three years, growth is strong, and markets are bracing for a January rate hike. My takeaway: don't count on cheaper borrowing anytime soon.
+MAYA: And third, Starship's double catch. Both stages of a rocket caught and recovered. My takeaway: the real test is how quickly they fly them again.
+LEO: Plus, Douglas County's fiber pause, the Dow back above fifty thousand, and Broncos football on Netflix tomorrow.
+MAYA: That's the show. Thanks for spending part of your Christmas Eve with us. Drive safe, enjoy the sunshine, and have a wonderful holiday.
+LEO: Merry Christmas, happy holidays, and go Broncos! This has been Mile High News Daily. We'll talk soon.

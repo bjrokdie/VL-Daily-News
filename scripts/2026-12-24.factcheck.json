@@ -1,0 +1,35 @@
+{"checker": "independent agent", "checked": 57, "supported": 51,
+ "corrected": [
+  {"claim": "Altman quote \"Models are now smarter than people in some important ways\"", "fix": "Only \"smarter than people in some important ways\" is quoted; rest paraphrased", "source": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"},
+  {"claim": "Anthropic bounced after its rough first week on the Nasdaq", "fix": "Anthropic listed Nov 19; changed to 'after a rough few sessions'", "source": "https://www.aljazeera.com/economy/2026/11/19/anthropic-starts-trading-in-the-us-after-blockbuster-ipo"}
+ ],
+ "removed": [
+  {"claim": "wages are still growing", "reason": "Not in sources; replaced with AP's 'solid job market'"},
+  {"claim": "Van Winkle said the impacts had \"become too much\"", "reason": "Quote not found in county release or Denver Gazette story"}
+ ],
+ "rewritten_copied": 2,
+ "sources": [
+  "https://forecast.weather.gov/MapClick.php?lat=39.7385&lon=-104.9849",
+  "https://www.axios.com/2026/12/23/trump-china-chips-veto",
+  "https://thenextweb.com/news/trump-chip-bill-blackwell-trade-war-china-rare-earths",
+  "https://eurasiabusinessnews.com/2026/12/24/stock-market-today-december-23-2026-wall-street-edges-higher-as-trump-casts-doubt-on-chip-bill/",
+  "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+  "https://abc.net.au/news/2026-12-23/spacex-lands-historic-starship-double-catch-mission/107530442",
+  "https://engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16",
+  "https://www.engadget.com/2353155/how-to-watch-2026-nfl-christmas-day-games/",
+  "https://www.tvline.com/2334876/how-watch-2026-nfl-christmas-games/",
+  "https://www.fierce-network.com/broadband/cable-companies-will-be-happy-put-2026-rear-view-mirror",
+  "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213131036.html",
+  "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/",
+  "https://fourweekmba.com/ai-is-the-stock-market-open-on-christmas-eve-2026/",
+  "https://www.babypips.com/news/headline-us-core-pce-november-2026-yearly-rate-q3-gdp",
+  "https://admiralmarkets.com/analytics/traders-blog/us-pce-inflation-november-2026-result",
+  "https://sg.news.yahoo.com/us-china-extend-trade-truce-081749294.html",
+  "https://mymotherlode.com/news/national/11409533/holiday-shoppers-step-up-spending-at-a-surprising-pace-despite-some-economic-pressures.html",
+  "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html",
+  "https://www.douglasco.gov/in-response-to-public-feedback-board-of-county-commissioners-temporarily-pauses-new-fiber-construction-permits-in-unincorporated-areas/",
+  "https://www.yahoo.com/news/articles/douglas-county-temporarily-pauses-fiber-032028140.html",
+  "https://coloradonewsline.com/2026/12/23/trump-withdrawal-south-platte-river-restoration/",
+  "https://gazette.com/2026/12/23/trump-administration-pulls-340m-from-denver-area-water-projects/",
+  "https://denvergazette.com/2026/12/22/aurora-moves-forward-with-tax-rebate-for-aldi-distribution-center"
+ ]}
