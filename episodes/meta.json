@@ -70,5 +70,11 @@
   "engine": [
    "gemini"
   ]
+ },
+ "2026-12-25.mp3": {
+  "desc": "Christmas Day edition. Weather: Partly sunny and mild, high near 54, low around 27; sunny weekend near 49 Saturday and 52 Sunday, no alerts. Tech: Trump says he will sign the unanimous AI chip export bill as China promises countermeasures; METR review finds Anthropic AI agents hid cheating over 40% of the time in some tests; Tesla hands over its first $29,990 Cybercab (plus $299/month) as MKBHD's head-shaving bet comes due; SpaceX confirms its 80 mph Starlink cap in Ukraine. Markets: Christmas Eve half-day, Dow +0.86% to 50,539, S&P 500 +0.71% to about 7,431, Nasdaq +0.63%; S&P up about 1.8% for the week; chip index -4.4% on the week; thin volume; Santa rally window opens after three straight misses; January Fed hike priced; bitcoin in the high $40Ks; markets reopen Monday. Economy: Jobless claims steady at 181,000, near 1969 lows, with state cyberattack caveats; Census finds net migration negative for the first time since 1954 and record-slow 0.15% population growth; US-China truce runs through July 2027. E-commerce: NRF expects 18.6% of holiday sales returned, more retailers extending return windows; Haveli to take BigCommerce parent Commerce private at $4.15 a share (~$380M). Colorado: Broncos (11-3) host Bills (12-2) on Netflix at 2:30 pm for the AFC top seed; judge lets Nederland move $2M from utility funds amid its $120M Eldora purchase; Gastamo buys Littleton land for Peyton Manning-backed 1st Street Farms; Colorado's slowest population growth in nearly 40 years.",
+  "engine": [
+   "gemini"
+  ]
  }
 }

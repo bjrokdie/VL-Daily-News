@@ -1,0 +1,12 @@
+fact-check: 67 claims checked by independent agent; 62 supported, 2 corrected, 2 removed, 1 copied lines rewritten
+2026-12-25: 7 blocks, 131 turns
+planned Gemini requests: 7
+gemini ok via interactions/gemini-3.8-flash-tts: 239.9s
+gemini ok via interactions/gemini-3.8-flash-tts: 194.9s
+gemini ok via interactions/gemini-3.8-flash-tts: 175.1s
+gemini ok via interactions/gemini-3.8-flash-tts: 147.7s
+gemini ok via interactions/gemini-3.8-flash-tts: 134.1s
+gemini ok via interactions/gemini-3.8-flash-tts: 243.0s
+gemini ok via interactions/gemini-3.8-flash-tts: 9.5s
+wrote /home/runner/work/VL-Daily-News/VL-Daily-News/episodes/2026-12-25.mp3: 19.3 min, engines: ['gemini']
+feed rebuilt with 13 episodes
