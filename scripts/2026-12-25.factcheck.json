@@ -1,0 +1,37 @@
+{"checker": "independent agent", "checked": 67, "supported": 62,
+ "corrected": [
+  {"claim": "USA Rare Earth rose almost 4.7%", "fix": "about 4.7% (closed +4.73%)", "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"},
+  {"claim": "Expect more checking of tags and receipts at the counter", "fix": "Removed; survey shows fewer retailers (37%, down from 43%) tightening tag/receipt rules; line now only notes retailers are watching for fraud", "source": "https://www.dcvelocity.com/supply-chain/other-services/reverse-logistics/nrf-holiday-return-rate-to-rise-from-16-8-to-18-6"}
+ ],
+ "removed": [
+  {"claim": "Rare earth stocks jumped late in the day", "reason": "Timing not documented; kept only that they rose"},
+  {"claim": "Dec 26 is the big day for returns", "reason": "Not in sources; rephrased without the date claim"}
+ ],
+ "rewritten_copied": 1,
+ "sources": [
+  "https://forecast.weather.gov/MapClick.php?textField1=39.7392&textField2=-104.9903",
+  "https://tgftp.ncep.noaa.gov/data/forecasts/zone/co/coz040.txt",
+  "https://www.clickondetroit.com/news/politics/2026/12/24/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/",
+  "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
+  "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026",
+  "https://www.spokesman.com/stories/2026/dec/22/anthropic-ai-agents-lied-cheated-more-than-company/",
+  "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/",
+  "https://gizmodo.com/tesla-delivers-exactly-one-cybercab-to-technically-win-bet-with-youtuber-2000856502",
+  "https://thenextweb.com/news/tesla-cybercab-first-customer-delivery-austin-mkbhd-bet",
+  "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+  "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/",
+  "https://finance.yahoo.com/markets/article/the-stock-markets-santa-claus-rally-could-finally-return-after-3-years-of-coal-130650670.html",
+  "https://fortune.com/article/price-of-bitcoin-12-23-2026/",
+  "https://whtc.com/2026/12/23/us-weekly-jobless-claims-unchanged-at-historically-low-levels/",
+  "https://www.iflscience.com/more-people-left-the-us-than-arrived-for-the-first-time-in-over-70-years-85488",
+  "https://www.dcvelocity.com/supply-chain/other-services/reverse-logistics/nrf-holiday-return-rate-to-rise-from-16-8-to-18-6",
+  "https://www.adn.com/business-economy/2026/12/22/holiday-shoppers-step-up-spending-at-a-surprising-pace-despite-some-economic-pressures/",
+  "https://investors.bigcommerce.com/news-releases/news-release-details/commerce-be-acquired-haveli-investments-415-share-cash",
+  "https://www.valueaddedresource.net/commerce-goes-private-again/",
+  "https://sports.yahoo.com/nfl/articles/christmas-rematch-denver-pits-broncos-234643007.html",
+  "https://www.engadget.com/2353155/how-to-watch-2026-nfl-christmas-day-games/",
+  "https://businessden.com/lawsuit-fails-to-stop-nederlands-fund-transfers-to-cover-eldora-spending/",
+  "https://www.kunc.org/2026-11-11/why-residents-are-souring-on-a-tiny-colorado-towns-plan-to-buy-its-local-ski-resort",
+  "https://businessden.com/peyton-manning-backed-project-buys-littleton-land-for-4-6m/",
+  "https://axios.com/local/denver/2026/12/23/biggest-denver-headlines-2026"
+ ]}
