@@ -1,0 +1,29 @@
+{
+ "checker": "independent agent",
+ "checked": 41,
+ "supported": 40,
+ "corrected": [
+  {
+   "claim": "65% of retailers that track fraud have seen empty-box or box-of-rocks returns",
+   "fix": "65% reported an increase in empty-box or box-of-rocks returns",
+   "source": "https://nrf.com/media-center/press-releases/consumers-expected-to-return-nearly-850-billion-in-merchandise-in-2025"
+  }
+ ],
+ "removed": [],
+ "rewritten_copied": 0,
+ "sources": [
+  "https://www.thescxchange.com/move/nrf-holiday-return-rate-to-rise-from-16-8-to-18-6",
+  "https://nrf.com/research/2027-state-of-retail-returns",
+  "https://nrf.com/media-center/press-releases/consumers-expected-to-return-nearly-850-billion-in-merchandise-in-2025",
+  "https://www.retailtouchpoints.com/features/news-briefs/nrf-forecasts-nearly-850-billion-in-returns-in-2025-slight-decrease-from-2024",
+  "https://www.aol.com/articles/holiday-returns-2026-come-costly-210516000.html",
+  "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html",
+  "https://www.sciencedaily.com/releases/2016/01/160119141921.htm",
+  "https://www.mprnews.org/story/2018/02/09/ll-bean-gives-the-boot-to-its-no-questions-asked-return-policy",
+  "https://www.heraldnet.com/business/rei-adds-time-limit-to-return-policy",
+  "https://www.nbcsandiego.com/news/business/money-report/how-retailers-like-best-buy-t-j-maxx-and-home-depot-quietly-target-problem-returners/3511530/?os=vbf0",
+  "https://fortune.com/2023/06/14/amazon-returns-ecommerce-how-bad-big-problem-816-billion/",
+  "https://www.marketplace.org/story/2023/01/27/inside-the-booming-business-of-reselling-returned-merchandise",
+  "https://tgftp.ncep.noaa.gov/data/forecasts/zone/co/coz040.txt"
+ ]
+}

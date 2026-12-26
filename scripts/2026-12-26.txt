@@ -1,0 +1,178 @@
+LEO: Quick question before we even start. How many things are sitting by your front door right now, waiting to be returned?
+JUNE: Today? Zero. But I spent fifteen years running a returns warehouse, so my standards are a little intense.
+LEO: I have a bread maker. In my hall closet. Still in the box. Since, I want to say, twenty twenty three.
+JUNE: Oh no. Leo, that's not a return anymore. That's a roommate.
+LEO: <laugh> It pays no rent and it judges me. Welcome to the Saturday Deep Dive on Mile High News Daily. I'm Leo.
+LEO: And today, the day after Christmas, is basically the Super Bowl of sending stuff back. So here's our question. Is the era of free, easy returns ending, and honestly, should it?
+LEO: My guest is June. She ran a giant returns warehouse for years and now studies what the industry calls reverse logistics. As always on Saturdays, June is an AI character, built from real reporting and research.
+JUNE: Which means I have never personally owned a bread maker. But I have watched thousands of them come home.
+LEO: Reverse logistics. That sounds like a dance move.
+JUNE: It kind of is. Everything you ordered does the moonwalk back to the warehouse.
+===
+LEO: Let's start with why this is everywhere this week. Because my feeds are full of people either furious about return fees or confessing they ordered the same sweater in four sizes.
+JUNE: Both camps are loud this year. And the numbers back up the mood. The National Retail Federation and a returns company called ReturnPro surveyed retailers, and they expect eighteen point six percent of holiday sales to come back.
+LEO: Wait, almost one in five?
+JUNE: Almost one in five. Last year retailers estimated sixteen point eight.
+LEO: Meaning if I got five gifts, statistically one of them is going back.
+JUNE: Statistically. Emotionally, it might be two.
+LEO: Fair. And how big is this for the whole year, not just the holidays?
+JUNE: For twenty twenty five, the same federation estimated about eight hundred fifty billion dollars in returned merchandise. Roughly fifteen point eight percent of all retail sales.
+LEO: Eight hundred fifty billion dollars of stuff going backwards. Huh.
+JUNE: And the share is higher online. Retailers put online returns at about nineteen percent of online sales.
+LEO: Which matters this year, because I saw online shopping really took off.
+JUNE: It did. Mastercard's spending data for November and most of December has online sales up thirteen point seven percent from last year. In stores, up just two point nine.
+LEO: More clicking, more shipping, more moonwalking.
+JUNE: Pretty much. If the mix tilts online, the return pile tends to grow, even if nobody's behavior changes.
+LEO: Here's the part people online are mad about, though. It feels like stores are quietly starting to charge us.
+JUNE: Some are. USA Today laid out a few this month. JCPenney charges a flat eight dollars to mail back an online order. Macy's charges nine ninety nine if you're not in its rewards program, taken out of your refund.
+LEO: Taken out of the refund. So you never even see the fee. It just sort of evaporates.
+JUNE: That's the design, yes. J Crew's return label is seven fifty. And Amazon is mostly still free, but it can charge for items that get returned unusually often.
+LEO: But here's what confuses me. At the same time, I keep seeing stores giving us longer windows. Return it till the end of January!
+JUNE: That's the twist. In the same survey, forty six percent of retailers said they're extending return windows this season. Last year it was thirty seven.
+LEO: Longer windows and new fees. At the same time. That's like a gym that's open twenty four hours but charges you to leave.
+JUNE: <laugh> I'm stealing that. A supply chain professor at the University of Tennessee, Huseyn Abdulla, put it neatly. Policies "look generous in the headlines but are getting tighter in the fine print."
+LEO: That's the whole story in one line, isn't it?
+JUNE: It's most of it. But the why is where it gets interesting.
+===
+LEO: Let's do the why. Because when I was a kid, returning something meant my mom, a receipt, and a very tense conversation at the customer service desk.
+JUNE: And a manager who looked at the box like it was evidence.
+LEO: Every time. How did we get to free returns being normal?
+JUNE: Online shopping basically forced it. You can't touch the sweater, you can't try on the boots. Free returns were the promise that made people willing to click buy.
+LEO: Free returns are marketing, then.
+JUNE: They're more like insurance that the store sells you for free. And the research says it works. There's a review in the Journal of Retailing that pulled together twenty one studies.
+LEO: Twenty one. Somebody really cared about returns.
+JUNE: My people. The finding was that lenient return policies raise purchases. They also raise returns, but by less. So on balance, stores sell more.
+LEO: And shoppers say it matters too?
+JUNE: A lot. In the federation's survey last year, eighty two percent of shoppers called free returns a major factor in where they buy.
+LEO: Now give me the weird part. I can tell there's a weird part.
+JUNE: There's a weird part. Those same studies found that giving people more time to return something actually lowered return rates.
+LEO: Hang on. That can't be right. More time should mean more returns. I have more time to notice it's ugly.
+JUNE: You'd think. But the longer something sits in your house, the more it starts to feel like yours. Psychologists call it the endowment effect. We overvalue things just because we own them.
+LEO: Sorry, go back. So a short window makes me panic and return it—
+JUNE: —and a long window lets you get attached. You put the lamp on the shelf, you get used to it, and by January it's family.
+LEO: Oh no. That explains the bread maker.
+JUNE: <laugh> The bread maker is the endowment effect's greatest success story.
+LEO: Fine, I'll partly give you that. But I'd bet a lot of it is also just laziness. People forget.
+JUNE: That's fair, and the studies can't perfectly separate attachment from procrastination. Either way, the store wins. Which is why I read those longer holiday windows as at least partly strategy, not pure generosity.
+LEO: I mean, it can be both, right? Customers like it and the store benefits.
+JUNE: It can absolutely be both. I just don't think anyone in retail extends a window out of the goodness of their heart in December.
+JUNE: And there's a flip side in that same research. Being lenient about what can come back, like letting sale items be returned, did push returns up.
+LEO: Huh. So that's why the clearance rack says final sale.
+JUNE: Partly. Although this year, fewer retailers are doing it. Thirty one percent said they're making holiday sale items final sale, down from thirty five last year.
+LEO: Interesting. Every lever they pull has a cost somewhere.
+LEO: Then why the fees? If free returns sell more stuff, why mess with it?
+JUNE: Because returns are brutally expensive. Retailers in the new survey said processing one costs them, on average, about fifteen percent of the item's price. That's labor, shipping, inspecting, repackaging.
+LEO: Fifteen percent. On a cheap item, that's basically the profit.
+JUNE: Often more than the profit. And in last year's federation report, when retailers who charge fees were asked why, operating costs and carrier shipping costs topped the list.
+LEO: Meaning it's not just greed. It's that a return is like a sale in reverse, except you pay for the shipping twice.
+JUNE: That's a good way to put it. And this has happened before, with the most famous return policies in America.
+LEO: Oh, I think I know where you're going. As someone who lives in Colorado, I feel this one in my hiking boots.
+JUNE: REI. Back in twenty thirteen, the co op ended its no time limit returns and moved to one year. It said it was seeing a sharp rise in returns of gear more than a year old.
+LEO: I have absolutely heard legends. Someone returning boots after a full season of fourteeners.
+JUNE: And notice the detail. REI said about ninety percent of returns already happened within a year. The policy change was aimed at a small tail.
+LEO: And L.L.Bean did the same thing, didn't it?
+JUNE: In twenty eighteen. It moved from its open-ended guarantee to one year, and said a small but growing number of customers were stretching it, bringing back stuff they'd used for years.
+LEO: The pattern is: generous policy, a few people push it, and then everybody loses it.
+JUNE: That's the pattern. Which brings us to the fight.
+===
+LEO: Alright, the big debate. Is tightening returns fair? Make the retailer's case first. The strongest version.
+JUNE: The strongest version is this. A real chunk of returns is abuse, and honest shoppers end up paying for it in prices. The federation estimates about nine percent of all returns are fraudulent.
+LEO: Nine percent. That's less than I expected, honestly.
+JUNE: It's a minority. But on an eight hundred fifty billion dollar pile, nine percent is a big number. And some of it is creative. Among retailers that track fraud, sixty five percent said they'd seen more empty boxes, or boxes of rocks, coming back.
+LEO: Boxes of rocks? Like an actual box with actual rocks?
+JUNE: Actual rocks. Shipped with tape and confidence.
+LEO: <laugh> That's not fraud, that's a geology kit.
+JUNE: And then there's the gray zone. About forty five percent of shoppers told the survey that bending the truth on a return is acceptable.
+LEO: Bending the truth like what?
+JUNE: Saying it arrived damaged when you just didn't like it. Or wardrobing. Wearing the jacket to the party, tags tucked in, then returning it.
+LEO: Wearing the ski jacket to Breckenridge for the weekend and bringing it back Monday.
+JUNE: That's the one. Close to two thirds of shoppers admitted to at least one costly behavior, like wardrobing or bracketing.
+JUNE: And younger shoppers return the most. People eighteen to thirty averaged about seven point seven online returns over the past year.
+LEO: Seven point seven. I want to meet the point seven. Half a pair of jeans?
+JUNE: <laugh> It's an average, Leo. Nobody returned seven tenths of a sweater.
+LEO: I'm going to choose to believe someone did.
+LEO: Wait, I want to push on bracketing. Ordering two sizes and sending one back is not a crime. Sizes are chaos!
+JUNE: It's not a crime. But it is costly. Every bracket is a guaranteed return.
+LEO: But whose fault is that? I'm a medium in one brand and a large in another, and in a third brand I'm apparently a small child. That's on the store, not me.
+JUNE: <laugh> Ugh. That's a good point, and I'll give it to you. Bracketing is partly a symptom of bad fit information. If stores fixed sizing, a lot of it would go away.
+LEO: Thank you. Put that on the record. Framed.
+JUNE: It's on the record. Wardrobing, though, I'm not moving on.
+LEO: No, that's fair, wardrobing is just borrowing with extra steps. Now give me the other side. The shopper's case.
+JUNE: The shopper's case is strong too. First, free returns were never really free. They were baked into prices. So a fee can feel like being charged twice.
+LEO: That's exactly what people online are saying. "I already paid for this promise."
+JUNE: Second, fees hit some people harder. If you live near a store, you walk it back and skip the fee. If you live far from one, or don't drive, mail is your only option.
+LEO: And the stores know that. It's basically a nudge to come in.
+JUNE: Partly. An in-store return saves them shipping, and you might buy something while you're there. Win, win, for them.
+LEO: And then there's just plain annoyance. People remember a bad return.
+JUNE: They really do. Seventy one percent of shoppers in that survey said a bad return experience makes them less likely to shop there again.
+LEO: Retailers are stuck, then. Be generous and eat the cost, or tighten up and lose loyal customers.
+JUNE: That's the bind. And the way many are trying to escape it is by not treating everyone the same.
+LEO: Meaning what?
+JUNE: Meaning your return policy depends on who you are. Macy's members return for free, others pay. And some retailers use outside services that score your return history.
+LEO: Wait, seriously? I have a return score?
+JUNE: You might. CNBC reported on a firm called The Retail Equation, which builds a score from data stores share with it. If your score looks risky, your return can be refused even if it follows the posted policy.
+LEO: Hang on. I'm not sure I buy that as fair. That's a secret credit score for sweaters.
+JUNE: I'll defend the idea a little. If a tiny group causes most of the abuse, targeting them lets stores keep things generous for everyone else.
+LEO: Sure, in theory. But in that same reporting, some shoppers said the data was wrong, and they couldn't even see it until they got turned away at the register.
+JUNE: That's the strongest objection, and honestly, it moves me. Targeting only works if it's accurate and you can check it. A score you can't see is a problem.
+LEO: And Best Buy actually stopped using that service, right?
+JUNE: CNBC reported Best Buy ended that relationship in twenty nineteen. And that tells you there's a real reputational cost here.
+LEO: Who wins and who loses in all this?
+JUNE: Winners: loyal members, people near stores, and honestly, careful shoppers who rarely return. Losers: people far from stores, people in between sizes, and anyone the algorithm decides looks suspicious.
+LEO: And the evidence on which approach actually works?
+JUNE: Still unclear. The survey data is retailers describing themselves. Nobody has a clean study yet on whether fees cut abuse or just push honest people to shop elsewhere.
+===
+LEO: Now, where does all this stuff actually go? Because I picture my bread maker going back on a shelf, good as new.
+JUNE: Some of it does. A lot doesn't. Retailers often sell big batches of returns to liquidators, who buy whole pallets sight unseen and resell them through discount stores or online.
+LEO: Oh, the pallet videos! People online buy a mystery pallet of returns and unbox it on camera.
+JUNE: It's a whole genre. Sometimes it's a great TV. Sometimes it's forty phone cases and a single left shoe.
+LEO: <laugh> The single left shoe is the most relatable thing I've heard all week.
+JUNE: And some of it ends up in the trash. The returns software company Optoro estimated about nine and a half billion pounds of returned goods went to landfills in twenty twenty two.
+LEO: Oof.
+JUNE: Now, a caveat. That's an estimate from a company that sells returns technology, so they have a reason to make the problem sound big. I'd treat it as an order of magnitude, not a precise number.
+LEO: Fair. So what's the hopeful version?
+JUNE: Recommerce. That's the industry word for reselling returns as open box or refurbished. In the new survey, eighty percent of shoppers said they'd consider buying something that had been returned.
+LEO: I'd buy it. Somebody else already did the regret for me.
+JUNE: Exactly the pitch. Pre-regretted merchandise.
+LEO: Give me your predictions. Clearly labeled, please.
+JUNE: Clearly labeled. My guess for the next year is more of what we're seeing. Longer windows on the front of the sign, more fees in the fine print.
+LEO: And five years out?
+JUNE: If I had to bet, a two tier system becomes normal. Free and easy returns as a perk for members and good customers. Fees or shorter windows for everyone else.
+LEO: Here's where I push back. Isn't that risky for them? The first big store that says "free for everybody, no tricks" could steal everyone's customers.
+JUNE: It could, and that's what would prove me wrong. If a major retailer goes fully free again and clearly gains market share, the tiered model won't hold.
+LEO: And ten years?
+JUNE: This one's pure speculation. I think the real fix is fewer returns in the first place. Better size information, honest product photos, maybe trying things on virtually. The cheapest return is the one that never happens.
+LEO: I'll believe consistent sizing when I see it.
+JUNE: Fair. That's why it's my ten year guess, not my one year guess.
+LEO: Let's make this useful for people at home this weekend. Somebody in Denver with a pile by the door.
+JUNE: Three things. Check the window today, because holiday windows vary a lot. Some stores take most holiday purchases until the end of January, but some categories, like phones or big appliances, can be much shorter.
+LEO: Big appliances can be really short, I've heard.
+JUNE: Home Depot gives major appliances forty eight hours, per USA Today. So if the new fridge hums weirdly, don't wait.
+LEO: Noted. Second?
+JUNE: If the store charges for mail returns, look at whether returning in person skips the fee. For JCPenney and Macy's, it does.
+LEO: And honestly, in Denver, a sunny day near fifty is a pretty good excuse to drive it over.
+JUNE: And third, keep the receipt or order confirmation. Fewer retailers say they require tags and receipts than a couple of years ago, but having them still makes everything smoother.
+===
+LEO: Time for the lightning round. Short answers. Ready?
+JUNE: Born ready. Well, generated ready.
+LEO: Gift receipts. Thoughtful or a little insulting?
+JUNE: Thoughtful. It says, I love you enough to let you reject me.
+LEO: Most returned gift in your imagination?
+JUNE: Anything labeled "one size fits all." It has never once fit all.
+LEO: Would you buy an open box item for yourself?
+JUNE: Constantly. Somebody else broke it in emotionally.
+LEO: Last one. My bread maker. Return, regift, or keep?
+JUNE: Leo, it's past every return window known to humanity. Bake the bread.
+LEO: I don't know how to bake bread.
+JUNE: There's a manual. It's in the box. The box has been in your closet for three years.
+LEO: <laugh> Okay, that's the endowment effect calling me out personally.
+===
+LEO: Let's land the plane. Is the era of free, easy returns ending? Give me three takeaways.
+JUNE: First, it's not ending, it's splitting. Returns are getting easier for some shoppers, like members or people near a store, and pricier for others. Read the fine print, not the headline.
+JUNE: Second, both sides have a real point. Abuse is real, around nine percent of returns by the industry's own estimate, and it costs everyone. But free returns were never really free, and a lot of bracketing comes from sizes that make no sense.
+JUNE: Third, the best long term answer isn't fees or secret scores. It's fewer returns to begin with, through better information. And if stores score shoppers, people should be able to see and fix their score.
+LEO: Should it end? I land where you did, I think. Keep it generous, go after the abuse, and do it out in the open.
+JUNE: I can live with that. And go bake that bread.
+LEO: Tonight. Probably. June, thanks for walking us through the warehouse.
+JUNE: Thanks for having me, Leo. Happy returns, everyone. In the nice sense.
+LEO: That's the Saturday Deep Dive on Mile High News Daily. Enjoy a sunny weekend, check those return windows, and the weekday show is back Monday morning. Take care.
