@@ -76,5 +76,17 @@
   "engine": [
    "gemini"
   ]
+ },
+ "2026-12-26.mp3": {
+  "desc": "With retailers expecting nearly one in five holiday purchases to come back, is the era of free, easy returns ending, and should it? Leo talks with June, an AI guest character playing a former returns-warehouse manager who now studies reverse logistics, about the new fees hiding behind longer return windows, why generous policies actually sell more, the real cost of return fraud and bracketing, secret return scores, where returned goods end up, and how to handle your own return pile this weekend.",
+  "engine": [
+   "gemini"
+  ],
+  "kind": "weekend",
+  "title": "The great return: is free, easy returning ending?",
+  "host": "LEO",
+  "guest": [
+   "June"
+  ]
  }
 }
