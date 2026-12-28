@@ -1,0 +1,121 @@
+MAYA: Hey, good morning, Denver! It's Monday, December twenty eighth, and this is Mile High News Daily. I'm Maya.
+LEO: And I'm Leo, and since we took the long holiday weekend off, this is the Monday catch-up edition. Everything since Friday morning, in one tidy package.
+MAYA: Tidy-ish. Let's start outside, because it is honestly lovely. Sunny today, a high right around fifty, and tonight we drop to the upper twenties.
+LEO: Fifty degrees in the last week of December. I'm not complaining, I'm just noting it for the record.
+MAYA: Noted. Tuesday's a little cooler, mid-to-upper forties with more clouds, and a weak disturbance could toss a few light snow showers at the mountains, but the metro stays dry. Then we warm up again: mid-fifties Wednesday and upper fifties on Thursday, New Year's Eve.
+LEO: Heading downtown for fireworks? It's a jacket night, not a parka night. Late evening temps in the low-to-mid thirties.
+MAYA: Exactly the right call. Here's what's coming up. The AI chip export bill is becoming law, but not the way the president said it would on Christmas Eve.
+LEO: Coinbase had a very expensive Christmas morning, and Amazon is quietly negotiating with the AI shopping bots it's been blocking for a year.
+MAYA: Plus the Broncos' heartbreaker against Buffalo, and the raises hitting Colorado paychecks on Friday. Let's go.
+===
+LEO: Tech first, and I feel like we've been covering this chip bill for a month.
+MAYA: About a week, but it's had more plot twists than a holiday movie. Quick refresher: Congress passed the Export Controls Modernization Act, unanimously in the Senate and three hundred thirty one to nothing in the House. On Christmas Eve, the president said he'd sign it. Then on Sunday he reversed course and said he won't sign it, but he also won't veto it. It becomes law without his signature.
+LEO: Wait, that's allowed? You can just... not sign it?
+MAYA: You can. It's rare, and it's basically a way of saying "I'm not stopping this, but I'm not putting my name on it either." In a post, he called the bill, quote, "not necessary," and argued it damages the relationship with China, would push China to build its own chips faster, and would hurt American farmers.
+LEO: And what does the bill actually do? Give me the version I could explain at a dinner party.
+MAYA: It sorts advanced chips into two buckets. The top-tier bucket, which includes Nvidia's Blackwell chips, can't be licensed for export to companies in China at all. The second bucket, which includes the older H two hundred chips, can be approved, but Commerce has to give Congress fifteen days' notice first. It also tries to close the back door where Chinese companies rent the same chips through cloud providers, and it requires tracking of advanced data center chips shipped overseas.
+LEO: The cloud rental thing sounds like the sneaky part.
+MAYA: It's the part that matters most long term, in my view. Blocking a box from being shipped is one thing. Blocking someone from renting computing power by the hour from a data center in a third country is much harder, and that's where enforcement gets messy. Here's my read on the bigger picture: when a bill passes with zero no votes and the president still distances himself from it, that tells you Congress and the White House see China trade very differently right now. Chip companies are now stuck between the two.
+LEO: And the market noticed. Chip stocks were down in early trading this morning, which we'll get to in Markets. People online mostly roasted the whiplash: "I'll sign it, I won't, it's law anyway."
+MAYA: <laugh> Fair. Next up, the story that was trending on X all weekend: a hidden device check inside the Claude Desktop app, which is made by Anthropic.
+LEO: This one had people pretty fired up.
+MAYA: It did. Developers from an unofficial project that builds plugins for the app dug into it and found an encrypted file. The key to unlock it, and the list of what to check, came from Anthropic's server. When they ran it offline on a Windows PC, they counted about a hundred fifty queries collecting details like the machine's ID, antivirus status, user names and open network ports. It even counted key presses and mouse movements over a five-second window, though not which keys were pressed.
+LEO: Okay, that's a lot of stuff for a chat app to want to know about my computer.
+MAYA: Anthropic's explanation, from Addy Osmani, who works on Claude Code there, is that it was a test on some accounts to catch account farms and people reselling access. He said it didn't read chats, and it's now switched off. He also said he pushed to have it turned off once he found out about it, and asked for "a higher bar" next time.
+LEO: Here's the skeptic's take, and it's a lot of what I saw online: "fighting fraud" is a reasonable goal, but you tell people. There was no setting to turn it off and no disclosure that clearly covered things like antivirus or keyboard activity.
+MAYA: And I think that's fair. The way I see it, the fraud problem is real for every subscription service; think about password sharing on streaming. But the fix that works long term is a clear notice and an opt-out, not something users have to reverse-engineer. Watch whether Anthropic explains how many accounts were tested and what data it kept, because that's still unanswered.
+LEO: Alright, enough AI. Give me something with actual money flying around.
+MAYA: Coinbase. On Christmas morning, someone exploited a bug in the way Coinbase processes deposits and walked off with what the company called "a small amount" of its own corporate cash.
+LEO: Small by whose standards?
+MAYA: <laugh> That's the question. Coinbase didn't give a number. Blockchain trackers following the money estimated it at roughly eighty million dollars, and Coinbase hasn't confirmed that figure. Coinbase's security chief, Jeff Lunglhofer, said the bug has been fixed and they're working to get the money back. And the important part for regular users: Coinbase says customer funds weren't touched and nobody got into customer accounts.
+LEO: Meaning if I've got a little crypto in there, I'm fine. The company's the one with the dent.
+MAYA: That's what they're saying. My take: the timing tells you something. Attackers love holidays because teams are thin and response is slower. And if the trackers are close, eighty million is real money even for Coinbase. The other thing to watch is the stock, because markets were closed Friday, so today is the first chance for shareholders to react.
+LEO: One more before we move on, and this one's for anybody who's ever fought with their internet provider. Amazon's satellite internet network, Amazon Leo, is way behind Starlink.
+MAYA: How far behind?
+LEO: According to the Financial Times, Amazon got through just over half of the twenty launches it planned this year, and it has roughly four hundred thirty satellites up there. Starlink has more than eleven thousand.
+MAYA: Oof. That's not a race, that's a lap.
+LEO: Right? But here's why I care. Starlink is already eating into rural broadband, and it's showing up as competition for cable and phone companies. A real second player would mean more pressure on prices. If Amazon can't get satellites up faster, that pressure stays weak for a while. My read: the bottleneck isn't the satellites, it's rockets. Whoever can launch the most, wins.
+MAYA: And SpaceX owns its own rockets. That's the whole ballgame right there.
+===
+MAYA: Let's talk money. Markets, Leo, catch us up on the short week.
+LEO: Holiday week, half-day on Christmas Eve, and it ended on a high note. On Thursday the Dow rose about nine tenths of a percent to roughly fifty thousand five hundred thirty nine, the S and P five hundred gained about seven tenths of a percent to around seven thousand four hundred thirty one, and the Nasdaq added about six tenths.
+MAYA: And for the whole week?
+LEO: The S and P was up about one point eight percent, the Dow almost two percent, and the Nasdaq about one point two. And for context, the AP points out the S and P is now within five percent of its all-time high, after falling nearly twelve percent below that peak earlier this month.
+MAYA: That's a big recovery in a few weeks. What's happening this morning?
+LEO: A little cold water. S and P futures are down roughly a third to half a percent, and Nasdaq futures were down closer to one percent. Chip makers are leading the way down before the open: Micron, Intel, AMD and Nvidia were each off more than two percent in early trading.
+MAYA: Because of the chip bill.
+LEO: Mostly, yes. And Asia felt it first. South Korea's Kospi fell about one point six percent, and Hong Kong's Hang Seng dropped about one percent. Both are full of chip suppliers, so they flinched first.
+MAYA: Here's how I'd frame it. Investors had mostly assumed this bill would become law; it passed unanimously. What changed over the weekend is the tone. When the president publicly says a bill hurts relations with China, people start wondering whether Beijing retaliates against US chip companies, and that's the risk the market is pricing.
+LEO: The counterpoint, though, is that this is a thin holiday week. A lot of traders are on a beach somewhere. Small moves can look bigger than they are.
+MAYA: Totally fair. Bond market?
+LEO: The ten-year Treasury yield was sitting around five point zero three percent at last check. That's high. That's the number that feeds into mortgage rates, so if you're house hunting, don't expect relief from that direction right now.
+MAYA: And crypto had a wild weekend, right?
+LEO: Bitcoin briefly climbed back above fifty thousand dollars over the weekend, and then gave it back. This morning it's around forty eight thousand, down about three percent in a day.
+MAYA: There's also the old "Santa Claus rally" idea floating around, the theory that stocks tend to rise in the last few trading days of the year and the first couple of the new one.
+LEO: People online love that one. Half of finance social media treats it like a law of physics, and the other half posts charts showing it misses all the time.
+MAYA: <sigh> Both camps are a little right. It's a pattern, not a promise, and we're not going to tell anyone what stocks will do. What I'd watch this week is simpler: how chip stocks trade today, and whether the Fed minutes on Wednesday shift expectations for rates. Which is our handoff.
+===
+LEO: Economy time. Maya, what's on the calendar for this short week?
+MAYA: Three things. Wednesday, the Federal Reserve releases the minutes from its December meeting. Thursday, New Year's Eve, we get weekly jobless claims. And Friday, New Year's Day, markets are closed.
+LEO: Remind me where the Fed is. Because I remember the word "hike," and that's not usually a fun word.
+MAYA: It's not. In December, the Fed raised its benchmark rate by a quarter point, to a range of four to four and a quarter percent, and the vote was unanimous. Inflation is still running above three percent, well over the Fed's two percent target, and Wall Street broadly expects another increase in January.
+LEO: But what do the minutes actually tell us? That meeting already happened.
+MAYA: Good question. The decision is old news, but the minutes show the argument. Did officials talk about one more hike, or a whole series? Did anybody worry about slowing the economy too much? Markets read those notes like tea leaves. My take: the key word to look for is how many officials think rates need to go higher for longer. If that's most of them, borrowing costs on car loans, credit cards and mortgages likely stay elevated well into next year.
+LEO: Which is the "wait, what does this mean for my wallet" part.
+MAYA: Exactly that. Now, the big global story over the weekend. Early this morning, the president announced that the US had carried out strikes on Cuba. He said a military facility and a naval shipyard in the Port of Havana were destroyed, and that the goal was to eliminate Cuba's drone and missile program. The AP notes it's not clear the island actually has such a program, and calls this the most direct confrontation between the two countries since the Bay of Pigs in nineteen sixty one.
+LEO: That's a huge headline. How are markets taking it?
+MAYA: Oil is barely moving. US crude is up just a hair, around eighty one dollars a barrel. Cuba isn't an oil producer that matters to global supply, so the market's focus is still on chips. Prices are still well above where they were before the Iran conflict began in February, when Brent crude was around seventy two dollars.
+LEO: And people are pretty split on this one, which is probably an understatement.
+MAYA: Very split, and it's a contested political decision, so we're not picking a side. Supporters of the move point to the administration's long-running pressure campaign against Cuba's government. Critics question the stated reason and worry about escalation. What I'd watch from an economic angle is whether this widens into anything that touches shipping or energy in the Caribbean.
+LEO: And the China piece ties back into the chip bill. The president's own argument was that the bill hurts the relationship with Beijing, including farm exports.
+MAYA: Right, and that's the thread into January. Trade with China touches everything from soybeans to smartphones, and mixed signals make it hard for businesses to plan.
+===
+LEO: Shopping now, and the post-Christmas returns lines are officially open.
+MAYA: They are, but the more interesting story is what's happening behind the scenes at Amazon. The Financial Times reported that Amazon is in talks with Meta and OpenAI about letting their AI shopping assistants plug into Amazon's store.
+LEO: Hold on. Isn't Amazon the company that has been blocking those bots?
+MAYA: For more than a year. It has blocked agents from both Meta and OpenAI, and last year it sued Perplexity after that company's browser let people place orders using their Prime accounts. But on December twenty first, Amazon signed its first deal with an outside shopping agent, a startup called Instinct. It can recommend products from Amazon's catalog, but you still finish the purchase on Amazon itself.
+LEO: Why the change of heart?
+MAYA: Here's the tension. Amazon makes a fortune on ads; the FT says ads are expected to be about a tenth of the roughly eight hundred thirty billion dollars in revenue Amazon expects this year. An AI agent that shops for you skips the scrolling, and the ads.
+LEO: Letting the bots in is like a mall letting you skip every store window.
+MAYA: Pretty much. That's why Amazon wants what it calls a "fair fee" for access to its data. And the talks are moving slowly. There's worry about data sharing, and about Meta eventually charging a commission of its own.
+LEO: Meanwhile, Walmart is doing the opposite?
+MAYA: Right. Walmart already lets Meta's assistant, ChatGPT and Google's Gemini shop on its sites. Andy Jassy, Amazon's CEO, said back in October that very few customers are shopping this way yet, and that Amazon expects its own Alexa for Shopping to be the main agent people use.
+LEO: I'll give the skeptic's take, because that's my job. I don't know anybody who lets a chatbot buy their groceries. A lot of people online say they'd never hand over their credit card to one.
+MAYA: And that's real; trust is the whole game. But my read is that Amazon isn't negotiating for today's shoppers. It's negotiating for five years from now. If it waits until these assistants are popular, it loses leverage. If it sets the toll now, it gets paid either way.
+LEO: Then the question to watch is the fee. Does Amazon make it cheap enough that the bots come in, or expensive enough that they stay out?
+MAYA: And whether shoppers end up paying for it somewhere down the line. That's the part nobody's said out loud yet.
+LEO: Practical note for the returns pile, though: check your deadline in the retailer's app before you drive over.
+===
+MAYA: Closer to home now. And Leo, I know you've been waiting to talk about Christmas.
+LEO: <sigh> I've been dreading it, actually. Broncos-Bills on Christmas Day, on Netflix, with the top seed in the AFC on the line. Denver lost, twenty four to twenty.
+MAYA: And it was brutal at the end.
+LEO: Brutal. Buffalo was trailing by three, and with just over a minute left Josh Allen hit DJ Moore for a forty six yard touchdown. Then on Denver's last drive, Pat Bryant fumbled, the Bills recovered, and that was it. Bills go to thirteen and two, Broncos fall to eleven and four.
+MAYA: And there was a streak, right?
+LEO: An NFL-record streak. Denver had won eighteen straight games decided by one score. That's over. The good news: CBS Sports projections still give Denver about a sixty three and a half percent chance at the number two seed.
+MAYA: Here's why it matters off the field too. Playoff home games are a big deal for downtown restaurants, bars, hotels and rideshare drivers. Holding onto the two seed is worth real money to the city.
+LEO: Reddit was, let's say, emotionally processing. Lots of "we'll see them in January" energy.
+MAYA: <laugh> As one does. Now, something that hits paychecks on Friday. New Year's Day brings the annual minimum wage increase. Colorado's statewide minimum goes to fifteen dollars and seventy one cents an hour, up from fifteen sixteen, about a three point six percent raise. The tipped minimum goes to twelve sixty nine.
+LEO: And Denver's higher, right?
+MAYA: It goes to nineteen dollars and eighty four cents an hour, up fifty five cents, and tipped food and drink workers in Denver go to sixteen eighty two.
+LEO: How do they decide these numbers? It's not like someone picks them out of a hat.
+MAYA: The state constitution ties the statewide wage to inflation every year, using the Consumer Price Index. My take: this is basically a cost-of-living adjustment. The restaurant industry argues these increases squeeze thin margins and show up in menu prices, and both of those things can be true at the same time.
+LEO: A couple of smaller laws starting Friday too. If you're under twenty one and want a learner's permit, you now need driver's education first. And when you renew your car registration, there's an optional five dollar fee, mostly to pay for wildlife crossings.
+MAYA: I love those wildlife overpasses. Elk deserve infrastructure.
+LEO: <laugh> Put it on a bumper sticker.
+MAYA: Now, a less cheerful number. A new report covered by Colorado Public Radio says job openings in Colorado are growing much more slowly than in the rest of the country. In September there were about one hundred thirty thousand eight hundred active job postings statewide. That's up four point four percent from a year earlier, compared with five point seven percent nationally.
+LEO: Okay, that's a gap, but not a crisis.
+MAYA: The recent trend is what caught my eye. Since June, openings in Colorado rose just two tenths of a percent, while the nation grew one point seven percent. Restaurant and retail openings are lagging the most. White-collar postings were up more than twelve percent, and engineering openings jumped almost twenty three percent. Boulder led the state with openings up about fifteen percent.
+LEO: If you're an engineer in Boulder, life is good. If you're looking for a retail job in Aurora, it's tougher.
+MAYA: That's the split. The report came from the Colorado Chamber Foundation and Aspen Technology Labs, and the foundation's executive director, Rachel Beck, flagged slower job growth and rising unemployment compared with the rest of the country as something to watch. Here's my read: Colorado has been one of the hot economies for a decade, and this looks like the cooling we've been hearing about in housing, now showing up in hiring. Slow hiring, higher wage floors and high rates squeeze small businesses from three sides.
+LEO: Speaking of squeezed, one quick business story. An Englewood construction company called Rize Construction filed for Chapter Seven bankruptcy earlier this month, meaning it's liquidating. BusinessDen reports hundreds of companies were left unpaid. They'd worked on the renovation of Barclay Towers downtown, plus a bunch of restaurants and gyms.
+MAYA: That's the ripple effect people don't see. When a general contractor folds, the electricians, drywall crews and suppliers wait in line for money they may never get.
+LEO: Rough way to end the year for those folks.
+===
+MAYA: Alright, that's the weekend catch-up. Three big ones to take with you. First, the chip export bill is becoming law without the president's signature.
+LEO: My takeaway: Congress and the White House are on different pages on China, and chip stocks are caught in the middle. Watch how they trade today.
+MAYA: Second, Amazon is negotiating with the AI shopping bots it's been blocking.
+LEO: The toll booth is going up before the traffic shows up. Smart, if you're Amazon.
+MAYA: And third, minimum wage raises hit Colorado on Friday, even as job openings here are cooling.
+LEO: Bigger paychecks for some, a tighter job market for others. Both stories are real.
+MAYA: Enjoy the sunshine, and have a safe and happy New Year's week. I'm Maya.
+LEO: I'm Leo. Bundle up a little for the fireworks, and we'll see you tomorrow on Mile High News Daily.
