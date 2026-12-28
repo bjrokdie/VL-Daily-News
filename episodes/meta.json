@@ -88,5 +88,11 @@
   "guest": [
    "June"
   ]
+ },
+ "2026-12-28.mp3": {
+  "desc": "Monday weekend catch-up. Weather: Sunny, high near 50, low upper 20s; mild and dry all week, upper 50s on New Year's Eve with fireworks-night temps in the low-to-mid 30s. Tech: Trump reverses and lets the unanimous AI chip export bill become law without his signature; hidden 'Umber Finch' device check in Claude Desktop sparks backlash, Anthropic says it was an anti-fraud test and turns it off; Coinbase loses corporate cash (trackers estimate ~$80M) to a Christmas Day deposit bug, customer funds safe; Amazon Leo has ~430 satellites vs Starlink's 11,000+. Markets: Christmas Eve half day, Dow +0.9% to ~50,539, S&P 500 +0.7% to ~7,431, S&P +1.8% for the week; futures lower Monday led by chips, Kospi -1.6%; 10-year ~5.03%; bitcoin tops $50K then slips to ~$48K. Economy: Fed minutes Wednesday after December hike to 4-4.25%, January hike expected; jobless claims Thursday, markets closed New Year's Day; US strikes Cuba's Havana port, oil barely moves near $81. E-commerce: Amazon in slow talks with Meta and OpenAI over letting their AI shopping agents in, wants a 'fair fee' after its first deal with startup Instinct. Colorado: Broncos fall 24-20 to Bills, 11-4, still favored for the No. 2 seed; minimum wage rises Jan. 1 to $15.71 statewide and $19.84 in Denver; job openings growth lags the nation; Englewood builder Rize Construction's Chapter 7 leaves hundreds unpaid.",
+  "engine": [
+   "gemini"
+  ]
  }
 }
