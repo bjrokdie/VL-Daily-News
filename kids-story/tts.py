@@ -125,7 +125,11 @@ def slow_down(audio, text):
 
 
 def tts(text, voice, prefer=None):
-    order = sorted(METHODS, key=lambda m: m[0] != prefer)  # 先用这一集已经在用的模型，音色和语速保持一致
+    if is_english(text):
+        # 英文开场用 3.1：语气更生动（比如 "LOUD noises!" 会读得很有感觉）；中文正文不受影响
+        order = sorted(METHODS, key=lambda m: m[0] != "gemini-3.1-flash-tts-preview")
+    else:
+        order = sorted(METHODS, key=lambda m: m[0] != prefer)  # 先用这一集已经在用的模型，音色和语速保持一致
     for model, fn in order:
         for attempt in range(3):
             try:
@@ -183,7 +187,9 @@ def main():
     parts, prefer = [], None
     for i, c in enumerate(chunks, 1):
         print(f"第 {i}/{len(chunks)} 块 ({len(c)} 字)")
-        audio, prefer = tts(c, voice, prefer)
+        audio, used = tts(c, voice, prefer)
+        if not is_english(c):
+            prefer = used
         parts += [audio, gap]
     if os.environ.get("INTRO", "musicbox") == "none":
         full = np.concatenate(parts)
