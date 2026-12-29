@@ -54,6 +54,10 @@ def req_interactions(model, text, voice):
 METHODS = [("gemini-2.5-flash-preview-tts", req_generate_content),
            ("gemini-3.1-flash-tts-preview", req_generate_content),
            ("gemini-3.8-flash-tts", req_interactions)]
+# 3.8 是每日新闻用的模型（每天只有 10 次免费额度），故事默认不用它，免得占掉新闻的额度；
+# 真要用时在环境变量里设 ALLOW_NEWS_MODEL=1
+if os.environ.get("ALLOW_NEWS_MODEL") != "1":
+    METHODS = [m for m in METHODS if m[0] != "gemini-3.8-flash-tts"]
 
 
 def find_audio(obj):
