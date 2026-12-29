@@ -69,12 +69,15 @@ def pcm_from_b64(b64):
 
 def check_audio(audio, text):
     """模型偶尔会返回大段静音或半截音频：时长不合理或有超过 4 秒的静音就判为失败。"""
-    n = len("".join(text.split()))
+    import re
+    cjk = len(re.findall(r"[\u4e00-\u9fff]", text))
+    words = len(re.findall(r"[A-Za-z]+", text))
+    est = cjk * 0.27 + words * 0.4  # 慢速讲故事大约的秒数
     dur = len(audio) / SR
-    if dur > n * 0.45 + 10:
-        return f"太长（{dur:.0f} 秒 / {n} 字）"
-    if dur < n * 0.12:
-        return f"太短（{dur:.0f} 秒 / {n} 字）"
+    if dur > est * 1.8 + 10:
+        return f"太长（{dur:.0f} 秒，预计约 {est:.0f} 秒）"
+    if dur < est * 0.4:
+        return f"太短（{dur:.0f} 秒，预计约 {est:.0f} 秒）"
     a = np.abs(np.asarray(audio, dtype=np.float32))
     win = int(SR * 0.1)
     if len(a) > win:
