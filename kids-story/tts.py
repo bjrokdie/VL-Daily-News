@@ -124,6 +124,13 @@ def slow_down(audio, text):
     return np.frombuffer(out, dtype=np.float32)
 
 
+def slow_down_by(audio, f):
+    out = subprocess.run(["ffmpeg", "-loglevel", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-",
+                          "-af", f"atempo={f:.3f}", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-"],
+                         input=np.asarray(audio, dtype=np.float32).tobytes(), capture_output=True, check=True).stdout
+    return np.frombuffer(out, dtype=np.float32)
+
+
 def tts(text, voice, prefer=None):
     if is_english(text):
         # 英文开场用 3.1：语气更生动（比如 "LOUD noises!" 会读得很有感觉）；中文正文不受影响
@@ -144,7 +151,7 @@ def tts(text, voice, prefer=None):
                         continue  # 同一模型再试一次
                     break
                 print(f"  ok: {model}, {len(audio)/SR:.1f}s")
-                return slow_down(audio, text), model
+                return audio, model
             except urllib.error.HTTPError as e:
                 print(f"  {model} HTTP {e.code}: {e.read().decode(errors='replace')[:300]}")
                 if e.code in (401, 403):
@@ -167,30 +174,89 @@ def music_box():
     return np.concatenate([note(f) if f else np.zeros(int(SR * .42)) for f in mel]).astype(np.float32)
 
 
+def median_f0(audio):
+    """人声的中位音高（Hz），用来发现两次生成之间声音不一致。"""
+    x = np.asarray(audio, dtype=np.float32)
+    fl, hop = int(SR * 0.04), int(SR * 0.02)
+    lo, hi = SR // 400, SR // 110
+    thr = 0.15 * (np.max(np.abs(x)) + 1e-9)
+    f0 = []
+    for i in range(0, len(x) - fl, hop * 3):
+        fr = x[i:i + fl]
+        if np.sqrt(np.mean(fr ** 2)) < thr * 0.3:
+            continue
+        ac = np.correlate(fr, fr, "full")[fl - 1:]
+        k = lo + int(np.argmax(ac[lo:hi]))
+        if ac[k] > 0.4 * ac[0]:
+            f0.append(SR / k)
+    return float(np.median(f0)) if f0 else 0.0
+
+
+def voiced_rms(audio):
+    x = np.asarray(audio, dtype=np.float32)
+    win = int(SR * 0.05)
+    lv = np.sqrt(np.mean(x[: len(x) // win * win].reshape(-1, win) ** 2, axis=1))
+    return float(np.mean(lv[lv > 0.2 * lv.max()])) if len(lv) else 1.0
+
+
 def main():
+    import re
     src, out = sys.argv[1], sys.argv[2]
     voice = sys.argv[3] if len(sys.argv) > 3 else "Sulafat"
     if not KEY:
         raise SystemExit("没有 GEMINI_API_KEY")
     paras = [p.strip() for p in open(src, encoding="utf-8").read().split("\n\n") if p.strip()]
-    # 每块约 450 字（CHUNK_CHARS 可调）：太长的一段模型偶尔会读出大段静音
+    # 中文正文尽量一次读完（CHUNK_CHARS 默认 1200 字）：分几次生成，每次的音色、音高会有差别，听起来像换了人
     chunks, cur = [], ""
     for p in paras:
         if is_english(p):  # 英文开场单独一段读，不影响后面中文的语速
             if cur: chunks.append(cur); cur = ""
             chunks.append(p + "\n\n"); continue
-        if cur and len(cur) + len(p) > int(os.environ.get("CHUNK_CHARS", "450")):
+        if cur and len(cur) + len(p) > int(os.environ.get("CHUNK_CHARS", "1200")):
             chunks.append(cur); cur = ""
         cur += p + "\n\n"
     if cur: chunks.append(cur)
-    gap = np.zeros(int(SR * 0.8), dtype=np.float32)
-    parts, prefer = [], None
+
+    audios, prefer, ref_f0 = [], None, None
     for i, c in enumerate(chunks, 1):
         print(f"第 {i}/{len(chunks)} 块 ({len(c)} 字)")
         audio, used = tts(c, voice, prefer)
         if not is_english(c):
             prefer = used
-        parts += [audio, gap]
+            f0 = median_f0(audio)
+            if ref_f0 is None:
+                ref_f0 = f0
+            else:
+                # 和第一段中文比音高，差太多（>7%）就重新生成，最多再试两次，留最接近的
+                best = (abs(f0 - ref_f0) / ref_f0, audio)
+                for _ in range(2):
+                    if best[0] <= 0.07:
+                        break
+                    print(f"  音高 {f0:.0f} Hz，和前面 {ref_f0:.0f} Hz 差太多，重新生成")
+                    a2, _m = tts(c, voice, prefer)
+                    f0 = median_f0(a2)
+                    best = min(best, (abs(f0 - ref_f0) / ref_f0, a2), key=lambda b: b[0])
+                audio = best[1]
+                print(f"  音高差 {best[0]*100:.0f}%")
+        audios.append((c, audio))
+
+    # 中文各段：音量对齐第一段，再用同一个倍数统一放慢（每段不同倍数也会听起来不一样）
+    zh = [(c, a) for c, a in audios if not is_english(c)]
+    if zh:
+        ref = voiced_rms(zh[0][1])
+        cjk = sum(len(re.findall(r"[\u4e00-\u9fff]", c)) for c, _ in zh)
+        dur = sum(len(a) for _, a in zh) / SR
+        cps = cjk / max(dur, 1e-3)
+        factor = max(0.85, TARGET_CPS / cps) if cps > TARGET_CPS * 1.06 else 1.0
+        print(f"中文语速 {cps:.2f} 字/秒，统一放慢倍数 {factor:.2f}")
+    gap = np.zeros(int(SR * 0.8), dtype=np.float32)
+    parts = []
+    for c, a in audios:
+        if not is_english(c):
+            a = np.asarray(a, dtype=np.float32) * (ref / max(voiced_rms(a), 1e-6))
+            if factor < 1.0:
+                a = slow_down_by(a, factor)
+        parts += [a, gap]
     if os.environ.get("INTRO", "musicbox") == "none":
         full = np.concatenate(parts)
     else:
