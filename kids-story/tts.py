@@ -13,6 +13,9 @@ import soundfile as sf
 
 SR = 24000
 KEY = os.environ.get("GEMINI_API_KEY", "")
+# 英文段落（每集开头给孩子的简短英文介绍）用英文的语气说明
+STYLE_EN = ("a warm, gentle, cheerful big-sister voice talking to a six-year-old at bedtime, "
+            "relaxed and unhurried pace, clear and friendly")
 STYLE = ("温柔、亲切、有画面感的睡前故事语气，像妈妈给四到八岁的孩子讲故事，语速稍慢，"
          "角色说话时稍微变换语气，拟声词读得生动有趣")
 
@@ -23,10 +26,17 @@ def http(url, body):
     return json.load(urllib.request.urlopen(req, timeout=600))
 
 
+def is_english(text):
+    import re
+    return len(re.findall(r"[\u4e00-\u9fff]", text)) < len(re.findall(r"[A-Za-z]+", text))
+
+
 def req_generate_content(model, text, voice):
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+    prompt = (f"Read the following aloud in {STYLE_EN}. Chinese words in it are read in natural Mandarin:\n\n{text}"
+              if is_english(text) else f"请用{STYLE}的语气朗读以下内容（语速慢一点，每句话之间稍微停一下）：\n\n{text}")
     return http(url, {
-        "contents": [{"parts": [{"text": f"请用{STYLE}的语气朗读以下内容：\n\n{text}"}]}],
+        "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"responseModalities": ["AUDIO"],
                              "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}})
 
@@ -35,13 +45,14 @@ def req_interactions(model, text, voice):
     return http("https://generativelanguage.googleapis.com/v1beta/interactions", {
         "model": model,
         "input": [{"type": "user_input", "content": [{"type": "text", "text": text,
-                   "annotations": [{"type": "speech_metadata", "style": STYLE}]}]}],
+                   "annotations": [{"type": "speech_metadata", "style": STYLE_EN if is_english(text) else STYLE}]}]}],
         "response_format": {"type": "audio"},
         "generation_config": {"speech_config": [{"voice": voice}]}})
 
 
-METHODS = [("gemini-3.1-flash-tts-preview", req_generate_content),
-           ("gemini-2.5-flash-preview-tts", req_generate_content),
+# 2.5 的中文语速最接近想要的慢速（约每秒 2.4 字），放第一；3.1 读得偏快
+METHODS = [("gemini-2.5-flash-preview-tts", req_generate_content),
+           ("gemini-3.1-flash-tts-preview", req_generate_content),
            ("gemini-3.8-flash-tts", req_interactions)]
 
 
@@ -92,8 +103,30 @@ def check_audio(audio, text):
     return ""
 
 
-def tts(text, voice):
-    for model, fn in METHODS:
+TARGET_CPS = 2.4  # 中文目标语速：每秒约 2.4 个汉字（含句间停顿）
+
+
+def slow_down(audio, text):
+    """中文读得太快时，用 ffmpeg atempo 放慢（音调不变），最多放慢到 0.85 倍。"""
+    import re
+    if is_english(text):
+        return audio
+    cjk = len(re.findall(r"[\u4e00-\u9fff]", text))
+    dur = len(audio) / SR
+    cps = cjk / max(dur, 1e-3)
+    if cps <= TARGET_CPS * 1.06:
+        return audio
+    f = max(0.85, TARGET_CPS / cps)
+    print(f"  语速 {cps:.2f} 字/秒，放慢到 {f:.2f} 倍")
+    out = subprocess.run(["ffmpeg", "-loglevel", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-",
+                          "-af", f"atempo={f:.3f}", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-"],
+                         input=np.asarray(audio, dtype=np.float32).tobytes(), capture_output=True, check=True).stdout
+    return np.frombuffer(out, dtype=np.float32)
+
+
+def tts(text, voice, prefer=None):
+    order = sorted(METHODS, key=lambda m: m[0] != prefer)  # 先用这一集已经在用的模型，音色和语速保持一致
+    for model, fn in order:
         for attempt in range(3):
             try:
                 b64 = find_audio(fn(model, text, voice))
@@ -107,7 +140,7 @@ def tts(text, voice):
                         continue  # 同一模型再试一次
                     break
                 print(f"  ok: {model}, {len(audio)/SR:.1f}s")
-                return audio
+                return slow_down(audio, text), model
             except urllib.error.HTTPError as e:
                 print(f"  {model} HTTP {e.code}: {e.read().decode(errors='replace')[:300]}")
                 if e.code in (401, 403):
@@ -139,15 +172,19 @@ def main():
     # 每块约 450 字（CHUNK_CHARS 可调）：太长的一段模型偶尔会读出大段静音
     chunks, cur = [], ""
     for p in paras:
+        if is_english(p):  # 英文开场单独一段读，不影响后面中文的语速
+            if cur: chunks.append(cur); cur = ""
+            chunks.append(p + "\n\n"); continue
         if cur and len(cur) + len(p) > int(os.environ.get("CHUNK_CHARS", "450")):
             chunks.append(cur); cur = ""
         cur += p + "\n\n"
-    chunks.append(cur)
+    if cur: chunks.append(cur)
     gap = np.zeros(int(SR * 0.8), dtype=np.float32)
-    parts = []
+    parts, prefer = [], None
     for i, c in enumerate(chunks, 1):
         print(f"第 {i}/{len(chunks)} 块 ({len(c)} 字)")
-        parts += [tts(c, voice), gap]
+        audio, prefer = tts(c, voice, prefer)
+        parts += [audio, gap]
     if os.environ.get("INTRO", "musicbox") == "none":
         full = np.concatenate(parts)
     else:
