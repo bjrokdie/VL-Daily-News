@@ -67,6 +67,28 @@ def pcm_from_b64(b64):
     return np.frombuffer(raw, dtype="<i2").astype(np.float32) / 32768.0
 
 
+def check_audio(audio, text):
+    """模型偶尔会返回大段静音或半截音频：时长不合理或有超过 4 秒的静音就判为失败。"""
+    n = len("".join(text.split()))
+    dur = len(audio) / SR
+    if dur > n * 0.45 + 10:
+        return f"太长（{dur:.0f} 秒 / {n} 字）"
+    if dur < n * 0.12:
+        return f"太短（{dur:.0f} 秒 / {n} 字）"
+    a = np.abs(np.asarray(audio, dtype=np.float32))
+    win = int(SR * 0.1)
+    if len(a) > win:
+        lvl = a[: len(a) // win * win].reshape(-1, win).max(axis=1)
+        quiet = lvl < 0.01 * (lvl.max() + 1e-9)
+        run = best = 0
+        for q in quiet:
+            run = run + 1 if q else 0
+            best = max(best, run)
+        if best * 0.1 > 4:
+            return f"中间有 {best*0.1:.0f} 秒静音"
+    return ""
+
+
 def tts(text, voice):
     for model, fn in METHODS:
         for attempt in range(3):
@@ -75,6 +97,12 @@ def tts(text, voice):
                 if len(b64) < 1000:
                     raise ValueError("响应里没有音频")
                 audio = pcm_from_b64(b64)
+                bad = check_audio(audio, text)
+                if bad:
+                    print(f"  {model} 音频异常：{bad}")
+                    if attempt < 2:
+                        continue  # 同一模型再试一次
+                    break
                 print(f"  ok: {model}, {len(audio)/SR:.1f}s")
                 return audio
             except urllib.error.HTTPError as e:
@@ -105,10 +133,10 @@ def main():
     if not KEY:
         raise SystemExit("没有 GEMINI_API_KEY")
     paras = [p.strip() for p in open(src, encoding="utf-8").read().split("\n\n") if p.strip()]
-    # 每块约 1500 字：2–3 分钟的稿子一次请求读完，省额度，声音也更连贯
+    # 每块约 450 字（CHUNK_CHARS 可调）：太长的一段模型偶尔会读出大段静音
     chunks, cur = [], ""
     for p in paras:
-        if cur and len(cur) + len(p) > 1500:
+        if cur and len(cur) + len(p) > int(os.environ.get("CHUNK_CHARS", "450")):
             chunks.append(cur); cur = ""
         cur += p + "\n\n"
     chunks.append(cur)
@@ -117,8 +145,11 @@ def main():
     for i, c in enumerate(chunks, 1):
         print(f"第 {i}/{len(chunks)} 块 ({len(c)} 字)")
         parts += [tts(c, voice), gap]
-    m = music_box()
-    full = np.concatenate([m, np.zeros(int(SR * .4), dtype=np.float32), *parts, m * np.linspace(1, .3, len(m))])
+    if os.environ.get("INTRO", "musicbox") == "none":
+        full = np.concatenate(parts)
+    else:
+        m = music_box()
+        full = np.concatenate([m, np.zeros(int(SR * .4), dtype=np.float32), *parts, m * np.linspace(1, .3, len(m))])
     full = (full / np.max(np.abs(full)) * 0.9 * 32767).astype(np.int16)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", "-",
                     "-af", "loudnorm=I=-16:TP=-1.5", "-ar", "44100", "-b:a", "128k", out],

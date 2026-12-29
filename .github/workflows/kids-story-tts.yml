@@ -9,6 +9,9 @@ on:
       voice:
         description: "Gemini 声音（如 Sulafat 温暖 / Vindemiatrix 温柔 / Achernar 轻柔 / Leda 年轻）"
         default: "Sulafat"
+      intro:
+        description: "片头片尾：musicbox（八音盒《小星星》）或 none（只要人声）"
+        default: "musicbox"
 
 permissions:
   contents: write
@@ -25,6 +28,7 @@ jobs:
       - name: Generate audio
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          INTRO: ${{ inputs.intro }}
         run: |
           name="${{ inputs.story }}"
           python kids-story/tts.py "kids-story/stories/$name" "kids-story-${name%.txt}-${{ inputs.voice }}.mp3" "${{ inputs.voice }}"
