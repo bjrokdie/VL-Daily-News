@@ -1,0 +1,129 @@
+MAYA: Hey, good morning, Denver! It's Tuesday, December twenty ninth, and this is Mile High News Daily. I'm Maya.
+LEO: And I'm Leo. Two days left in the year, and I still haven't finished my leftovers.
+MAYA: You have a plan for that, I'm sure. Weather first. Today's a touch cooler than yesterday, highs in the mid to upper forties, some high clouds drifting over, but it stays dry with light winds. Tonight we slip back into the twenties.
+LEO: Any wind drama?
+MAYA: Not today, the breeze stays gentle. And then we warm right back up. New Year's Eve looks like mid to upper fifties, and New Year's Day stays mild, in the mid fifties.
+LEO: Mid fifties on January first. I'm going to wear shorts just to annoy my relatives back east.
+MAYA: Enjoy it, because forecasters are eyeing a possible storm this coming weekend, Saturday into Sunday. The track is still very uncertain, so file that under "check back later."
+LEO: Filed. Here's what's coming up. HBO's Harry Potter show just smashed a record, and it says a lot about who owns your streaming apps now.
+MAYA: A budget delivery company behind a lot of those cheap online orders collapsed right before Christmas, and there's a lawsuit claiming it wasn't an accident.
+LEO: Plus a record trade gap, and why Colorado's electric car goal is drifting out of reach. Let's get into it.
+===
+MAYA: Tech first, and I want to start with Harry Potter, because the internet has been losing its mind about it.
+LEO: My entire TikTok feed is people in wizard robes. On the couch. Eating ham.
+MAYA: <laugh> That tracks. The new HBO series premiered on Christmas Day with two episodes, and the company says forty six point eight million people around the world watched in the first three days.
+LEO: Wait, how does that compare?
+MAYA: The old HBO record holder was House of the Dragon, at twenty eight point eight million. That's about eighteen million more. That number blends traditional HBO cable viewing, measured by Nielsen, with HBO Max's own streaming data. HBO Max also says it had its biggest day of new sign-ups ever.
+LEO: And the person doing the victory lap is David Ellison, right? Not the old Warner Bros. folks.
+MAYA: Right, and that's the part I find most interesting. Ellison's company, Skydance, took control of HBO when it bought Warner Bros. Discovery in October. Which means the biggest premiere in HBO history landed just a couple of months into a brand-new owner. For a company that just spent heavily on a huge acquisition, that's a very welcome headline.
+LEO: Some people online are saying the show is just a remake of movies everybody already owns. Why would anyone pay for it?
+MAYA: That's the skeptic's case, and it's fair. But here's my read. A familiar story is the whole point. Streaming companies are desperate for the kind of show that gets the whole family on the couch and signing up over a holiday. Brand-new ideas are risky; a beloved story with a built-in audience is about as close to a sure thing as TV gets.
+LEO: The way I see it, the real test isn't the premiere. It's a few weeks from now, when nobody's on vacation and the free time is gone.
+MAYA: Totally agree. The number that matters is whether those new sign-ups are still paying in the spring, once the holiday glow wears off. Plenty of people subscribe for one show and cancel the minute it's over.
+LEO: Next one's for anyone who uses Gmail as a hub for their other email accounts.
+MAYA: Yes, quick public service announcement. Google is shutting off two features in January. One is Gmailify, which let an outside account like Yahoo or Outlook borrow Gmail's spam filtering and search. The other is the setting that pulls in mail from another account, the old "check mail from other accounts" option.
+LEO: So what do I do if that's how I read my old email?
+MAYA: Google's suggestions are to set up automatic forwarding from the other provider, or add the account directly in the Gmail app on your phone. Mail that already synced stays put.
+LEO: My take? This is one of those changes that sounds tiny until it silently stops your bank statements from showing up.
+MAYA: Which is why it's worth ten minutes this week, before the switch flips.
+LEO: Alright, the AI part of the show. Google made a move on encryption.
+MAYA: Google DeepMind says it's begun rolling out safeguards on its Gemini models to stop them from helping people break widely used encryption. It also plans to update its rules to explicitly ban using Gemini to weaken common cryptography. It still allows things like helping companies move to quantum-safe encryption, reviewing code for security bugs, and studying classic textbook code-breaking.
+LEO: We talked last week about Anthropic putting limits like this on its newest model. So is this everyone now?
+MAYA: It's becoming the pattern. Earlier this month OpenAI and Anthropic jointly disclosed that they'd found mathematical weaknesses in some cryptography. According to the Financial Times, those findings didn't crack the standard RSA encryption that protects so much of the web. But both labs moved up their deadlines for switching to quantum-resistant methods to the first half of next year.
+LEO: Here's the skeptic in me. Did Google actually show that Gemini could break anything?
+MAYA: No, and that's worth saying plainly. Google didn't announce a new breakthrough or offer evidence that Gemini could break something like Bitcoin's signatures. It also admitted the filters might sometimes block legitimate requests, and it didn't say when the rollout would finish.
+LEO: Part safety, part PR, then?
+MAYA: My read is it's mostly insurance. Once one big lab draws a line, nobody wants to be the company whose model helped crack someone's bank. The real question for the next few months is whether security researchers start complaining that these filters get in their way.
+LEO: One more quick AI item, and it's a little bit of tech drama. Elon Musk versus a newspaper.
+MAYA: Last week the New York Times reported that SpaceX, which now includes Musk's AI company xAI, could spend roughly two hundred fifty billion dollars on Nvidia chips next year, and that Nvidia had given SpaceX unusually big rebates. Musk replied on X that, as far as he knows, SpaceX pays "the same price as everyone else."
+LEO: And meanwhile Nvidia's CEO, Jensen Huang, said on a podcast that Nvidia is going to be "a frontier AI model company."
+MAYA: Which is the twist. Nvidia's biggest reported customer builds AI models, and now Nvidia wants to build serious AI models too. Huang was careful to say rivals like OpenAI and Anthropic will be very good at general models, but still.
+LEO: Here's the thing I'm curious about. Whether a chip supplier can compete with its own best customers and keep them happy. That's a hard trick in any industry.
+MAYA: It is, and that's tech.
+===
+LEO: To the markets. Maya, a sleepy holiday week, so everything was boring, right?
+MAYA: Mostly calm, a little red. On Monday, the S and P five hundred slipped about two tenths of a percent to seven thousand four hundred nineteen. The Dow lost fifty seven points, about a tenth of a percent, to fifty thousand four hundred eighty two. And the tech-heavy Nasdaq fell four tenths of a percent. Smaller companies in the Russell two thousand dipped about three tenths.
+LEO: A whole lot of nothing, in other words.
+MAYA: A whole lot of not much, yes. Which is pretty typical for the week between Christmas and New Year's, when a lot of traders are on the ski slopes.
+LEO: What pushed things lower?
+MAYA: Two main worries. Chip stocks are still digesting the new law tightening AI chip exports to China, and investors were weighing the US military strike on Cuba. Utilities were the weakest sector, and energy did better than the rest.
+LEO: And crypto had a rough day again.
+MAYA: Yeah. Bitcoin fell a bit over one percent to around forty eight thousand six hundred dollars. Coinbase and Robinhood shares each dropped more than three and a half percent. And Strategy, the company that's basically turned itself into a giant bitcoin piggy bank, fell about three and a half percent after a filing showed it paused its bitcoin buying last week.
+LEO: Strategy not buying bitcoin? That's like a bakery not making bread.
+MAYA: <laugh> Pretty much. Instead, it spent about two hundred forty three million dollars buying back some of its preferred stock. And here's my read on why people noticed. That company has been one of the steadiest buyers in the market, so even a one-week pause gets interpreted as a signal, whether or not it is one.
+LEO: People on crypto Twitter were definitely reading tea leaves on that one.
+MAYA: Of course. But one week isn't a trend. The tell will be whether the pause continues into January.
+LEO: Bonds and gold?
+MAYA: The ten-year Treasury yield is sitting around five point oh four percent this morning, which is still high, and that matters for mortgage rates. Gold fell about one percent Monday to roughly three thousand six hundred dollars an ounce.
+LEO: And this morning?
+MAYA: Futures are just slightly lower, with the Nasdaq futures down about a quarter of a percent. Oil is roughly flat, with US crude near eighty dollars a barrel.
+LEO: We're in the so-called Santa Claus rally window too, the last few trading days of the year plus the first couple of January.
+MAYA: We are, and so far Santa's running late. But honestly, with thin holiday trading, I wouldn't read too much into a two-tenths-of-a-percent day in either direction.
+LEO: Noted. No sleigh-based predictions from us.
+===
+MAYA: Let's talk about the bigger economy, and I'll start with a number that surprised a lot of economists.
+LEO: Go for it.
+MAYA: The US goods trade deficit in November hit one hundred sixty two point seven billion dollars. That's the widest monthly gap for goods since the government started keeping this series in nineteen eighty nine.
+LEO: Oof. And forecasters were expecting what?
+MAYA: Around one hundred forty seven billion, so this was a big miss. Exports fell three percent, to about two hundred eleven billion. Imports rose almost two percent, to about three hundred seventy four billion, led by a jump of more than five percent in capital goods. That's equipment businesses buy to run and expand.
+LEO: For regular people, why should I care about the trade gap?
+MAYA: Two reasons. First, a wider gap subtracts from economic growth in the official math, so it could shave the fourth-quarter GDP number we get early next year. Second, it's a reminder that tariffs haven't shrunk our appetite for imports. Businesses are still buying a lot of equipment from abroad.
+LEO: Here's the counterpoint people make, though. If companies are importing machines, they're investing, right? That's not all bad.
+MAYA: That's a fair point, and I think it's the most important nuance here. Buying gear to build things is a very different story from a shopping binge. My read is the headline looks scary, but the details are more mixed.
+LEO: Any other data?
+MAYA: A survey of Texas factories from the Dallas Fed slipped into slightly negative territory in December, at minus one point nine, when forecasters expected a positive reading. And tomorrow we get the minutes from the Fed's December meeting. Traders put about eighty two percent odds on another quarter-point rate hike in January.
+LEO: Which, for the mortgage crowd, is not what anyone wants to hear.
+MAYA: No. Remember, the Fed already raised rates in December, to a range of four to four and a quarter percent, because inflation has been running hot. The minutes will show how many officials were already itching for the next move, and how worried they are about prices versus jobs.
+LEO: So if you're house hunting in Denver this winter...
+MAYA: Don't count on rates falling soon. That's the honest version.
+LEO: And we should talk about Cuba, because it's the top thing people are talking about online right now.
+MAYA: It is. Before dawn on Monday, US warplanes struck a naval shipyard in Havana. The administration says it was targeting a Cuban missile and drone program it calls a direct threat. The Associated Press notes the US hasn't provided evidence of those capabilities. Cuba's president, Miguel Díaz-Canel, denied having offensive weapons and called it an "international crime." Cuba then cut its remaining diplomatic ties and ordered American diplomats to leave.
+LEO: And President Trump said, "We're not finished."
+MAYA: He did, and he has also called it the first phase. The AP describes it as the most significant US military action against Cuba since the Bay of Pigs in nineteen sixty one.
+LEO: People online are deeply split on this one, and I don't think we're going to settle it here.
+MAYA: We're not, and we won't take a side. Supporters say the administration is acting before a threat gets closer to Florida. Critics say there's been no public evidence and worry about a wider conflict. On the economic side, the market reaction so far has been small, with oil barely moving. The things to keep an eye on are whether there are more strikes, and whether shipping or travel in the region gets affected.
+===
+LEO: E-commerce now, and Maya, I need you to explain where my package is.
+MAYA: Did you order something cheap online in early December that never showed up?
+LEO: <sigh> Maybe a phone case. Maybe two.
+MAYA: Then this might be your story. A company called UniUni, a low-cost delivery carrier that handled a lot of lightweight packages, shut down its US operations on December sixteenth. It relied on gig drivers and subcontractors, and its business grew on the back of bargain marketplaces like Shein, Temu and TikTok Shop.
+LEO: Shut down right before Christmas? That's brutal.
+MAYA: Really brutal timing. Trade outlet FreightWaves had reported that more than a million parcels could end up stuck in its facilities and others. A competitor, Gofo, says it'll finish those deliveries, but the sellers have to pay for that second trip.
+LEO: Somebody's paying twice for the same delivery, then.
+MAYA: Pretty much. And now there's a lawsuit. A UniUni investor called Oakmount Holdings has sued Gofo in federal court in California, claiming the two companies quietly agreed to carve up the US and Canadian markets, and that the shutdown happened "by design." It's seeking up to forty five million dollars. Gofo says the claims are without merit and it will fight them.
+LEO: And these are claims, right? Nothing's been proven.
+MAYA: Right, nothing's been decided by a court. And it got worse for UniUni after the suit was filed: it went into receivership in Canada and shut down there too, laying off hundreds of workers.
+MAYA: And the numbers show how fast UniUni shrank. It was moving more than a million packages a day in late July, and about half that by late November.
+LEO: Why should anyone care beyond their missing phone case?
+MAYA: Here's my take. Super cheap shipping is built on thin margins and fragile networks. When one of these carriers fails, the shopper finds out last. And with fewer players, the survivors gain pricing power. Gofo already announced a general rate increase of five point two percent for next year.
+LEO: That two-dollar phone case might quietly become a four-dollar phone case.
+MAYA: It could, at least for the shipping part. And a practical tip: if your order never arrived, contact the seller or the marketplace first, not the carrier. They're the ones on the hook.
+===
+LEO: Home turf now. Colorado and Denver.
+MAYA: Let's start with electric cars. Governor Polis set a goal of nine hundred forty thousand electric vehicles on Colorado roads by twenty thirty. The head of the Colorado Energy Office, Will Toor, now says the state will probably end up somewhere between six hundred thousand and seven hundred thousand.
+LEO: Where are we today?
+MAYA: Roughly two hundred twenty thousand electric and plug-in hybrid vehicles, about three and a half percent of what's on the road. And sales fell hard this year. Coloradans bought about sixty nine thousand in twenty twenty five, and this year it's roughly half that.
+LEO: What happened?
+MAYA: The big one is that the federal seven thousand five hundred dollar tax credit ended in September of last year. At the same time, Colorado's own credit dropped to seven hundred fifty dollars. Before, buyers could stack them for real money.
+LEO: Is anything changing?
+MAYA: Yes, starting in January. The state credit goes up to two thousand dollars for new EVs priced up to fifty thousand, plus another two thousand five hundred for cars under forty thousand. And there's a lottery: six hundred people can win a three thousand dollar credit, with applications open January fourth through eighth.
+LEO: A lottery for a car rebate. Very Colorado.
+MAYA: <laugh> My read is the state is aiming the money at cheaper cars on purpose, because the buyers who wanted a sixty-thousand-dollar EV already have one. The next wave has to be ordinary commuters.
+LEO: And here's the counterpoint, and I see it on r slash Denver constantly. People say the problem isn't the rebate, it's that EVs are still too expensive and charging at apartments is a pain.
+MAYA: That's real. Even in a city where plenty of people want one, renters without a garage or a charger at home are a tough sell. My test is simple: do sales actually jump in the first few months of next year once the bigger credit kicks in? If not, the problem is bigger than money.
+LEO: Quick one for the THC seltzer fans. The federal ban on most hemp-derived THC products took effect earlier this month.
+MAYA: Right. It limits hemp products to point four milligrams of THC per package, which wipes out most of those drinks and gummies sold outside dispensaries. One Denver hemp manufacturer, EVG Extracts, says its revenue has dropped by half since the ban was announced, and Total Wine says it's stopped selling THC products.
+LEO: And Colorado's rules?
+MAYA: Unchanged, but a state memo warns that products legal under Colorado law may not pass federal law, so businesses have to figure out what they can still sell. The question I'd ask: do some of those customers just shift to licensed dispensaries, which could actually help Colorado's struggling marijuana shops? That's what some dispensary owners are hoping for.
+LEO: And finally, Nuggets news. They waived DeMar DeRozan on Monday.
+MAYA: DeRozan signed a one-year, veteran's minimum deal this summer, but he never started a game and was averaging under ten points. Reports said he'd grown frustrated with his role. And then last night the Nuggets lost to Minnesota, one thirteen to one oh one, ending a four-game win streak, even with Nikola Jokić scoring thirty two.
+LEO: My take: a six-time All-Star coming off the bench was always going to be awkward, especially on a minimum deal. Cleaner to part ways now than at the trade deadline.
+MAYA: Agreed. It frees up a roster spot, and that's the thing to watch.
+===
+LEO: That's the show. Quick recap?
+MAYA: Harry Potter set an HBO record with forty six point eight million viewers in three days. My takeaway: familiar stories are the streaming industry's safest bet, but the test is whether people stay subscribed.
+LEO: A budget delivery company collapsed before Christmas, with a lawsuit claiming it was a planned market split. My takeaway: cheap shipping has hidden costs, and fewer carriers can mean higher prices.
+MAYA: And the goods trade deficit hit a record in November. My takeaway: scary headline, more mixed details, since a lot of it is business equipment.
+LEO: Enjoy the mild weather, check your Gmail settings, and go find your missing packages.
+MAYA: Thanks for spending your morning with us. This has been Mile High News Daily. Have a great Tuesday, Denver!
+LEO: See you tomorrow, everybody.
