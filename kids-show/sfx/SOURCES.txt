@@ -1,0 +1,7 @@
+All clips are CC0, from freesound.org via ESC-50 (github.com/karolpiczak/ESC-50):
+- [3-257858-A.ogg]: clip derived from Pig_Grunts_Snorts_Breathing_Hackney_City_Farm.wav (http://www.freesound.org/people/tompallant/sounds/257858/) by tompallant [CC0]
+- [3-163727-A.ogg]: clip derived from Cow mooing in south of France (Limousin) (http://www.freesound.org/people/felix.blume/sounds/163727/) by felix.blume [CC0]
+- [3-164592-A.ogg]: clip derived from Water splash 3.wav (http://www.freesound.org/people/Adam_N/sounds/164592/) by Adam_N [CC0]
+- [3-164594-A.ogg]: clip derived from Water splash 1.wav (http://www.freesound.org/people/Adam_N/sounds/164594/) by Adam_N [CC0]
+- [3-164595-A.ogg]: clip derived from Water splash 6.wav (http://www.freesound.org/people/Adam_N/sounds/164595/) by Adam_N [CC0]
+- [1-115921-A.ogg]: clip derived from Clapping, Small audience, far away.wav (http://www.freesound.org/people/issalcake/sounds/115921/) by issalcake [CC0]
