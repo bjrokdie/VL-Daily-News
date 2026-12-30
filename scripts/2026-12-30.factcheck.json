@@ -1,0 +1,29 @@
+{"checker": "independent agent", "checked": 53, "supported": 50,
+ "corrected": [
+  {"claim": "Case-Shiller real-decline comment attributed to 'the S&P economist who runs the index'", "fix": "Attributed to S&P Dow Jones Indices", "source": "https://press.spglobal.com/2026-12-29-S-P-Cotality-Case-Shiller-Index-Reports-Annual-Gain-in-October-2026"},
+  {"claim": "Amazon talked about charging AI shopping agents a fee 'earlier this week'", "fix": "Reported Dec 25; reworded to 'we told you Monday that Amazon has reportedly been talking about...'", "source": "https://www.tikr.com/blog/amazon-reportedly-wants-a-fair-fee-from-metas-and-openais-shopping-agents-that-turns-a-threat-into-a-toll"}
+ ],
+ "removed": [
+  {"claim": "Denver winds gusting around 15 mph today", "reason": "Only source (KDVR) could not be fetched; no other forecast gave wind speed"}
+ ],
+ "rewritten_copied": 2,
+ "sources": [
+  "https://www.denver7.com/weather/denver-weather/a-mild-end-to-2026-across-the-denver-metro-area",
+  "https://www.denver7.com/weather/denver-weather/quiet-weather-for-colorado-to-close-out-2026",
+  "https://forecast.weather.gov/MapClick.php?textField1=39.7392&textField2=-104.9903",
+  "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+  "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+  "https://www.insurancejournal.com/news/international/2026/12/30/897431.htm",
+  "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html",
+  "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/",
+  "https://www.trendforce.com/news/2026/12/30/news-google-closes-in-on-nvidia-with-2027-tpu-production-reportedly-to-match-the-chip-giants-ai-gpu-volumes",
+  "https://www.post-gazette.com/business/economy/stock-markets-today-december-29-2026-V27NEM334B3E5T2WCBUPFT24R4/",
+  "https://fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise",
+  "https://www.swissinfo.ch/eng/stocks-drift-toward-year-end-as-fed-minutes-loom:-markets-wrap/92612489",
+  "https://press.spglobal.com/2026-12-29-S-P-Cotality-Case-Shiller-Index-Reports-Annual-Gain-in-October-2026",
+  "https://qz.com/shopify-stock-record-high-ai-shopping-optimism-122926",
+  "https://www.pymnts.com/commerce/ecommerce/2026/shopify-shares-jump-45percent-in-a-month-as-merchants-win-ai-shopping-agent-sales/",
+  "https://kiowacountypress.net/content/new-colorado-income-tax-rates-mean-slightly-bigger-paychecks-most-workers",
+  "https://www.axios.com/local/denver/2026/12/07/amendment-87-colorado-spending-questions-lawsuit-lawmakers",
+  "https://sentinelcolorado.com/metro/snowpack-reached-record-lows-while-heat-soared-across-colorado-in-2026/"
+ ]}

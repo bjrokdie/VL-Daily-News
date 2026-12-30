@@ -1,0 +1,119 @@
+MAYA: Hey, good morning, Denver! It's Wednesday, December thirtieth, and this is Mile High News Daily. I'm Maya.
+LEO: And I'm Leo. Second to last day of the year. I have officially lost track of what day it is, so thank you for that.
+MAYA: Happy to help. Let's start outside, because it's a nice one. A few clouds early, then a dry, mild afternoon in the mid fifties, with a pretty calm feel to the day.
+LEO: Mid fifties at the end of December. I'll take it.
+MAYA: And it gets better. New Year's Eve tomorrow looks sunny and dry with a high near sixty, and if you're heading out for fireworks, late night temps sit in the low to mid thirties. New Year's Day stays close to sixty too, which is flirting with a record.
+LEO: Hang on, where's the catch?
+MAYA: The weekend. Forecasters are watching a winter storm. The high country gets snow first, on Saturday. Then sometime between Saturday night and Sunday morning, we down here could see rain, snow, or a mix. Nobody's sure of the exact path yet, but expect it colder and windier, so if you're driving to the mountains this weekend, keep an eye on it.
+LEO: Noted. Here's what's coming up. A court in Europe just pulled Meta's smart glasses off the shelves, and the nickname critics gave them is brutal.
+MAYA: Wall Street waits on the Fed's notes with the ten year yield above five percent, and home prices are cooling, including right here.
+LEO: And Colorado's new income tax kicks in Friday. We'll do the math on what it means for your paycheck. Let's go.
+===
+MAYA: Tech first, and we're starting with glasses. Not the kind you lose in the couch cushions.
+LEO: The Meta ones. With the cameras. People online have been calling them "pervert glasses" for a while now, and apparently a judge was listening.
+MAYA: Kind of, yes. Last Thursday, on Christmas Eve, a court in Amsterdam ordered Meta to stop selling its camera glasses in the Netherlands, right away. It's an interim ruling, in a case brought by a big Dutch consumer group and two digital rights groups. The court's worry was simple: these look like ordinary glasses, and the little recording light isn't enough, so people can get filmed without ever knowing it.
+LEO: And Meta's response?
+MAYA: Meta says it'll appeal and calls the ruling an "incorrect assessment" of how its privacy protections work. It argued that users are responsible for how they use the product, and the court didn't buy that. There's also a second piece: Meta can't use recordings of people living in the Netherlands to train its AI. And if it doesn't comply, fines of a hundred thousand euros a day start January eighteenth, capped at ten million euros.
+LEO: Ten million euros is, what, a rounding error for Meta?
+MAYA: <laugh> Pretty much. The money isn't the point. My read is the precedent is the point. This is one of the first times a court has said a wearable camera is a problem in itself, not just the person wearing it. If other European courts follow, smart glasses could end up with rules that look more like drones than phones.
+LEO: Here's my skeptic's take, though. My phone has three cameras and nobody's banning that.
+MAYA: Fair, and that's exactly Meta's argument. The difference is that everybody can see you holding up a phone. With glasses, you can't tell. Here's what I'd watch: whether US states start asking the same questions, because these glasses have been one of the few gadget hits of the past couple of years.
+LEO: Next up, a cyberattack story from the other side of the world that's a good wake-up call for the rest of us.
+MAYA: Singapore has been hit by a wave of data breaches this month. Hackers stole passport details on about one point seven million passengers from Changi Airport, and on Tuesday the national lottery operator, Singapore Pools, said data on roughly four hundred ninety four thousand people was compromised, including ID numbers and home addresses. The government has raised its cyber threat alert level.
+LEO: Wait, Singapore? I thought they were the gold standard for this stuff.
+MAYA: That's what makes it notable. And here's the part I find telling: the country's cyber agency says many of these break-ins came through basic gaps, like software that hadn't been patched. Not genius-level hacking. Just doors left unlocked.
+LEO: So the lesson for me, sitting in my apartment, is what? Update my laptop?
+MAYA: Honestly, yes. Hit the update button. And investors had their own reaction: cybersecurity stocks like CrowdStrike and Palo Alto Networks were up more than three and a half percent before the opening bell this morning.
+LEO: Speaking of break-ins, our AI story is also a heist.
+MAYA: It is. Google says a hacker used an employee's login to get into a cloud testing area and stole code from two of its Gemini AI models. This happened on Christmas Eve and Christmas Day. Google says it blocked the attack, and that it sees no sign customer data, user data or training data was touched. It's working with law enforcement.
+LEO: Robbing Google on Christmas. That's a very specific kind of Grinch.
+MAYA: <laugh> Very specific. The way I see it, the most valuable thing a big AI company owns now isn't the office or even the servers. It's the model itself, years of work and billions of dollars squeezed into code. And it's walking out the door through one stolen password.
+LEO: And Google's also making noise on the chip side, right?
+MAYA: Right. Reuters reports Google expects to build roughly as many of its own AI chips at contract factories like TSMC next year as Nvidia does. That's a big deal for Nvidia, whose stock is down about twenty five percent this year amid scrutiny of its CEO, Jensen Huang, and chips that ended up in China.
+LEO: My take? Nvidia's been the only game in town for a while. Having a real rival is probably healthy, even if it's uncomfortable for shareholders.
+MAYA: I'd agree with that. Competition usually means cheaper computing down the line, and that touches every company building on this stuff.
+===
+LEO: Let's talk money. Maya, the markets are kind of moping into the new year, aren't they?
+MAYA: A little bit, yeah. Tuesday was another down day. The S and P five hundred slipped three tenths of a percent to seven thousand three hundred ninety three. The Dow was basically flat, down about twenty six points, at fifty thousand four hundred fifty six. And the Nasdaq fell six tenths of a percent to just under twenty five thousand.
+LEO: Who led the way down?
+MAYA: Chips, again. Micron fell four and a half percent, Nvidia dropped a little over one percent, and Netflix and Alphabet were down too. Part of the chip story is a new US law kicking in Friday that tightens what chips, and what chip-making machines, can be sold to China. Travel stocks also got hit after the US strike on a shipyard in Havana.
+LEO: Was anything up?
+MAYA: Moderna, of all things, jumped almost seven percent, the best performer in the S and P. And zooming out, the S and P is still up about eight percent for the year, and within five and a half percent of its October record.
+LEO: So not a disaster. Just a bit of a hangover.
+MAYA: That's a fair way to put it. And there's a fun stat here. There's this thing called the Santa Claus rally, where stocks usually rise over the last five trading days of the year and the first two of the new one. It hasn't shown up in the last three years. This time, so far, the S and P is up about two tenths of a percent in that window.
+LEO: So Santa's stuck in traffic.
+MAYA: <laugh> He's somewhere on I seventy, yes. This morning, futures are pretty flat, with Nasdaq futures up about three tenths of a percent as tech steadies a bit. Bitcoin is hovering around forty eight thousand six hundred dollars. And oil keeps easing: Brent crude is down about one and a half percent this morning, to just under eighty eight dollars a barrel.
+LEO: Real quick, the thing I keep hearing about is the bond market. Why does everybody keep bringing up the ten year?
+MAYA: Because it's the number that sneaks into everything else. The ten year Treasury yield rose to five point zero six percent on Tuesday, and at one point touched five point one, its highest in almost four weeks. And that yield is the backbone for mortgage rates, car loans, even what companies pay to borrow. When it sits above five percent, money just costs more for everybody.
+LEO: Which brings us to the Fed.
+MAYA: Exactly where this is headed. This afternoon the Fed releases the minutes from its early December meeting. That's the detailed write-up of what officials discussed behind closed doors. The Fed has raised rates by a quarter point twice this year, and it signaled more could come. Traders are now pricing in about an eighty five percent chance of another quarter point hike in January.
+LEO: Wait, hold on. The job market's not exactly booming. Didn't we just lose jobs?
+MAYA: We did. Employers cut six thousand jobs in November, and earlier months were revised lower. So you'd normally expect the Fed to ease up. But inflation has been sticky and oil has stayed high for most of the year, so the Fed has kept leaning toward tightening.
+LEO: That feels like a tough spot.
+MAYA: It's the toughest spot a central bank can be in. Here's what I'd watch in the minutes: how many officials sounded nervous about the job market. If a bunch of them did, that's a sign the January hike isn't a done deal. If the notes are all about inflation, the bond market probably keeps yields high.
+LEO: And we get weekly jobless claims tomorrow, right?
+MAYA: Right, Thursday morning. Layoffs have stayed low, so that's been one of the steadier parts of the picture.
+LEO: Now you promised me housing, and I think this connects.
+MAYA: It does, and it's the clearest example of those high yields hitting real life. The big Case-Shiller home price index came out Tuesday. Nationally, home prices in October were up one point nine percent from a year earlier. That's slower than September's two point one.
+LEO: Still going up, though.
+MAYA: On paper. But inflation was running at three point seven percent. So after you account for that, the value of the average home has actually fallen. S and P Dow Jones Indices pointed out that's now seventeen straight months of inflation-adjusted declines.
+LEO: Huh. So my house is, in a sense, quietly getting cheaper every month.
+MAYA: In real terms, yes. And it's very uneven around the country. Chicago led with prices up six and a half percent, then New York and Miami. At the bottom, Seattle was down almost three percent, then Las Vegas and Dallas.
+LEO: What's driving the split?
+MAYA: My read is it comes down to how much building happened during the boom. The cities that added lots of new homes, a lot of them in the West and South, now have more supply and buyers who can't stomach the mortgage rates. Older markets like Chicago and New York never built much, so prices stay firm. And we'll get to where Denver landed in a few minutes.
+LEO: Teaser. I like it. So, for someone who wants to buy in the spring, is this good news or bad news?
+MAYA: Both, honestly. Prices are softer, which helps. But with the ten year above five percent, the monthly payment is still the hard part. I'm not going to tell anyone when to buy. But the thing to watch is whether the Fed minutes push yields up or down, because that moves mortgage rates more than anything else this week.
+LEO: The markets are closed Friday for New Year's Day, so this is basically the last real look at the economy for 2026.
+MAYA: Pretty much. One more day of trading after today, and then a long weekend.
+===
+LEO: Shopping time. And this one surprised me. Maya, everyone was saying AI shopping assistants would kill online stores. Turns out one of them is having a great month?
+MAYA: Shopify, yep. Shopify's the company behind millions of online stores, from tiny candle shops to big brands. Its stock hit a record high on Christmas Eve, and according to Bloomberg, it's up more than forty five percent since late November.
+LEO: Forty five percent in about a month? For a company that's been around forever?
+MAYA: Right, that's a huge move for a big established name. The reason is a bet about the future of shopping. For most of this year, the fear was that if you ask a chatbot to buy you a pair of boots, it goes straight to Amazon and the little shops get cut out. Investors are now betting the opposite: that AI tools will help Shopify's merchants.
+LEO: And is there any actual evidence of that, or is it just vibes?
+MAYA: There's some. Over the Black Friday and Cyber Monday stretch, Shopify merchants' sales rose about a quarter from last year, to roughly eighteen billion dollars. And orders coming in through AI channels were up more than six times. Shopify has also been plugging its checkout into chat assistants, including Meta's.
+LEO: Six times from a small base, though. If you sold two things through a chatbot last year and twelve this year, that's six times too.
+MAYA: <laugh> That's a totally fair point, and that's the skeptic's case. The AI piece is still a small slice. The way I see it, the real story here isn't the stock. It's who controls the checkout. Remember, we told you Monday that Amazon has reportedly been talking about charging AI shopping agents a fee to get into its store. Shopify is going the other way and saying, come on in.
+LEO: So it's the walled garden versus the open door.
+MAYA: Exactly that. And for small businesses, including plenty here in Colorado that sell on Shopify, the open door is a pretty attractive pitch. My read is that the next year decides whether chatbots become a new shopping mall for little brands, or just another toll booth.
+LEO: And for us shoppers, what changes?
+MAYA: Probably not much this month. But here's what I'd watch: whether the assistant you use starts showing you small independent stores, or keeps steering you to the same few giants. That'll tell you who's paying whom.
+===
+LEO: Alright, home turf. Colorado and Denver. And Maya, I want to start with my paycheck.
+MAYA: Let's do it, because starting Friday, Colorado's income tax changes. For years the state had one flat rate for everybody. Voters approved Amendment eighty seven in November, with about fifty two percent, and it replaces that with six brackets that rise with income.
+LEO: Give me the brackets. Slowly.
+MAYA: Slowly. On your first twenty five thousand dollars of taxable income, the rate is three point seven percent. From there up to a hundred thousand, it's four point two. Between a hundred thousand and five hundred thousand, it stays where it was, at four point four. Then it climbs: seven point four percent above half a million, seven point nine above seven hundred fifty thousand, and eight point four percent on income over a million.
+LEO: So most of us pay less?
+MAYA: Most people, yes. According to legislative staff, if your taxable income is below about five hundred eleven thousand dollars, you'll owe less. The most anyone saves is three hundred twenty five dollars a year.
+LEO: Make it real for me. What does this mean if I'm single, I live in Aurora, I make a thousand bucks a week?
+MAYA: You'd see about four dollars less withheld from each weekly check, a little over two hundred dollars across the year. A couple filing jointly who makes fifteen hundred a week would see about five dollars less held back. Your employer handles it automatically; you don't have to fill out a new form.
+LEO: Four dollars. So, like, one fancy coffee a week.
+MAYA: <laugh> Roughly a latte, yes. One thing people will mix up: the taxes you file this spring are for 2026, so those still use the old flat rate. The new rates show up in your paychecks starting in January, and on the return you file in 2028.
+LEO: And who pays more?
+MAYA: High earners, and that's a smaller group of Coloradans, but it's where the money comes from. The extra revenue is set aside for K through twelve schools, health care, and early childhood programs, on top of what the state already spends. A couple of quirks: if you sell your main home, that gain stays at four point four percent. But a lot of small businesses and farms pay through their owners' personal returns, so a rancher selling land in one big year could jump into a higher bracket.
+LEO: Is this a done deal? I've heard there's a lawsuit.
+MAYA: There is. Two Republican state senators, Barbara Kirkmeyer and Byron Pelton, sued in Denver District Court in November. They argue the measure broke the state's Taxpayer's Bill of Rights by bundling a constitutional change with a tax increase, and that the voter guide had the wrong numbers. They want the higher taxes blocked.
+LEO: And supporters would say voters already decided this.
+MAYA: Right. Supporters see it as fairer and as a way to fund schools and health care. Opponents worry about high earners and business owners leaving, and they question the process. We're not taking a side on that one. For those of us living here, the practical thing is this: look at your first January paycheck and you should see the small bump. And if you own a business or expect a big one-time payday, like selling a farm or a company, it's worth a conversation with a tax preparer before you plan the timing.
+LEO: Got it. Next. You teased home prices.
+MAYA: I did. In that Case-Shiller report, Denver home prices were down about four tenths of a percent from a year earlier. Nationally they were up almost two percent. So Denver is one of the few big metros where prices are slipping outright.
+LEO: So is that good or bad for me? Asking for every renter in Denver.
+MAYA: It depends where you're sitting. If you're a first time buyer, this is a little bit of relief. You have more room to negotiate than you did a couple of years ago. My guess is that shows up as sellers covering closing costs or taking a bit less, rather than big price cuts.
+LEO: But the mortgage rate is still brutal.
+MAYA: That's the catch. With that ten year yield above five percent, monthly payments are still high, so a small dip in price doesn't change the math much. And if you're a homeowner who bought near the peak, you're probably not losing sleep unless you need to sell soon. For people in the suburbs who bought new construction a few years back, that's where I'd guess the pressure feels most real.
+LEO: And for renters?
+MAYA: My read is softer prices plus all the apartments Denver built usually means renters have a bit more leverage too. If your lease is up in the spring, it's worth shopping around before you sign a renewal.
+LEO: One more, and it's a happy one, kind of. Snow?
+MAYA: Kind of happy, yes. That weekend storm we mentioned matters more than the commute. Colorado just finished its warmest water year on record, and last season's snowpack peaked at about half of normal, the lowest ever measured. So a real mountain storm this weekend would be welcome news for ski towns, for rafting companies next summer, and for the water that ends up in our taps.
+LEO: But one storm doesn't fix that.
+MAYA: No, it doesn't. Here's what I'd watch: whether this turns into a pattern in January and February, which are usually big snow months. For mountain towns that live on tourism, that's the difference between a good winter and layoffs. And for the Front Range, if the storm does come down to the city on Sunday, expect sloppy roads and plan your drive home from the mountains early.
+LEO: So, warm New Year's, then maybe a snow day. Very Colorado.
+MAYA: Very Colorado.
+===
+LEO: Alright, that's the show. Quick recap.
+MAYA: First, a Dutch court ordered Meta to stop selling its camera glasses over privacy. My takeaway: the fight over wearable cameras is just getting started.
+LEO: Second, the Fed's minutes come out today, with the ten year yield above five percent and home prices cooling. My takeaway: watch the bond market, because that's your mortgage rate.
+MAYA: And third, Colorado's new income tax brackets start Friday. Most people see a few extra dollars a week, high earners pay more, and a lawsuit is still pending.
+LEO: Enjoy that near-sixty-degree New Year's Eve, stay safe out there, and maybe keep the snow shovel handy for Sunday.
+MAYA: Thanks for listening to Mile High News Daily. We'll be back tomorrow for the last episode of the year. Bye, Denver!
+LEO: See you tomorrow!
