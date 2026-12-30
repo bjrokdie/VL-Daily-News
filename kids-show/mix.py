@@ -33,7 +33,7 @@ def align(i0):
     j=n-1;T=[]
     for p in range(len(P),0,-1): i=D[(p,j)][1]; T.append((c[i][1],c[j][0])); j=i
     return D[(len(P),n-1)][0],T[::-1]
-cand=[(r[0]+((sil[i][1]-words*.6)/8)**2,r[1]) for i in range(len(sil)) if words*.35<sil[i][1]<words*1.1 for r in [align(i)] if r]
+cand=[(r[0]+(0 if sil[i][2]>.8 else 4)+((sil[i][1]-words*.6)/8)**2,r[1]) for i in range(len(sil)) if words*.35<sil[i][1]<words*1.1 for r in [align(i)] if r]
 if not cand: sys.exit("could not align the script with the audio")
 cost,T=min(cand,key=lambda r:r[0]); print(f"alignment cost {cost:.1f} (over ~60 means check it)")
 for (a,b),p in zip(T,P): print(f"{a:6.1f}-{b:6.1f} {p[:22]}")
