@@ -7,7 +7,7 @@
 它的免费额度每天只有 10 次。这里优先用其他模型，各模型额度分开算，
 尽量不占新闻的额度；3.8 只作最后的备选。
 """
-import base64, io, json, os, subprocess, sys, time, urllib.request, urllib.error
+import base64, io, json, os, re, subprocess, sys, time, urllib.request, urllib.error
 import numpy as np
 import soundfile as sf
 
@@ -89,7 +89,13 @@ def check_audio(audio, text):
     words = len(re.findall(r"[A-Za-z]+", text))
     est = cjk * 0.27 + words * 0.4  # 慢速讲故事大约的秒数
     dur = len(audio) / SR
-    if dur > est * 1.8 + 10:
+    if cjk > 150:  # 长的中文正文：看实际语速。太快初学的孩子跟不上（约每秒 2.2 字时 一年级的初学者完全听得懂）
+        cps = cjk / dur
+        if cps > 2.9:
+            return f"语速太快（每秒 {cps:.2f} 字，{dur:.0f} 秒）"
+        if cps < 1.6:
+            return f"语速太慢（每秒 {cps:.2f} 字，{dur:.0f} 秒）"
+    elif dur > est * 1.8 + 10:
         return f"太长（{dur:.0f} 秒，预计约 {est:.0f} 秒）"
     if dur < est * 0.4:
         return f"太短（{dur:.0f} 秒，预计约 {est:.0f} 秒）"
@@ -142,6 +148,7 @@ def tts(text, voice, prefer=None):
     else:
         order = sorted(METHODS, key=lambda m: m[0] != prefer)  # 先用这一集已经在用的模型，音色和语速保持一致
     for model, fn in order:
+        near = None  # 只差语速的录音里，最接近目标的一条
         for attempt in range(3):
             try:
                 b64 = find_audio(fn(model, text, voice))
@@ -151,8 +158,15 @@ def tts(text, voice, prefer=None):
                 bad = check_audio(audio, text)
                 if bad:
                     print(f"  {model} 音频异常：{bad}")
+                    if bad.startswith("语速"):
+                        gap = abs(len(re.findall(r"[\u4e00-\u9fff]", text)) / (len(audio) / SR) - 2.2)
+                        if near is None or gap < near[0]:
+                            near = (gap, audio)
                     if attempt < 2:
                         continue  # 同一模型再试一次
+                    if near:
+                        print(f"  语速没达标，用最接近的一条：{model}, {len(near[1])/SR:.1f}s")
+                        return near[1], model
                     break
                 print(f"  ok: {model}, {len(audio)/SR:.1f}s")
                 return audio, model

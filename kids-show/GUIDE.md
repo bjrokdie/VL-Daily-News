@@ -25,6 +25,7 @@ Listener: a first grader in the US, English speaker, second year of Chinese. The
 ## Audio
 - Voice Leda. Never change voices or models; never set ALLOW_NEWS_MODEL (that quota belongs to Mile High News Daily).
 - The Chinese must be ONE take (one chunk in the log).
+- Reading speed: about 2.2 Chinese characters a second, like episode 1. If the log says 语速没达标, record again once; if it still says so, don't publish.
 - Music through mix.py. Sound effects only from sfx/ (real recordings), at most 4, only where the story clearly calls for one, never one that could confuse the plot. None is fine. Never the synthetic effects in soundscape.py: they sounded fake.
 - 3 to 5 minutes in total.
 
