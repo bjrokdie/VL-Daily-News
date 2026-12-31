@@ -1,13 +1,23 @@
 # Long, Long Ago in China: how an episode is made
 
-Listener: a first grader in the US, English speaker, second year of Chinese. The first story tried (kids-story/stories/nian-shou-full-sample.txt, 245 different characters) lost her after a minute or two; yutu-zai-nali.txt (63) was too easy. **Model to copy: kids-story/stories/shengxiao-saipao.txt.**
+Listener: a first grader in the US, English speaker, second year of Chinese. The first story tried (kids-story/stories/nian-shou-full-sample.txt, 245 different characters) lost her after a minute or two; yutu-zai-nali.txt (63) was too easy. **Model to copy: kids-story/stories/shengxiao-saipao.txt: she understood all of it (December 30), so this is the right level. Keep it there.**
 
 ## Script
 - Paragraphs separated by a blank line. Paragraph 1 is the English intro (35-42 words, ~20-25 s): "Hi friends! I'm Sister Star. Tonight's story is ... [one hook, a question] Tonight's Chinese words: X！ pinyin! It means: ... Say it with me: X！ Great! Let's begin!"
 - Everything after it is Chinese only. 480-560 Chinese characters, 110-145 different ones. One or two short sentences per paragraph (aim for under 25 characters). Everyday words. No idioms, no literary words; if a hard word is needed, show it through action and repeat it.
 - One phrase per episode (2-4 characters, fun to shout). It comes back at least 4 times inside the story, spoken by characters or with 小朋友，我们一起说. Not a phrase already used in episodes.json.
 - A real plot with a problem and a turn, clear cause and effect, a warm or funny ending. No plot that depends on an abstract idea (reflections, metaphors), and check for logic slips.
-- Ends like the model: 好啦，故事讲完了 + one easy question + 想一想…… + answer; 最后，我们来学一句话 with the phrase three times, each followed by 到你啦……; 晚安.
+- Ends like the model: 好啦，故事讲完了 + one easy question + 想一想…… + answer; 最后，我们来学一句话 with the phrase three times, each followed by 到你啦……; then the signature ending.
+- **Signature ending: the last four paragraphs of EVERY episode, word for word (Violet asked for the same ending each time). It replaces the model's last line. Start the "night" music at 月亮出来了.**
+
+      月亮出来了，星星也亮了。
+
+      星星姐姐要回家了。
+
+      明天，我们再讲一个，很久很久以前的故事。
+
+      小朋友，晚安！做个好梦！
+
 - Bedtime for six-year-olds: nothing cruel, frightening, about death, or preachy. Soften or skip.
 - Traditional, public-domain tales only, retold in our own words. Not modern authored ones (小马过河, 小猫钓鱼, 神笔马良, 小蝌蚪找妈妈 ...).
 - Never use the name Violet or Kinsey, or say "mom".
