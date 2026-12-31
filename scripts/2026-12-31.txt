@@ -1,0 +1,100 @@
+MAYA: Hey, good morning, Denver! It's Thursday, December thirty first, New Year's Eve, and this is Mile High News Daily. I'm Maya.
+LEO: And I'm Leo, coming to you from the very last morning of twenty twenty six. Maya, please tell me the weather is cooperating with my party plans.
+MAYA: It is more than cooperating. The National Weather Service has us partly sunny with a high near sixty two today, and the wind is light, basically calm by the afternoon.
+LEO: Sixty two on December thirty first. My winter coat is filing a complaint.
+MAYA: <laugh> Tonight it's partly cloudy with a low around thirty two, so if you're heading out for the fireworks, a jacket, yes, a parka, no. New Year's Day stays mostly sunny, near sixty one. The change comes Saturday night: a thirty percent chance of rain, turning to a rain and snow mix, with Sunday cooling to about fifty one.
+LEO: A warm send-off, then a little reality check for the weekend. Here's what's coming up: oil prices jumped more than five percent overnight on a report about Iran, on the last trading day of the year.
+MAYA: A report that SpaceX engineers quietly used a rival company's AI to help train Elon Musk's chatbot, and Musk's very spicy reply.
+LEO: And here at home, federal flood aid finally widens for southwest Colorado, plus the new state laws that kick in tomorrow morning.
+===
+MAYA: Let's start the tech block with the story that lit up X yesterday. Here's the gist of a New York Times scoop: for over a year, people at SpaceX were leaning on Anthropic's Claude to make Grok better. That's the chatbot from Elon Musk's side of the AI world.
+LEO: Wait, they used the competitor's AI to teach their own AI? Like copying off the smart kid's homework?
+MAYA: Pretty much, and there's a technical name for it, distillation. You collect a lot of answers from a stronger model and use them as training material. According to the Times, one project aimed to gather a million coding examples from Claude and stopped at around a hundred thousand. Anthropic complained last month, SpaceX shut those projects down, and engineers were cut off.
+LEO: And Musk, being Musk, did not take that quietly.
+MAYA: Not at all. On X he wrote, "they did not cut us off, I cut them off." He also called the amount of Claude material "microscopic." SpaceX shares ended Wednesday down more than two percent.
+LEO: Here's my skeptic hat, and honestly it's what half the replies online were saying: every AI lab trained on the whole internet without asking anybody. Is it really scandalous when one lab learns from another?
+MAYA: That's a fair point, and people were split right down the middle. My read is the difference is the contract. Using a company's paid service to build a competing product usually breaks the terms you signed, and that turns a gray area into a business dispute. What I'd watch is whether this becomes the norm in twenty twenty seven: labs locking down their models, checking who's using them and for what. That could make the top AI tools a little less open for everybody.
+LEO: Okay, now something with zero chatbots in it. Snap, the company behind Snapchat, agreed to a big settlement with state attorneys general over kids and teens on the app.
+MAYA: Thirty eight states plus Washington DC. Snap pays three hundred fifty million dollars, and that could climb to half a billion if more states sign on. The money is the headline, but the product changes are the real story: age verification, stronger parental controls, default daily time limits for teens, fewer notifications during school hours, limits at night, and families can switch off the gamified stuff like Snapstreaks.
+LEO: Snapstreaks! Every parent of a teenager just cheered. That little fire emoji has caused more household arguments than chores.
+MAYA: <laugh> It really has. The settlement takes effect February first, if a court approves it. The way I see it, this is the playbook now. Lawsuits against social apps are turning into product rules, and once one company agrees to default time limits, it gets a lot harder for the others to say it can't be done.
+LEO: Devil's advocate, though: age verification means handing over more personal information to an app. Some parents online were cheering, and others were asking, wait, now Snapchat wants my kid's ID?
+MAYA: That's the trade-off, and it's a real one. Safer defaults on one side, more data collection on the other. My read is the practical step for families doesn't wait for February: the parental controls and time limits are worth setting up together, as a conversation, not a surprise.
+LEO: One more, and this one's for anybody who pays a cable or streaming bill, which is, you know, all of us. Deadline did a big look ahead at media deals for twenty twenty seven, and two names keep coming up: Netflix and Comcast.
+MAYA: Netflix had a rough year on the stock market, down more than thirty percent. It lost the bidding war for Warner Brothers to Paramount and Skydance, though it walked away with a two point eight billion dollar breakup fee. Comcast, meanwhile, is splitting NBCUniversal away from its internet and cable business, a process expected to take about a year. And Charter's roughly thirty four and a half billion dollar deal for Cox, agreed last year, is still reshaping cable.
+LEO: Let me guess, the big question is who buys who next?
+MAYA: Analysts are openly speculating about Netflix chasing NBCUniversal, and about Comcast's broadband side eventually teaming up with Charter, though regulators would be a big hurdle there. Here's what I'd watch: when the companies behind your internet get bigger, the fight shifts from content to pipes, and that's where your monthly bill lives.
+LEO: My take is a little more hopeful. Fewer, bigger companies could also mean fewer apps to pay for. Bundles are basically cable coming back with a new name.
+MAYA: <laugh> Cable, the sequel. Could be cheaper per service, but my guess is the total you pay doesn't shrink much.
+===
+LEO: Let's talk money. Maya, the market did not exactly get a Santa Claus rally this year, did it?
+MAYA: Santa took the week off. Wednesday was the third straight losing day. According to the AP, the S and P five hundred fell zero point eight percent to seven thousand three hundred thirty one. The Dow dropped four hundred ninety three points, about one percent, to just under fifty thousand. The Nasdaq lost zero point eight percent, and the small-company Russell two thousand fell one and a half percent.
+LEO: Just under fifty thousand on the Dow. That's a psychological line people care about.
+MAYA: It is, and the big push lower came from the Federal Reserve. The Fed released the minutes from its December meeting, the one where it raised rates to a range of four to four and a quarter percent. The minutes showed almost all officials think more rate hikes will likely be needed, at a gradual pace.
+LEO: Hang on, for normal people. Rate hikes are still on the table going into twenty twenty seven? I thought the conversation everywhere else was about when rates come down.
+MAYA: Not at this Fed. The minutes say most officials agreed progress on bringing inflation down has stalled. That's the key phrase. And that's why the ten year Treasury yield, which drives mortgage rates, touched about five point oh eight percent during the day, its highest in nearly four weeks.
+LEO: Five percent on the ten year. Which brings me to the mortgage question. If I'm house hunting along the Front Range, this is not great news.
+MAYA: It's not. My guess is mortgage rates stay stubbornly high into the spring buying season. The flip side is savers: high-yield savings accounts and CDs keep paying well as long as the Fed is in hiking mode. And for anyone carrying a credit card balance, rates tend to follow the Fed up, so paying that down is a solid New Year's resolution.
+LEO: Less fun than a gym membership, but probably more useful.
+LEO: For the full year, though, we're still up, right?
+MAYA: Through Wednesday, the S and P five hundred is up about seven point one percent for twenty twenty six, the Nasdaq six point four percent, and the Dow about four percent. Decent, not spectacular, especially given how wild the year was.
+LEO: And this morning brings another curveball.
+MAYA: Oil. Reuters reports Brent crude jumped about five point three percent overnight to around eighty eight dollars and eighty cents a barrel, and US crude rose about five and a half percent to roughly eighty and a half. The trigger was a New York Times report that President Trump is seriously weighing a return to major military strikes on Iran. The report says no final decision has been made.
+LEO: Oof. And oil was already having a big year.
+MAYA: A huge one. Brent is up about forty five percent in twenty twenty six, its biggest annual gain since twenty twenty one, mostly because of the war with Iran that began in late February and the shipping disruptions that came with it. One analyst at Saxo Bank said we're likely starting twenty twenty seven with "a great deal of geopolitical uncertainty."
+LEO: Let me push back a little, though. It's a holiday week, nobody's trading, and this is one news report about something that hasn't happened. Isn't a five percent jump kind of an overreaction?
+MAYA: You're not wrong, and that same analyst said thin holiday trading is likely exaggerating the move. My read is it's both: the jump may be bigger than the news deserves, but it shows how jumpy the market is about anything touching Iran. For us, the thing to watch is the gas pump. If crude holds up here, pump prices could creep up in the next couple of weeks. If the report fizzles, it fades.
+LEO: Stock futures are pointing lower this morning too, I take it?
+MAYA: About half a percent lower for the Dow and S and P futures, a bit more for the Nasdaq. And there's a trade story to go with it. President Trump signed a proclamation putting a fifteen percent tariff on imported refined copper starting tomorrow, rising to thirty percent in twenty twenty eight. Copper prices in London jumped as much as nine percent.
+LEO: Copper. That feels like a sleepy metal. Why should I care?
+MAYA: It's in nearly everything: wiring, plumbing, air conditioners, EVs, data centers. Chile supplies close to half of the refined copper the US imports, and the US has only two working copper smelters, so it can't just flip a switch and make more at home. The White House says the point is to build up domestic refining.
+LEO: My take, for what it's worth: this lands on builders and electricians first. If you're redoing a kitchen or adding a panel for an EV charger next year, I wouldn't be shocked to see the quote creep up.
+MAYA: That's a fair read, though how much actually passes through depends on how long the tariff lasts and whether exemptions come. People who back the policy argue it's about not depending on other countries for something this important, and critics say it's a tax on American builders. Both views are out there.
+LEO: Anything else before the bell?
+MAYA: Weekly jobless claims are due this morning, expected around one hundred ninety thousand after one hundred eighty one thousand last week. The bond market closes early at two Eastern, which is noon here, and everything is closed tomorrow for New Year's Day.
+LEO: A short day, then a long nap. Sounds like my plan too.
+===
+MAYA: Shopping time, and here's a milestone a lot of people saw coming on their phones. TikTok Shop just passed eBay.
+LEO: No way. eBay, the place I bought my first used guitar in two thousand six?
+MAYA: <laugh> That eBay. This comes from card spending data from the research firm Consumer Edge. In November, TikTok Shop captured about two point four percent of the online retail spending they track, compared with two point two percent for eBay. That's the first month TikTok Shop came out ahead, and it stayed ahead in December through the twenty second.
+LEO: Two percent doesn't sound like much.
+MAYA: It sounds small, but the online pie is enormous, and the speed is the point. Two years ago TikTok Shop was at about one point two percent, so its share roughly doubled. And the gains were biggest among the youngest shoppers. Over the Black Friday weekend, eighteen to twenty four year olds shifted the most toward it.
+LEO: That tracks. Every video I watch now ends with a little orange shopping cart and someone saying "link in my bag."
+MAYA: <laugh> And it's not just small sellers. Modern Retail reports Best Buy put ten thousand products on TikTok Shop in October, and beauty chains like Ulta and Sephora joined this year. TikTok even started testing a nine ninety nine a month membership for its top shoppers in November.
+LEO: Let me be the skeptic here. A lot of the stuff you see there is cheap, impulse-buy stuff, and plenty of people online complain about knockoffs and items that look nothing like the video.
+MAYA: That's the real tension, and one marketing professor in that report said there's still a trust barrier. Consumer Edge also notes its data is directional, not reported sales. My read is that shopping is shifting from search to entertainment. You used to go looking for a product; now the product finds you while you're watching a cooking video. For retailers, that means an influencer can matter as much as a storefront, and for shoppers, it's worth a pause before you hit buy at midnight.
+LEO: Note to self: no shopping during New Year's Eve.
+===
+LEO: Let's come home to Colorado. Maya, start us with some good news for the southwest part of the state.
+MAYA: It's a real relief for a lot of families. The federal government has expanded its disaster declaration for the flooding that hit southwest Colorado this fall. Two rounds of storms, from October twenty second through November fifth, flooded parts of Archuleta, La Plata, Conejos and Rio Grande counties, places like Pagosa Springs and around Durango.
+LEO: And this is the one that was partly turned down earlier, right?
+MAYA: Right. Early December, the federal government approved help for public infrastructure from the first storm only, and denied the second, more damaging one. Now that's been reversed. Residents in those four counties can apply for individual assistance, meaning grants and low-interest loans for home repairs, and housing costs if you were displaced. Local governments in six counties, adding Mineral and Montezuma, can get help rebuilding roads and public property. Governor Polis called it "wonderful news for flood survivors and Southwest Colorado for Christmas."
+LEO: How bad was the damage?
+MAYA: About two hundred seventy homes are unlivable, and another one hundred thirty five were damaged. The state puts public infrastructure damage around fifty five and a half million dollars. The Piedra River bridge on Highway one sixty was destroyed, and Wolf Creek Pass took hits too.
+LEO: Okay, so what does this mean if I live in Denver? Is this just a southwest story?
+MAYA: Partly, but not only. For a lot of us on the Front Range, Highway one sixty is the road to Wolf Creek, to Pagosa, to Durango. My guess is those repairs shape travel in that corner of the state for a while, and the tourism dollars those towns depend on. The number that jumped out at me, though, is this one: fewer than four percent of homes in the area had federal flood insurance.
+LEO: Four percent. That's tiny.
+MAYA: It is, and here's my take for everybody listening, wherever you live: most standard homeowners and renters policies don't cover floods. Federal aid helps, but it's usually far less than what insurance would pay. If you live near a creek or in a burn scar, and plenty of Front Range neighborhoods do, it's worth a look at your policy this winter. If you know someone affected, the place to apply is disasterassistance dot gov.
+LEO: That's a good, practical one. Now, new laws. Tomorrow's not just a new year, it's a new rulebook. We've already talked about the higher minimum wage and the new income tax brackets starting tomorrow, so what else?
+MAYA: Three that touch everyday life. First, young drivers. Starting tomorrow, anyone under twenty one applying for a learner's permit needs driver education. Fifteen to seventeen year olds take a thirty-hour course, online or in person. If you're eighteen, nineteen or twenty, it's either that course or a four-hour driver awareness program, in person. Riders under twenty one going for a motorcycle permit need safety training too.
+LEO: And if my kid already has a permit?
+MAYA: You're fine. It only applies to permits issued from tomorrow on. The upside is safer new drivers, and this applies to young adults who used to skip formal training entirely. The downside is time and cost for families, and my guess is it hits hardest for an eighteen year old who needs a license to get to a job and doesn't have a parent free to drive them around.
+LEO: Fair. What's number two?
+MAYA: A voluntary five-dollar fee when you register your car, and seventy five percent of that money goes to wildlife crossings and related road projects.
+LEO: Oh, I'm checking that box. Anyone who has driven Highway nine at dusk knows exactly why. Those crossings work.
+MAYA: They really do. It's optional, so the impact depends on how many people opt in. And third: a law on automated decision-making. When companies use software to help decide things like a loan, a job application, insurance or school admissions, they'll have to tell you, and you can ask what role it played and request a human review.
+LEO: Huh. That one I like on paper. Will regular people actually use it?
+MAYA: That's what I'd watch. My read is the right to ask only matters if people know they have it. If you get turned down for an apartment or a loan this year, ask whether software was involved.
+LEO: And then, the main event: tonight.
+MAYA: Tonight! RTD is free from seven this evening until seven tomorrow morning, on all its buses and trains, plus Access-a-Ride and FlexRide. Downtown has two fireworks shows on Sixteenth Street, at nine and at midnight. The catch: trains run late, but the final trips on every line leave by one thirty in the morning.
+LEO: Free rides home on New Year's Eve. That's the best deal in town, and it keeps impaired drivers off the road.
+MAYA: Agreed. And one more downtown change, also starting today. If you ride a Veo scooter or bike downtown, roughly between Colfax, Broadway, Twentieth Street, the Cherry Creek trail and the Platte, you now have to end your trip in a designated spot. There are more than one hundred fifty. Break the rule and you get a warning, then a five-dollar fine, then ten, and repeat offenders can be suspended.
+LEO: People online have been complaining about scooters dumped across sidewalks forever, so I think this one will be popular. But I'll say it: tonight, with crowds and a midnight finale, maybe take the train.
+MAYA: Good call. Plan your ride home before the first firework.
+===
+LEO: That's the last show of twenty twenty six. Maya, quick recap?
+MAYA: Oil jumped more than five percent on a report that the US is weighing new strikes on Iran. My takeaway: watch gas prices next week, but holiday trading can exaggerate everything.
+LEO: Snap is paying up to half a billion and adding time limits and parental controls for teens. Mine: Snapstreaks finally have an off switch, and other apps will feel the pressure.
+MAYA: And federal flood aid now reaches families in southwest Colorado, while new laws for young drivers and automated decisions start tomorrow. My takeaway: check your flood coverage, and know your new right to ask for a human.
+LEO: Thanks for spending your mornings with us this year. Ride RTD free tonight, keep your jacket handy, and happy New Year!
+MAYA: Happy New Year, Denver! We'll see you in twenty twenty seven on Mile High News Daily.

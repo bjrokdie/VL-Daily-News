@@ -1,0 +1,59 @@
+{
+ "checker": "independent agent",
+ "checked": 68,
+ "supported": 62,
+ "corrected": [
+  {
+   "claim": "Charter agreed to a $34B deal for Cox earlier this year",
+   "fix": "Roughly $34.5B deal, agreed last year (May 2025)",
+   "source": "https://fortune.com/2025/05/16/charter-agrees-to-combine-with-cox-in-34-5-billion-cable-deal/"
+  }
+ ],
+ "removed": [
+  {
+   "claim": "Musk called the Claude material 'irrelevant'",
+   "reason": "Only 'microscopic' confirmed; 'irrelevant' dropped"
+  },
+  {
+   "claim": "SpaceX shares slid about 3% Wednesday",
+   "reason": "Close not confirmed; rephrased to 'down more than two percent' per Yahoo live coverage"
+  },
+  {
+   "claim": "A couple of Fed officials saw a case for a half-point move",
+   "reason": "Only a non-mainstream outlet reported it"
+  },
+  {
+   "claim": "Flood individual assistance covers replacing household items",
+   "reason": "Not in sources; cut"
+  }
+ ],
+ "rewritten_copied": 1,
+ "sources": [
+  "https://forecast.weather.gov/MapClick.php?lat=39.7445&lon=-105",
+  "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+  "https://www.techtimes.com/articles/333209/20261231/grok-trained-claude-nyt-says-musk-calls-data-microscopic-anthropic-terms-set-no-minimum.htm",
+  "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+  "https://finance.yahoo.com/technology/articles/snap-pay-500-million-revamp-162006236.html",
+  "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+  "https://www.nbcnews.com/tech/tech-news/snap-pay-500-million-overhaul-platform-us-teen-safety-harm-settlement-rcna617060",
+  "https://finance.yahoo.com/media-advertising/articles/media-m-next-puzzle-2027-161500408.html",
+  "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html",
+  "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+  "https://fxstreet.com/news/fomc-minutes-set-to-reinforce-hawkish-fed-expectations-202612301500",
+  "https://gsmglobalnews.com/article/d20261230-fomcminutes1.html",
+  "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html",
+  "https://www.thestar.com.my/business/business-news/2026/12/31/oil-prices-up-5-after-report-that-us-is-weighing-new-iran-strikes",
+  "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
+  "https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html",
+  "https://ca.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5032879",
+  "https://www.consumeredge.com/resources/insight-flash/tiktok-shop-holiday-2026-competitive-milestones/",
+  "https://www.modernretail.co/operations/how-tiktok-shop-earned-its-credibility-in-2026/",
+  "https://coloradonewsline.com/2026/12/25/trump-administration-expands-disaster-aid-flooding/",
+  "https://gazette.com/2026/12/29/trump-expands-disaster-declaration-for-southern-colorado-floods/",
+  "https://www.koaa.com/news/capitol-watch/new-year-new-laws-7-colorado-laws-that-will-take-effect-the-first-day-of-2027",
+  "https://dmv.colorado.gov/press-release/new-2027-colorado-driving-laws-targeting-teen-safety",
+  "https://denverite.com/2026/12/30/rtd-free-rides-bus-train-new-years-eve/",
+  "https://denverite.com/2026/12/29/veo-designated-parking-areas-downtown/",
+  "https://fortune.com/2025/05/16/charter-agrees-to-combine-with-cox-in-34-5-billion-cable-deal/"
+ ]
+}
