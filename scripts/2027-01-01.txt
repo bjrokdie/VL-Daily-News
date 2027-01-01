@@ -1,0 +1,103 @@
+MAYA: Hey, good morning, Denver, and happy New Year! It's Friday, January first, twenty twenty seven, and this is Mile High News Daily. I'm Maya.
+LEO: And I'm Leo, and I'd like the record to show I am awake, upright, and only slightly confetti-covered.
+MAYA: <laugh> Noted. The good news is that the weather is being very gentle with everybody this morning. The National Weather Service has us mostly sunny today with a high near sixty one, and barely any wind.
+LEO: Sixty one on New Year's Day. I'm starting to think winter just forgot about us.
+MAYA: Tonight it's partly cloudy and down to about thirty one. Saturday is another sixty-ish day, but it gets breezy in the afternoon, with gusts up to around thirty four miles an hour, so hang on to your hat. Saturday night there's a twenty percent chance of a little rain before eleven, then Sunday and Monday cool to the low fifties with plenty of sun. No weather alerts for Denver.
+LEO: Weekend plan, then: enjoy it, tie down the patio umbrella. Here's what's on the show. Wall Street closed the book on twenty twenty six with a fourth straight losing month, while oil had its best year in a while.
+MAYA: Congress and the White House just banned betting on war and death on US prediction markets.
+LEO: And here at home, your Denver Water bill goes up starting today, along with some other paycheck changes that kicked in at midnight.
+===
+MAYA: Let's kick off the tech block with a story about gambling apps, not gadgets. President Trump signed something called the DEATH BETS Act this week. It's an acronym, and yes, somebody clearly had fun naming it.
+LEO: The name alone. What does it actually do?
+MAYA: It bans federally regulated prediction markets, the Kalshi-style sites where you buy a contract on whether something happens, from offering bets on war, terrorism, assassinations, US military operations, or anything that mainly hinges on somebody dying. Axios reports he signed it Monday. Until now, the regulator, the CFTC, could block those markets one at a time. Now they're off the table by law.
+LEO: And this came out of some pretty ugly headlines this year, right?
+MAYA: Very ugly. An Army Special Forces soldier was convicted of wire fraud over more than four hundred thousand dollars in Polymarket bets tied to the Venezuela raid he was part of. And Reuters reported more than half a billion dollars was wagered on the timing of strikes on Iran. The Senate passed the bill unanimously, the House by voice vote. That almost never happens anymore.
+LEO: Let me put on my skeptic hat. Axios points out Polymarket's international site isn't covered by this. Doesn't the action just move offshore?
+MAYA: Some of it, probably. My read is the bigger effect is on the US-regulated companies that want to look respectable. Kalshi actually supported the bill. They want to be seen as a finance product, not a casino, and this gives them cover. What I'd watch next is whether Congress goes after sports and election contracts, because that's where the real money and the real fights are.
+LEO: Next, AI, and a story about locks more than brains. Anthropic's CEO, Dario Amodei, posted on X that security is the company's top priority for twenty twenty seven, even if it slows down new models.
+MAYA: This comes right after the Christmas hack at Google, where an attacker copied code from two Gemini models over the holiday. Reuters then reported that Anthropic saw hacking attempts around the same time, and that they failed. Amodei said they got through it partly by luck. His line was, quote, "Having a lead is pointless if IP and models can simply be stolen."
+LEO: Is that a real shift, or a nice New Year's resolution?
+MAYA: There's some substance. Back in November the company had already pushed back training its next model by at least six weeks, to January, to lock things down. And he says he supports laws that tie how much computing power an AI lab can use to how strong its security is.
+LEO: Here's my take, though. Every company says security is job one right after somebody else gets hacked. I'll believe it's a trend when a lab actually ships something slower and says that's why.
+MAYA: Fair. The way I see it, the Google breach changed the math. These models cost billions to build, and if someone can walk off with the code over a holiday weekend, the lead you paid for evaporates. Watch whether other labs make the same promise.
+LEO: One more before we move on, because it's CES season. The giant consumer electronics show in Las Vegas kicks off next week, with Intel holding a launch event on January fifth.
+MAYA: And TVs are going big. Engadget is expecting a hundred and sixteen inch MicroRGB set from LG, and larger Mini-LED TVs from Samsung and TCL, possibly a hundred inches and up, at lower prices. Self-driving cars are expected to be a major theme too, and Waymo's CEO is hosting the opening-night keynote.
+LEO: A hundred-inch TV. That's not a television, that's a wall with opinions.
+MAYA: And keep an eye on the robot vacuums. Engadget expects them to make a splash again, after a few years of models that can climb stairs, which, honestly, is the gadget I'd actually buy.
+MAYA: <laugh> My take: the TV story matters more than it sounds. Prices on huge screens keep falling, and that's one more reason people skip the cable box and just stream. Those announcements land next week.
+===
+LEO: Alright, let's talk money. Maya, the last trading day of the year. How did Wall Street leave the party?
+MAYA: Early and a little grumpy. On Thursday the S and P five hundred fell nine tenths of a percent to seven thousand two hundred sixty five. The Dow lost about four hundred forty points, closing at forty nine thousand five hundred twenty, and the Nasdaq dropped one percent.
+LEO: Oof. But the full year was still positive?
+MAYA: It was. For twenty twenty six, the S and P gained about six point one percent, the Nasdaq five point four, and the Dow about three percent. Small companies did fine too, with the Russell two thousand up about five point six. But the final week was rough, with the S and P down about two percent. Here's the catch, though: the AP notes December was the S and P's fourth losing month in a row, the longest streak since twenty eleven.
+LEO: A decent year, then, but it limped across the finish line.
+MAYA: Exactly the right picture. After three straight years of double-digit gains, a single-digit year feels like a letdown, even though six percent is perfectly respectable.
+LEO: What knocked it down on the very last day?
+MAYA: Oil. The New York Times reported the administration is weighing new strikes on Iran, and crude took off. US oil jumped almost six percent to eighty dollars and eighty seven cents a barrel, and Brent, the global benchmark, rose about seven percent to just over ninety dollars. Reuters noted that put Brent on track for its biggest yearly gain since twenty twenty one.
+LEO: Wait, how high is that compared to where we started?
+MAYA: The AP says crude was around sixty dollars a barrel before the US and Israel attacked Iran back in February. The war premium has been the story of the year for energy.
+LEO: And for anybody filling up at the pump, that's the part that actually hurts.
+MAYA: Right. My read is gas prices usually follow crude with a lag of a week or two, so if oil holds around these levels, you may see it at the pump later this month. But it all hinges on whether those strikes actually happen, and nobody knows that yet.
+LEO: And everybody on the energy side is fine with that, I assume.
+MAYA: Producers, sure. But think about who pays. Airlines, trucking companies, anybody with a long commute. An oil shock works almost like a tax on consumers, and it lands hardest on households that drive a lot and don't have much wiggle room in the budget.
+LEO: Let me guess the other scary number. Bonds?
+MAYA: You guessed right. The ten-year Treasury yield jumped to five point two one percent on Thursday, up from five point oh six the day before. It's the first year-end above five percent since two thousand one. The two-year yield rose to just under five percent.
+LEO: Here's the listener question: what does that mean for my mortgage?
+MAYA: Mortgage rates track that ten-year pretty closely. Freddie Mac's latest survey has the average thirty-year fixed at seven and a quarter percent, and it's been above seven for fourteen straight weeks. If you were hoping the new year brings cheaper home loans, the bond market is saying, not yet.
+LEO: And that connects to the Fed, right? Because the Fed's been raising rates, not cutting.
+MAYA: That's the bridge from markets to the economy. The Fed hiked in December, and its own projections point to two or three more increases in twenty twenty seven. The minutes from that meeting, which came out this week, showed officials worried inflation could run hotter. Then you add an oil spike on top, and the bond market starts pricing in a Fed that stays tough.
+LEO: Wait, oil, the Fed, and yields are all kind of the same story?
+MAYA: Yes, they really are one knot. Higher oil feeds inflation, inflation keeps the Fed hiking, and that pushes yields up, which weighs on stocks, especially the expensive tech names.
+LEO: Speaking of expensive tech names, I saw Nvidia had a rough year. Didn't it start twenty twenty six as the most valuable company in the country?
+MAYA: It did, and Yahoo Finance reports it slid all the way to fourth place among US companies by market value. That's a big comedown for the company that was the face of the AI boom. Meanwhile, cybersecurity stocks roughly doubled and then some, averaging about a hundred forty three percent gains. Memory and storage makers did about as well.
+LEO: The picks-and-shovels of the AI boom got dinged, and the lock-and-key companies won. That fits our earlier hacking story, actually.
+MAYA: <laugh> You just did my segue for me. One more note on crypto: bitcoin was hovering around forty nine thousand dollars on Thursday, down roughly forty three percent for the year, which would be its first back-to-back losing years.
+LEO: My honest take on all of this: I'd stop reading the year-end number too closely. The real story is the last four months, and that's a market getting nervous about rates and oil at the same time.
+MAYA: I'd add one thing. A new fifteen percent tariff on refined copper imports kicks in today, rising to thirty percent in twenty twenty eight. Copper goes into wiring, plumbing and electronics, so it's one more small cost pressure to keep an eye on. And as usual, none of this is investment advice. Markets are closed today for the holiday, and Asian markets reopen Monday, so the first real read on how twenty twenty seven starts comes then, along with the December jobs report next week.
+===
+LEO: Let's shift to shopping, because I know a lot of people are staring at a pile of gifts right now thinking, I do not need a second air fryer.
+MAYA: Welcome to returns season. A survey from Happy Returns, which is owned by UPS, found retailers expect about nineteen percent of holiday sales to come back. Online purchases get returned at about twice the rate of in-store ones, roughly eighteen percent versus nine.
+LEO: Twice as much? That tracks. You can't try on a sweater through a screen.
+MAYA: Right, and online's share keeps growing. Mastercard's holiday data showed e-commerce up almost fourteen percent this season, while in-store grew around three. So more shopping online means more boxes heading back.
+LEO: Are stores getting stricter about it? I feel like returns used to be free and friendly, and now there's always a catch.
+MAYA: Both things are happening. About half of retailers in that survey extended their holiday return windows, but about half also tightened the rules, requiring tags and receipts. And among retailers that do charge for returns, the average fee is around six dollars.
+LEO: Six bucks to send back a sweater I didn't pick. That stings.
+MAYA: Retailers say part of it is fraud. Sixty nine percent expect more return fraud this year, things like sending back worn or swapped items, and the survey counts about eight percent of returns as fraudulent.
+LEO: Here's the skeptic in me. If eight percent is fraud, why is everyone else paying the fee?
+MAYA: That's the tension. And here's my read: the same survey found eighty seven percent of online shoppers care about free returns, and three out of four say a bad return experience makes them less likely to shop there again. So stores are walking a tightrope. Charge too much and you lose customers, charge nothing and returns eat your profit.
+LEO: My practical tip: check your return window this weekend, not in February.
+MAYA: Good tip. Many stores stretched their holiday windows into January, but the clock is running. And I'd watch which big retailers quietly add fees this year, because once one does it, others usually follow.
+===
+LEO: Alright, let's come home to Colorado, because a new year means a bunch of new numbers on our bills and paychecks starting today. Maya, let's start with water.
+MAYA: Let's do it. Denver Water's new rates take effect today, January first. For a typical single-family home, the bill goes up about three twenty five to four fifty a month, depending on whether you're in Denver or one of the suburban districts it serves. Denver Water serves about one and a half million people, so this touches a lot of us.
+LEO: Give me the resident version. What does this mean if I live in, say, a bungalow in Park Hill with a lawn I'm weirdly proud of?
+MAYA: <laugh> Then you're exactly who this is aimed at. The way the new pricing works, the first tier, basically indoor water for drinking, cooking and showers, actually gets cheaper. But the second tier, which is mostly outdoor watering, costs two and a half times the first tier, and the top tier costs three and a half times. The fixed monthly charge also rises by four dollars and eighty one cents, to about twenty five seventy for a standard meter.
+LEO: The cheap part got cheaper, the lawn part got pricier.
+MAYA: That's it in a sentence. And CBS Colorado reported the biggest ten percent of users could see increases of more than a hundred dollars a year.
+LEO: Why now? Is it just inflation?
+MAYA: Partly, but the big reason is drought. Denver Water's CEO called it one of the worst droughts the utility has seen in the last hundred years, and the utility expects mandatory watering restrictions at least through the first half of this summer. The board also set extra drought charges for outdoor use under watering restrictions, with higher ones if limits tighten to one day a week.
+LEO: Let me push back a little. I water twice a week already. Why should I pay more when the problem is the sky not snowing?
+MAYA: It's a fair gripe. But here's the flip side. The money also pays for big projects: expanding Gross Reservoir, replacing aging water mains, and replacing lead service lines at no cost to customers. So the upside is a sturdier system and safer pipes. The downside is it lands on bills during an expensive year.
+LEO: What's the move for regular folks?
+MAYA: My read: if you rent an apartment, you probably won't notice much, since indoor water got cheaper and your landlord pays most of the outdoor bill. If you own a house with a big lawn, this is the year to think about smart sprinkler timers or swapping some grass for native plants, because those upper tiers are where the pain is. And renters, keep an eye out, because landlords with big properties may try to pass some of that along at renewal.
+LEO: Next up, the paycheck. A couple of changes we've talked about before officially kicked in at midnight.
+MAYA: Right, today is the day they stop being hypotheticals. Colorado's minimum wage is now fifteen seventy one an hour, up fifty five cents. Tipped workers get twelve sixty nine. Denver's own minimum is higher, at nineteen eighty four, and Boulder's is eighteen forty seven.
+LEO: Fifty five cents doesn't sound like much.
+MAYA: By my own back-of-the-envelope math, for a full-time worker it adds up to a bit over eleven hundred dollars a year before taxes. That matters in a restaurant or retail job in Aurora or Pueblo, but since it's tied to inflation, it's mostly keeping pace.
+LEO: And the income tax change.
+MAYA: Yep. Amendment eighty seven replaced the old flat four point four percent rate with brackets, starting with this tax year. The first twenty five thousand dollars of taxable income is now taxed at three point seven percent, the next slice up to a hundred thousand at four point two, then it's four point four up to half a million. Above that, rates climb, topping out at eight point four percent on income over a million dollars.
+LEO: Resident question: does this change my paycheck if I make sixty grand?
+MAYA: If I ran the numbers right, on sixty thousand of taxable income you'd pay roughly two hundred forty five dollars less a year than under the old flat rate, so about twenty bucks a month. Small, but real. The measure is expected to raise about two point seven billion dollars a year for schools, health care, and early childhood programs, mostly from the highest earners and corporations.
+LEO: And the downside?
+MAYA: Critics worry high earners and some businesses leave the state or park income elsewhere. And there's a lawsuit from Advance Colorado, on behalf of two Republican state senators, trying to block it, so watch that case. My read is that for most working Coloradans, this year's paycheck story is a small tax cut, a small wage bump, and a slightly bigger water bill. CU's Leeds School expects Denver-area inflation to ease from about four point one percent to three point four this year, which would help too.
+LEO: And I'm not leaving without football. The Broncos are eleven and four, already in the playoffs, and they're at New England on Sunday night.
+MAYA: And there's a lot riding on it. The number two seed in the AFC is in play, and so is the division. If Kansas City loses to the Chargers on Saturday, the Broncos clinch the AFC West no matter what happens in Foxborough.
+LEO: Denver, your Saturday homework is rooting for the Chargers. I know. It feels wrong.
+MAYA: <laugh> It does. And my take: a home playoff game means real money for LoDo bars and restaurants in January, a usually slow month. Also this weekend is the last chance to catch Zoo Lights and the Trail of Lights at Chatfield, and the Nuggets are home both Saturday and Sunday afternoon.
+===
+MAYA: That's our show for the first day of twenty twenty seven. Quick recap. Wall Street ended the year up about six percent but limped out with four straight losing months, as oil surged on Iran worries.
+LEO: My takeaway: watch oil and the ten-year yield together, because they're steering the whole market right now.
+MAYA: Washington banned betting on war and death on US prediction markets. My takeaway: the respectable players wanted this line drawn.
+LEO: And here in Colorado, water bills went up today while most paychecks got a tiny bump. Water the lawn a little less, and check your pay stub this month.
+MAYA: Have a wonderful first weekend of the year, everybody. Enjoy the sunshine, and hold on to your hat on Saturday.
+LEO: Happy New Year, Denver. We'll see you Monday on Mile High News Daily!

@@ -1,0 +1,37 @@
+{"checker": "independent agent", "checked": 67, "supported": 63,
+ "corrected": [
+  {"claim": "Engadget expects stair-climbing robot vacuums at CES 2027", "fix": "Engadget expects robot vacuums to make a splash again, after a few years of stair-climbing models", "source": "https://www.engadget.com/2348055/what-to-expect-at-ces-2027/"},
+  {"claim": "Denver Water rates pay for building a new treatment plant", "fix": "Northwater plant was completed in 2024; line now says expanding Gross Reservoir, replacing aging mains and lead service lines", "source": "https://www.denverwater.org/tap/water-rates-drought-rates-increase-2027"}
+ ],
+ "removed": [
+  {"claim": "CNBC says oil had its biggest annual gain in five years", "reason": "CNBC article could not be fetched; reattributed to Reuters: Brent on track for biggest yearly gain since 2021"},
+  {"claim": "Drought charges switch on only if watering gets limited", "reason": "Two-day-a-week drought rates may already apply from Jan 1; rephrased to say charges apply under watering restrictions, higher if limits tighten to one day a week"}
+ ],
+ "rewritten_copied": 0,
+ "sources": [
+  "https://forecast.weather.gov/MapClick.php?lat=39.7392&lon=-104.9903&unit=0&lg=english&FcstType=text&TextType=1",
+  "https://axios.com/2026/12/30/trump-prediction-markets-war-death-bets-ban",
+  "https://gizmodo.com/trump-signs-law-banning-prediction-market-bets-on-warfare-and-death-2000858945",
+  "https://techspot.com/news/115065-congress-passes-bill-banning-prediction-market-bets-war.html",
+  "https://thenextweb.com/news/amodei-anthropic-security-top-priority-2027",
+  "https://siliconangle.com/2026/12/30/anthropic-reportedly-fends-off-intrusion-attempts-after-google-model-theft/",
+  "https://www.engadget.com/2348055/what-to-expect-at-ces-2027/",
+  "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html",
+  "https://krmg.com/2026/12/31/markets-are-closed-in-asia-set-to-reopen-next-week-for-the-new-year/",
+  "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html",
+  "https://www.riotimesonline.com/oil-markets-latam-thursday-december-31-2026/",
+  "https://ttnews.com/articles/oil-prices-big-annual-gain",
+  "https://www.advisorperspectives.com/dshort/updates/2026/12/31/treasury-yields-snapshot-december-31-2026",
+  "https://stockanalysis.com/news/10-year-treasury-yield-highest-year-end/",
+  "https://www.supplychain247.com/article/holiday-returns-fraud-happy-returns-2026",
+  "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html",
+  "https://www.denverwater.org/tap/water-rates-drought-rates-increase-2027",
+  "https://www.cbsnews.com/colorado/news/denver-residents-will-pay-more-for-outdoor-watering/",
+  "https://www.yahoo.com/news/politics/articles/colorado-minimum-wage-goes-2027-120316271.html",
+  "https://www.bakertilly.com/insights/colorado-income-tax-rates-amendment-87",
+  "https://www.forvismazars.us/forsights/2026/12/colorado-voters-approve-amendment-87-replacing-the-state-s-flat-income-tax-rate-with-a-graduated-ra",
+  "https://www.cpr.org/2026/11/19/advance-colorado-files-lawsuit-to-block-amendment-87/",
+  "https://www.axios.com/local/denver/2026/12/07/colorados-2027-economic-outlook",
+  "https://athlonsports.com/nfl/denver-broncos/denver-broncos-afc-playoff-seeding-tie-new-england-patriots-buffalo-bills-jacksonville-jaguars",
+  "https://denverite.com/2027/01/01/things-to-do-in-denver-this-weekend-jan-1-3-2027/"
+ ]}
