@@ -28,6 +28,7 @@ Listener: a first grader in the US, English speaker, second year of Chinese. The
 - Reading speed: about 2.2 Chinese characters a second, like episode 1. If the log says 语速没达标, record again once; if it still says so, don't publish.
 - Music through mix.py. Sound effects only from sfx/ (real recordings), at most 4, only where the story clearly calls for one, never one that could confuse the plot. None is fine. Never the synthetic effects in soundscape.py: they sounded fake.
 - 3 to 5 minutes in total.
+- If a recording is over 5 minutes only because it was read slowly, and every other check passes, speed up the voice MP3 a little before mixing (ffmpeg atempo, 1.08 at most, never above about 2.2 Chinese characters a second), run mix.py and all the checks again, then publish. Tell her it was sped up. If it would need more than 1.08, treat it as a failed check.
 
 ## Story ideas (skip ones already in episodes.json)
 年兽来了 (easy retelling, phrase 过年好; good for January before Lunar New Year, February 6, 2027), 猴子捞月, 曹冲称象, 司马光砸缸, 狐假虎威, 守株待兔, 井底之蛙, 拔苗助长, 画蛇添足, 掩耳盗铃, 刻舟求剑, 亡羊补牢, 愚公移山, 铁杵磨针, 叶公好龙, 对牛弹琴, 自相矛盾, 塞翁失马, 孔融让梨, 鲤鱼跳龙门, 后羿射日, 女娲补天, 盘古开天地, 夸父追日, 嫦娥和玉兔, 牛郎织女, 田螺姑娘, 花木兰, 东郭先生, 南辕北辙, 元宵的故事, 腊八粥的故事.
